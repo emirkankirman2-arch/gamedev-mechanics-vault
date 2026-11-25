@@ -1,17 +1,19 @@
 ---
 title: "Crafting"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Crafting (Crafting, ECONOMY). Linked systems: Economy, Progression, Exploration."
 aliases: ["Crafting"]
 domain: "Crafting"
 department: "ECONOMY"
 bundle: "Bundle_4"
 ku_count: 11
+dual_core: "50% Creative / 50% Technical"
 tags: [crafting, economy, bundle_4, 4-bucket-module]
 linked_systems: ["Economy", "Progression", "Exploration", "Farming & Seasonal Loops", "Virtual Home & Belonging Hubs", "Automated Drone Farming & Batch Crafting"]
 ---
 
 # Crafting
 
-> **Domain:** [[Crafting]] | **Department:** `ECONOMY` | **Evidence Units:** `11`  
+> **Domain:** [[Crafting]] | **Department:** `ECONOMY` | **Evidence Units:** `11` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Economy]], [[Progression]], [[Exploration]], [[Farming_Seasonal_Loops|Farming & Seasonal Loops]], [[Virtual_Home_Belonging_Hubs|Virtual Home & Belonging Hubs]], [[Automated_Drone_Farming_Batch_Crafting|Automated Drone Farming & Batch Crafting]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Economy", "Progression", "Exploration", "Farming & Seasonal Lo
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncuların denge değişikliklerini oynaymasına olanak tanır.

@@ -1,18 +1,20 @@
 ---
 title: "Character Development"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Character Development (Level Design, DESIGN). Linked systems: Level Design, Player Agency, Combat."
 aliases: ["Character Development"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 51
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
-linked_systems: ["Level Design", "Player Agency", "Combat", "Character Design", "G Rsel Efektler", "Game Design Systems"]
+linked_systems: ["Level Design", "Player Agency", "Combat", "G Rsel Efektler", "Game Design Systems"]
 ---
 
 # Character Development
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `51`  
-> **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]], [[Character_Design|Character Design]], [[G_Rsel_Efektler|G Rsel Efektler]], [[Game_Design_Systems|Game Design Systems]]
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `51` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
+> **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]], [[G_Rsel_Efektler|G Rsel Efektler]], [[Game_Design_Systems|Game Design Systems]]
 
 ---
 
@@ -37,9 +39,11 @@ Oyunun karakter geliştirme mekanizmaları
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Character Development |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `CharacterDevelopmeSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Character Development |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Event delegate: Player -> World -> CharacterDevelopment
@@ -72,7 +76,6 @@ Oyunun karakter geliştirme mekanizmaları
 - [[Level_Design|Level Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Player_Agency|Player Agency]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Combat]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
-- [[Character_Design|Character Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[G_Rsel_Efektler|G Rsel Efektler]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Game_Design_Systems|Game Design Systems]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 

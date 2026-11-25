@@ -1,17 +1,19 @@
 ---
 title: "Boss Design"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Boss Design (Boss Design, DESIGN). Linked systems: Combat, Enemy AI, Parry & Deflect Windows."
 aliases: ["Boss Design"]
 domain: "Boss Design"
 department: "DESIGN"
 bundle: "Bundle_2"
 ku_count: 8
+dual_core: "75% Creative / 25% Technical"
 tags: [boss_design, design, bundle_2, 4-bucket-module]
 linked_systems: ["Combat", "Enemy AI", "Parry & Deflect Windows", "Adaptive Audio & Stems", "Behavior Trees & Utility AI"]
 ---
 
 # Boss Design
 
-> **Domain:** [[Boss_Design|Boss Design]] | **Department:** `DESIGN` | **Evidence Units:** `8`  
+> **Domain:** [[Boss_Design|Boss Design]] | **Department:** `DESIGN` | **Evidence Units:** `8` | **Dual-Core Balance:** `75% Creative / 25% Technical`  
 > **Linked Systems:** [[Combat]], [[Enemy_AI|Enemy AI]], [[Parry_Deflect_Windows|Parry & Deflect Windows]], [[Adaptive_Audio_Stems|Adaptive Audio & Stems]], [[Behavior_Trees_Utility_AI|Behavior Trees & Utility AI]]
 
 ---
@@ -39,6 +41,8 @@ linked_systems: ["Combat", "Enemy AI", "Parry & Deflect Windows", "Adaptive Audi
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Boss Fight: Bosses. They're the ultimate test of your skills, the climax of a narrative arc, and some of everyone's most memorable gaming experiences. The wants separates a run of the male battle from a truly great one. 

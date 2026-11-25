@@ -1,17 +1,19 @@
 ---
 title: "Anti-Pattern Playbook"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Anti-Pattern Playbook (Retention & Live Systems, QA). Linked systems: Retention & Live Systems, Player Guidance, Economy."
 aliases: ["Anti-Pattern Playbook"]
 domain: "Retention & Live Systems"
 department: "QA"
 bundle: "Bundle_5"
 ku_count: 62
+dual_core: "35% Creative / 65% Technical"
 tags: [retention_live_systems, qa, bundle_5, 4-bucket-module]
 linked_systems: ["Retention & Live Systems", "Player Guidance", "Economy", "Difficulty Design", "Combat"]
 ---
 
 # Anti-Pattern Playbook
 
-> **Domain:** [[Retention_Live_Systems|Retention & Live Systems]] | **Department:** `QA` | **Evidence Units:** `62`  
+> **Domain:** [[Retention_Live_Systems|Retention & Live Systems]] | **Department:** `QA` | **Evidence Units:** `62` | **Dual-Core Balance:** `35% Creative / 65% Technical`  
 > **Linked Systems:** [[Retention_Live_Systems|Retention & Live Systems]], [[Player_Guidance|Player Guidance]], [[Economy]], [[Difficulty_Design|Difficulty Design]], [[Combat]]
 
 ---
@@ -41,6 +43,8 @@ Başarılı oyun mekanikleri yalnızca 'ne eklemeli' sorusuyla değil, **'oyuncu
 | `InputToVisualLatencyMax` | `<= 50 ms (3 frames)` | `Perf Budget` | Controls feel muddy beyond 60ms |
 | `CheckpointRunbackMax` | `<= 15 - 25 seconds` | `Pacing Budget` | Punishing walk-backs induce churn, not challenge |
 | `UIHUDMaxScreenCoverage` | `<= 12 % Viewport` | `HUD Budget` | Keeps player immersed in world sightlines |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

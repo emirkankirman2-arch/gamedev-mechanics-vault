@@ -1,18 +1,20 @@
 ---
 title: "Gameplay Mechanics"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Gameplay Mechanics (Level Design, DESIGN). Linked systems: Level Design, Player Agency, Combat."
 aliases: ["Gameplay Mechanics"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 87
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
-linked_systems: ["Level Design", "Player Agency", "Combat", "Character Design", "Sound Design", "Game Loop"]
+linked_systems: ["Level Design", "Player Agency", "Combat", "Sound Design", "Game Loop", "Day Night Cycle"]
 ---
 
 # Gameplay Mechanics
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `87`  
-> **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]], [[Character_Design|Character Design]], [[Sound_Design|Sound Design]], [[Game_Loop|Game Loop]]
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `87` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
+> **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]], [[Sound_Design|Sound Design]], [[Game_Loop|Game Loop]], [[Day_Night_Cycle|Day Night Cycle]]
 
 ---
 
@@ -37,9 +39,11 @@ linked_systems: ["Level Design", "Player Agency", "Combat", "Character Design", 
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Gameplay Mechanics |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GameplayMechanicsSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Gameplay Mechanics |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Event delegate: Player -> World -> GameplayMechanics
@@ -70,9 +74,9 @@ linked_systems: ["Level Design", "Player Agency", "Combat", "Character Design", 
 - [[Level_Design|Level Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Player_Agency|Player Agency]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Combat]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
-- [[Character_Design|Character Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Sound_Design|Sound Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Game_Loop|Game Loop]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
+- [[Day_Night_Cycle|Day Night Cycle]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 
 **Kaynak Analiz Referansları:** `[OLD] Aer： Memories of Old - the game with the BEST flight mechanics`, `Board_Game_Design_Day_-_Balancing_Mechanics_for_Your_Card_Game_s_Unique_Power_Curve`, `Bonus_-_Playing_your_Super_Mario_Maker_Levels_GMTK_Extra`, `Boss_Fight_Secrets_Are_Crazy`, `Can_I_fix_Zelda_s_UI_using_Unity`
 

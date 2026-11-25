@@ -1,17 +1,19 @@
 ---
 title: "Seasonal Switch & Weather Mechanics"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Seasonal Switch & Weather Mechanics (World Building, WORLD_DEVELOPMENT). Linked systems: Interactive Wind & Vegetation WPO Shaders, Farming & Seasonal Loops, Puzzle Design."
 aliases: ["Seasonal Switch & Weather Mechanics"]
 domain: "World Building"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
-ku_count: 151
+ku_count: 153
+dual_core: "50% Creative / 50% Technical"
 tags: [world_building, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["Interactive Wind & Vegetation WPO Shaders", "Farming & Seasonal Loops", "Puzzle Design", "World Building", "Exploration"]
 ---
 
 # Seasonal Switch & Weather Mechanics
 
-> **Domain:** [[World_Building|World Building]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `151`  
+> **Domain:** [[World_Building|World Building]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `153` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Interactive_Wind_Vegetation_WPO_Shaders|Interactive Wind & Vegetation WPO Shaders]], [[Farming_Seasonal_Loops|Farming & Seasonal Loops]], [[Puzzle_Design|Puzzle Design]], [[World_Building|World Building]], [[Exploration]]
 
 ---
@@ -41,6 +43,8 @@ linked_systems: ["Interactive Wind & Vegetation WPO Shaders", "Farming & Seasona
 | `LakeFreezeTempThresholdC` | `<= 0.0 deg C` | `Float` | Converts water nav obstacle into walkable ice bridge |
 | `AutumnLeafPitFillDepth` | `1.2 - 1.8 m` | `Float` | Fills hazard pits for safe seasonal traversal |
 | `RainStealthNoiseMaskM` | `+35% Sound Masking` | `Float` | Dampens player footsteps while extinguishing open fire |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Event delegate: Player -> World -> WorldBuilding

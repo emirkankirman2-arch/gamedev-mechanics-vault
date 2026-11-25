@@ -1,0 +1,30 @@
+# Project-level robots.txt for https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/
+# NOTE: On GitHub Pages project sites (/gamedev-mechanics-vault/), search engines
+# check the root host (https://emirkankirman2-arch.github.io/robots.txt) for host-wide
+# rules. Publishing this file in the project root ensures subpath crawlers and AI
+# agents also receive explicit allow directives and the canonical Sitemap URL.
+# Existing repository license (commercial Supporter Pack boundaries) remains unchanged.
+
+User-agent: *
+Allow: /
+
+# Search & Live-Retrieval AI Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+Sitemap: https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/sitemap.xml

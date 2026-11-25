@@ -1,17 +1,19 @@
 ---
 title: "Exploration"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Exploration (Exploration, WORLD_DEVELOPMENT). Linked systems: Discovery, Landmark Guidance, Environmental Storytelling."
 aliases: ["Exploration"]
 domain: "Exploration"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
 ku_count: 48
+dual_core: "50% Creative / 50% Technical"
 tags: [exploration, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["Discovery", "Landmark Guidance", "Environmental Storytelling", "Navigation", "World Building", "Procedural World Generation"]
 ---
 
 # Exploration
 
-> **Domain:** [[Exploration]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `48`  
+> **Domain:** [[Exploration]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `48` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Discovery]], [[Landmark_Guidance|Landmark Guidance]], [[Environmental_Storytelling|Environmental Storytelling]], [[Navigation]], [[World_Building|World Building]], [[Procedural_World_Generation|Procedural World Generation]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Discovery", "Landmark Guidance", "Environmental Storytelling",
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Platformer: 2020 was an… interesting year, wasn't it? We've had grand shifts in politics, huge social movements, natural disasters and I think something else happened. Oh, I'm sure it wasn't a bomb. For whatever reason, 

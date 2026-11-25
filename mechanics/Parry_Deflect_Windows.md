@@ -1,17 +1,19 @@
 ---
 title: "Parry & Deflect Windows"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Parry & Deflect Windows (Combat, DESIGN). Linked systems: Combat, Hitstop & Freeze Frames, Boss Design."
 aliases: ["Parry & Deflect Windows"]
 domain: "Combat"
 department: "DESIGN"
 bundle: "Bundle_2"
 ku_count: 143
+dual_core: "50% Creative / 50% Technical"
 tags: [combat, design, bundle_2, 4-bucket-module]
 linked_systems: ["Combat", "Hitstop & Freeze Frames", "Boss Design", "Enemy AI", "Camera Trauma & Screenshake", "Rollback Netcode & Prediction"]
 ---
 
 # Parry & Deflect Windows
 
-> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `143`  
+> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `143` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Combat]], [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]], [[Boss_Design|Boss Design]], [[Enemy_AI|Enemy AI]], [[Camera_Trauma_Screenshake|Camera Trauma & Screenshake]], [[Rollback_Netcode_Prediction|Rollback Netcode & Prediction]]
 
 ---
@@ -44,6 +46,8 @@ linked_systems: ["Combat", "Hitstop & Freeze Frames", "Boss Design", "Enemy AI",
 | `PostureDamageOnParry` | `25 - 40 % MaxPosture` | `Float` | Rewards risk with faster stagger break |
 | `ParryRecoveryPenalty` | `0.28 - 0.38 s` | `Float` | Vulnerability frames on whiffed parry |
 | `HitboxGraceRadius` | `1.15x Weapon Reach` | `Sphere Overlap` | Slightly generous deflect collision check |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 5
 
 **Derlenen Uygulama Reçeteleri:**
 - [Agnostic] Saldırı animasyonunun başlangıcında 200ms'lik wind-up karesi gösterilir. Oyuncu bu pencereyi gördüğünde, savuşturma hareketini gerçekleştirebilir. | Components: `ParryWindowSystem`

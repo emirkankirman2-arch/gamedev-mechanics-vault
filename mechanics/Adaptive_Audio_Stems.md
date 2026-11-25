@@ -1,17 +1,19 @@
 ---
 title: "Adaptive Audio & Stems"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Adaptive Audio & Stems (Diegetic Guidance, AUDIO). Linked systems: Combat, Stealth, Boss Design."
 aliases: ["Adaptive Audio & Stems"]
 domain: "Diegetic Guidance"
 department: "AUDIO"
 bundle: "Bundle_3"
 ku_count: 60
+dual_core: "55% Creative / 45% Technical"
 tags: [diegetic_guidance, audio, bundle_3, 4-bucket-module]
 linked_systems: ["Combat", "Stealth", "Boss Design", "Hitstop & Freeze Frames", "Diegetic Guidance"]
 ---
 
 # Adaptive Audio & Stems
 
-> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `AUDIO` | **Evidence Units:** `60`  
+> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `AUDIO` | **Evidence Units:** `60` | **Dual-Core Balance:** `55% Creative / 45% Technical`  
 > **Linked Systems:** [[Combat]], [[Stealth]], [[Boss_Design|Boss Design]], [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]], [[Diegetic_Guidance|Diegetic Guidance]]
 
 ---
@@ -21,11 +23,11 @@ linked_systems: ["Combat", "Stealth", "Boss Design", "Hitstop & Freeze Frames", 
 Dinamik müzik ve ses tasarımı yalnızca arka plan atmosferi değil, oyuncuya doğrudan **durumsal geri bildirim (State Feedback)** verir. **Vertical Remixing (Katmanlı Stem Karışımı)** ile tehlike arttıkça perküsyon ve bas katmanları açılır; **Ducking / Sidechain** ile ise kritik saldırı uyarıları (parry cue) anında ortam müziği `3-6 dB` kısılır.
 
 **Kütüphane Kanıtları (Corpus Insights):**
-- SEG_02'de interaktif ses, oyuncunun eylemlerine göre soundtrack değişkenliği tartışılmaktadır.
-- SEG_02'de bağlamsal soundtrack, oyuncunun durumuna göre soundtrack değişkenliği tartışılmaktadır.
+- a crazy ward drum soundtrack booming from the sky. So game makers should be free to experiment with audio without sacrificing the authenticity of their murder simulators and they can make adaptive soundtracks a bit more
 - Oyun, oyuncunun hareketlerini ve eylemlerini gerçek zamanlı olarak takip eder ve buna göre ses efektlerini adapte eder.
 - Oyun, oyuncunun eylemlerine göre ses efektlerini değiştirir ve oyuncuya daha gerçekçi bir deneyim sunar.
-- a crazy ward drum soundtrack booming from the sky. So game makers should be free to experiment with audio without sacrificing the authenticity of their murder simulators and they can make adaptive soundtracks a bit more
+- Oyun, oyuncunun eylemlerine göre soundtrackı dinamik olarak değiştirir.
+- Oyun, müzik sistemlerini içerir. — Music
 
 ---
 
@@ -43,6 +45,8 @@ Dinamik müzik ve ses tasarımı yalnızca arka plan atmosferi değil, oyuncuya 
 | `CombatDuckingGain` | `-4.5 dB for 0.25 s` | `Audio Bus` | Prioritizes critical parry/telegraph SFX |
 | `PitchRandomization` | `0.94 - 1.06 (+-6%)` | `Float Range` | Eliminates 'machine-gun' repetitive SFX fatigue |
 | `LowPassFilterCutoff` | `600 Hz (Underwater/LowHP)` | `Filter Hz` | Communicates danger/damage diegetically |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Event delegate: Player -> World -> Music

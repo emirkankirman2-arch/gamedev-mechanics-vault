@@ -1,17 +1,19 @@
 ---
 title: "Dynamic Difficulty Adjustment"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Dynamic Difficulty Adjustment (Difficulty Design, DESIGN). Linked systems: Difficulty Design, Progression, Risk & Reward."
 aliases: ["Dynamic Difficulty Adjustment"]
 domain: "Difficulty Design"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 140
+dual_core: "50% Creative / 50% Technical"
 tags: [difficulty_design, design, bundle_4, 4-bucket-module]
 linked_systems: ["Difficulty Design", "Progression", "Risk & Reward", "Enemy AI", "Reward Systems"]
 ---
 
 # Dynamic Difficulty Adjustment
 
-> **Domain:** [[Difficulty_Design|Difficulty Design]] | **Department:** `DESIGN` | **Evidence Units:** `140`  
+> **Domain:** [[Difficulty_Design|Difficulty Design]] | **Department:** `DESIGN` | **Evidence Units:** `140` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Difficulty_Design|Difficulty Design]], [[Progression]], [[Risk_Reward|Risk & Reward]], [[Enemy_AI|Enemy AI]], [[Reward_Systems|Reward Systems]]
 
 ---
@@ -41,6 +43,8 @@ linked_systems: ["Difficulty Design", "Progression", "Risk & Reward", "Enemy AI"
 | `AmmoDropBoostOnEmpty` | `+35% Drop Chance` | `Probability` | Prevents soft-locks when player misses shots |
 | `DDAUpdateWindow` | `Every 3 Encounters / 120s` | `Timer` | Smooth adjustment prevents noticeable rubberbanding |
 | `DDAAdjustmentCap` | `+-18% Max Variance` | `Clamp Float` | Preserves intentional difficulty identity |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

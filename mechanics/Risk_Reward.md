@@ -1,17 +1,19 @@
 ---
 title: "Risk & Reward"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Risk & Reward (Risk & Reward, DESIGN). Linked systems: Combat, Permadeath & Meta-Progression, Reward Systems."
 aliases: ["Risk & Reward"]
 domain: "Risk & Reward"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 8
+dual_core: "50% Creative / 50% Technical"
 tags: [risk_reward, design, bundle_4, 4-bucket-module]
 linked_systems: ["Combat", "Permadeath & Meta-Progression", "Reward Systems", "Difficulty Design", "Dynamic Difficulty Adjustment"]
 ---
 
 # Risk & Reward
 
-> **Domain:** [[Risk_Reward|Risk & Reward]] | **Department:** `DESIGN` | **Evidence Units:** `8`  
+> **Domain:** [[Risk_Reward|Risk & Reward]] | **Department:** `DESIGN` | **Evidence Units:** `8` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Combat]], [[Permadeath_Meta_Progression|Permadeath & Meta-Progression]], [[Reward_Systems|Reward Systems]], [[Difficulty_Design|Difficulty Design]], [[Dynamic_Difficulty_Adjustment|Dynamic Difficulty Adjustment]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Combat", "Permadeath & Meta-Progression", "Reward Systems", "D
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] State machine ile Super Move'nin çalışması

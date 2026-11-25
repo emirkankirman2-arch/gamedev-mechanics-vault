@@ -1,17 +1,19 @@
 ---
 title: "Discovery"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Discovery (Discovery, DESIGN). Linked systems: Exploration, Puzzle Design, Environmental Storytelling."
 aliases: ["Discovery"]
 domain: "Discovery"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 21
+dual_core: "50% Creative / 50% Technical"
 tags: [discovery, design, bundle_1, 4-bucket-module]
 linked_systems: ["Exploration", "Puzzle Design", "Environmental Storytelling", "Reward Systems", "Game Loop"]
 ---
 
 # Discovery
 
-> **Domain:** [[Discovery]] | **Department:** `DESIGN` | **Evidence Units:** `21`  
+> **Domain:** [[Discovery]] | **Department:** `DESIGN` | **Evidence Units:** `21` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Exploration]], [[Puzzle_Design|Puzzle Design]], [[Environmental_Storytelling|Environmental Storytelling]], [[Reward_Systems|Reward Systems]], [[Game_Loop|Game Loop]]
 
 ---
@@ -25,7 +27,7 @@ linked_systems: ["Exploration", "Puzzle Design", "Environmental Storytelling", "
 - İmprovize, küçültülmüş (Lo-Fi) çözümler, genişletilmiş imgeleme, keşif, etkileşimli hikaye, mental sağlık, kapitalizm, kaybetme, inanç, görsel imaj, ses, dil, hikaye, oyuncu imgesi, oyun döngüsü
 - Puzzle çözme sistemi, oyuncuların problem çözme yeteneklerini geliştirmelerine yardımcı olur.
 - The game features a variety of independent game mechanics, including rogue-like elements, procedurally generated levels, and a focus on exploration and discovery.
-- The game features a variety of independent game mechanics, including roguelike elements, procedurally generated levels, and a focus on exploration and discovery.
+- The game has a challenge system that provides players with a sense of accomplishment and satisfaction.
 
 ---
 
@@ -43,6 +45,8 @@ linked_systems: ["Exploration", "Puzzle Design", "Environmental Storytelling", "
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Mastery mekanizmasını oluşturmak: Terraria is an incredibly interesting game. It sold millions of copies, it's still getting updated to this day, and yet it was completely critically overshadowed by Minecraft, a magical 

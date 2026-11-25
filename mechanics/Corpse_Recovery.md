@@ -1,17 +1,19 @@
 ---
 title: "Corpse Recovery"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Corpse Recovery (Level Design, WORLD_DEVELOPMENT). Linked systems: Level Design, Player Agency, Combat."
 aliases: ["Corpse Recovery"]
 domain: "Level Design"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
 ku_count: 36
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Player Agency", "Combat"]
 ---
 
 # Corpse Recovery
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `36`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `36` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]]
 
 ---
@@ -36,9 +38,11 @@ Oyuncu öldüğünde ceset veya kan lekesi dünyada kalır; oyuncuya oraya ulaş
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Corpse Recovery |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `CorpseRecoverySightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Corpse Recovery |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncu öldüğünde ceset veya kan lekesi dünyada kalır; oyuncuya oraya ulaşması durumunda kaynaklar kalıcı olarak kaybolmaz: Oh, where do I even begin? It's a dark, twisted card game, pitting up against this mysterious cab

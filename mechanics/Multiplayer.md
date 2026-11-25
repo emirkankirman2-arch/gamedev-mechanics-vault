@@ -1,17 +1,19 @@
 ---
 title: "Multiplayer"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Multiplayer (Multiplayer, MULTIPLAYER_ONLINE). Linked systems: Rollback Netcode & Prediction, Combat, Social Systems."
 aliases: ["Multiplayer"]
 domain: "Multiplayer"
 department: "MULTIPLAYER_ONLINE"
 bundle: "Bundle_2"
 ku_count: 12
+dual_core: "20% Creative / 80% Technical"
 tags: [multiplayer, multiplayer_online, bundle_2, 4-bucket-module]
 linked_systems: ["Rollback Netcode & Prediction", "Combat", "Social Systems", "Camera & Player Perspective"]
 ---
 
 # Multiplayer
 
-> **Domain:** [[Multiplayer]] | **Department:** `MULTIPLAYER_ONLINE` | **Evidence Units:** `12`  
+> **Domain:** [[Multiplayer]] | **Department:** `MULTIPLAYER_ONLINE` | **Evidence Units:** `12` | **Dual-Core Balance:** `20% Creative / 80% Technical`  
 > **Linked Systems:** [[Rollback_Netcode_Prediction|Rollback Netcode & Prediction]], [[Combat]], [[Social_Systems|Social Systems]], [[Camera_Player_Perspective|Camera & Player Perspective]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Rollback Netcode & Prediction", "Combat", "Social Systems", "C
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyunun multiplayer modunu tanımlayan sistem: Okay. Hi. My question for each of you for is GDI or Nod? When those tyberium crystals crash land on our planet and kick off the eternal war, who will you swear your allegiance

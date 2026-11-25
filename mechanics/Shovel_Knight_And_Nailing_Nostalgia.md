@@ -1,17 +1,19 @@
 ---
 title: "Shovel Knight And Nailing Nostalgia"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Shovel Knight And Nailing Nostalgia (Progression, DESIGN). Linked systems: Progression, Player Agency, Combat."
 aliases: ["Shovel Knight And Nailing Nostalgia"]
 domain: "Progression"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 34
+dual_core: "50% Creative / 50% Technical"
 tags: [progression, design, bundle_4, 4-bucket-module]
 linked_systems: ["Progression", "Player Agency", "Combat"]
 ---
 
 # Shovel Knight And Nailing Nostalgia
 
-> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `34`  
+> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `34` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Progression]], [[Player_Agency|Player Agency]], [[Combat]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in Shovel_Knight_and_Nailing_Nostalgia.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Shovel Knight And Nailing Nostalgia |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `ShovelKnightAndNaiSenseInterval` | `0.10 - 0.25 s` | `Float` | Staggered perception/EQS update tick for Shovel Knight And Nailing Nostalgia (non-per-frame) |
+| `WindupTelegraphWindow` | `0.35 - 0.65 s` | `Float` | Fair human reaction & parry/dodge readability window |
+| `ConcurrentTokenCap` | `2 - 3 Attackers` | `Int32` | Prevents off-screen dogpiling & unfair stagger loops |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

@@ -1,17 +1,19 @@
 ---
 title: "Shader Rim & Silhouette"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Shader Rim & Silhouette (Environmental Storytelling, ART). Linked systems: Volumetric Lighting & Darkness, Combat, Camera & Player Perspective."
 aliases: ["Shader Rim & Silhouette"]
 domain: "Environmental Storytelling"
 department: "ART"
 bundle: "Bundle_3"
 ku_count: 64
+dual_core: "71% Creative / 29% Technical"
 tags: [environmental_storytelling, art, bundle_3, 4-bucket-module]
 linked_systems: ["Volumetric Lighting & Darkness", "Combat", "Camera & Player Perspective", "Diegetic Guidance", "Interactive Wind & Vegetation WPO Shaders"]
 ---
 
 # Shader Rim & Silhouette
 
-> **Domain:** [[Environmental_Storytelling|Environmental Storytelling]] | **Department:** `ART` | **Evidence Units:** `64`  
+> **Domain:** [[Environmental_Storytelling|Environmental Storytelling]] | **Department:** `ART` | **Evidence Units:** `64` | **Dual-Core Balance:** `71% Creative / 29% Technical`  
 > **Linked Systems:** [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]], [[Combat]], [[Camera_Player_Perspective|Camera & Player Perspective]], [[Diegetic_Guidance|Diegetic Guidance]], [[Interactive_Wind_Vegetation_WPO_Shaders|Interactive Wind & Vegetation WPO Shaders]]
 
 ---
@@ -43,6 +45,8 @@ Yoğun efektler veya karanlık ortamlarda oynanışın çökmesinin bir numaral�
 | `RimColorIntensity` | `1.5 - 4.0 HDR` | `LinearColor` | Subtle bloom separation without neon mess |
 | `DissolveEdgeWidth` | `0.04 - 0.08` | `Shader Scalar` | Noise step mask for enemy death / spawn |
 | `EnemyToBgValueDelta` | `>= 25% Luminance Gap` | `Value Budget` | Background midtones vs sharp actor contrast |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

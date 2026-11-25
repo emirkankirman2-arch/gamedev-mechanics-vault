@@ -1,18 +1,20 @@
 ---
 title: "Sound Effects"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Sound Effects (Diegetic Guidance, DESIGN). Linked systems: Diegetic Guidance, Game Mechanics, Puzzle Design."
 aliases: ["Sound Effects"]
 domain: "Diegetic Guidance"
 department: "DESIGN"
 bundle: "Bundle_3"
 ku_count: 21
+dual_core: "50% Creative / 50% Technical"
 tags: [diegetic_guidance, design, bundle_3, 4-bucket-module]
-linked_systems: ["Diegetic Guidance", "Game Mechanics", "Puzzle Design", "Game Design", "Character Design", "Video Analysis"]
+linked_systems: ["Diegetic Guidance", "Game Mechanics", "Puzzle Design", "Game Design", "Video Analysis", "Game Design Systems"]
 ---
 
 # Sound Effects
 
-> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `DESIGN` | **Evidence Units:** `21`  
-> **Linked Systems:** [[Diegetic_Guidance|Diegetic Guidance]], [[Game_Mechanics|Game Mechanics]], [[Puzzle_Design|Puzzle Design]], [[Game_Design|Game Design]], [[Character_Design|Character Design]], [[Video_Analysis|Video Analysis]]
+> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `DESIGN` | **Evidence Units:** `21` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
+> **Linked Systems:** [[Diegetic_Guidance|Diegetic Guidance]], [[Game_Mechanics|Game Mechanics]], [[Puzzle_Design|Puzzle Design]], [[Game_Design|Game Design]], [[Video_Analysis|Video Analysis]], [[Game_Design_Systems|Game Design Systems]]
 
 ---
 
@@ -37,9 +39,11 @@ sound_effects mekanik sistemi.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Sound Effects |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `SoundEffectsCanvasGroupSort` | `10 - 60 Order` | `Int32` | Layer priority for Sound Effects without triggering root canvas dirty rebuild |
+| `UiTransitionDuration` | `0.12 - 0.22 s` | `Float` | Responsive tween window preserving snappy player agency |
+| `MinAccessibleContrast` | `>= 4.5 : 1` | `Ratio` | WCAG AA text/icon contrast against dynamic gameplay backdrop |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Mekanik state machine ile kontrol edilir.
@@ -71,8 +75,8 @@ sound_effects mekanik sistemi.
 - [[Game_Mechanics|Game Mechanics]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Puzzle_Design|Puzzle Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Game_Design|Game Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
-- [[Character_Design|Character Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Video_Analysis|Video Analysis]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
+- [[Game_Design_Systems|Game Design Systems]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 
 **Kaynak Analiz Referansları:** `How_I_polished_my_indie_magnet_puzzle_game_Developing_12`, `I_Made_A_Game_In_4_Days_GMTK_Game_Jam_Dev_Log`, `Making_a_Farm-Themed_Tower_Defense_Game_in_48_Hours_-_GMTK_2023_Devlog`, `Top_10_In_Popularity_-_GMTK_Game_Jam_2022`, `Watching_GameDev_Tutorials_Be_Like...`
 

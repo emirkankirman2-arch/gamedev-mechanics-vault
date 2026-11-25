@@ -1,17 +1,19 @@
 ---
 title: "Puzzle Solving"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Puzzle Solving (Level Design, DESIGN). Linked systems: Level Design, Player Agency, Combat."
 aliases: ["Puzzle Solving"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 90
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Player Agency", "Combat", "Speedrunning"]
 ---
 
 # Puzzle Solving
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `90`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `90` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]], [[Speedrunning]]
 
 ---
@@ -37,9 +39,11 @@ Puzzle-solving mekanik sistemi.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Puzzle Solving |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `PuzzleSolvingSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Puzzle Solving |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Metroidvania design mekanik sistemi: Hollow Knight is maybe one of the least innovative games on this list, but man does it deserve the spot. Not only is it the epitome of Metroidvania design, but it's also brilliant tra

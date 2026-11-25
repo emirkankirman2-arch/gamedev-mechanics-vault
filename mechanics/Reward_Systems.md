@@ -1,17 +1,19 @@
 ---
 title: "Reward Systems"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Reward Systems (Reward Systems, ECONOMY). Linked systems: Progression, Risk & Reward, Economy."
 aliases: ["Reward Systems"]
 domain: "Reward Systems"
 department: "ECONOMY"
 bundle: "Bundle_4"
 ku_count: 8
+dual_core: "56% Creative / 44% Technical"
 tags: [reward_systems, economy, bundle_4, 4-bucket-module]
 linked_systems: ["Progression", "Risk & Reward", "Economy", "Retention & Live Systems", "Dynamic Difficulty Adjustment", "Farming & Seasonal Loops"]
 ---
 
 # Reward Systems
 
-> **Domain:** [[Reward_Systems|Reward Systems]] | **Department:** `ECONOMY` | **Evidence Units:** `8`  
+> **Domain:** [[Reward_Systems|Reward Systems]] | **Department:** `ECONOMY` | **Evidence Units:** `8` | **Dual-Core Balance:** `56% Creative / 44% Technical`  
 > **Linked Systems:** [[Progression]], [[Risk_Reward|Risk & Reward]], [[Economy]], [[Retention_Live_Systems|Retention & Live Systems]], [[Dynamic_Difficulty_Adjustment|Dynamic Difficulty Adjustment]], [[Farming_Seasonal_Loops|Farming & Seasonal Loops]]
 
 ---
@@ -40,6 +42,8 @@ linked_systems: ["Progression", "Risk & Reward", "Economy", "Retention & Live Sy
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Turn Timers state machine, event/delegate akışı ve çalışma mantığı

@@ -1,17 +1,19 @@
 ---
 title: "Behavior Trees & Utility AI"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Behavior Trees & Utility AI (Enemy AI, GAME_AI). Linked systems: Enemy AI, Stealth, Boss Design."
 aliases: ["Behavior Trees & Utility AI"]
 domain: "Enemy AI"
 department: "GAME_AI"
 bundle: "Bundle_4"
 ku_count: 12
+dual_core: "35% Creative / 65% Technical"
 tags: [enemy_ai, game_ai, bundle_4, 4-bucket-module]
 linked_systems: ["Enemy AI", "Stealth", "Boss Design", "Combat"]
 ---
 
 # Behavior Trees & Utility AI
 
-> **Domain:** [[Enemy_AI|Enemy AI]] | **Department:** `GAME_AI` | **Evidence Units:** `12`  
+> **Domain:** [[Enemy_AI|Enemy AI]] | **Department:** `GAME_AI` | **Evidence Units:** `12` | **Dual-Core Balance:** `35% Creative / 65% Technical`  
 > **Linked Systems:** [[Enemy_AI|Enemy AI]], [[Stealth]], [[Boss_Design|Boss Design]], [[Combat]]
 
 ---
@@ -44,6 +46,8 @@ linked_systems: ["Enemy AI", "Stealth", "Boss Design", "Combat"]
 | `SightConeHalfAngle` | `45 - 60 deg` | `Float` | Peripheral vs focused detection zones |
 | `AlertMemoryDuration` | `6.0 - 12.0 s` | `Float` | Time before returning from Search to Patrol |
 | `UtilityScoreHysteresis` | `+0.15 Bonus to Current` | `Float` | Prevents rapid action flip-flopping |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 5
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Durum makineleri, olay/delegasyon akışı ve çalışma mantığı

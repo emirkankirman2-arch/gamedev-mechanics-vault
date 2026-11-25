@@ -1,17 +1,19 @@
 ---
 title: "Camera Trauma & Screenshake"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Camera Trauma & Screenshake (Camera & Player Perspective, CINEMATICS). Linked systems: Camera & Player Perspective, Hitstop & Freeze Frames, Combat."
 aliases: ["Camera Trauma & Screenshake"]
 domain: "Camera & Player Perspective"
 department: "CINEMATICS"
 bundle: "Bundle_3"
 ku_count: 44
+dual_core: "65% Creative / 35% Technical"
 tags: [camera_player_perspective, cinematics, bundle_3, 4-bucket-module]
 linked_systems: ["Camera & Player Perspective", "Hitstop & Freeze Frames", "Combat", "Volumetric Lighting & Darkness", "Parry & Deflect Windows", "First-Person Animation & Terminal Ballistics"]
 ---
 
 # Camera Trauma & Screenshake
 
-> **Domain:** [[Camera_Player_Perspective|Camera & Player Perspective]] | **Department:** `CINEMATICS` | **Evidence Units:** `44`  
+> **Domain:** [[Camera_Player_Perspective|Camera & Player Perspective]] | **Department:** `CINEMATICS` | **Evidence Units:** `44` | **Dual-Core Balance:** `65% Creative / 35% Technical`  
 > **Linked Systems:** [[Camera_Player_Perspective|Camera & Player Perspective]], [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]], [[Combat]], [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]], [[Parry_Deflect_Windows|Parry & Deflect Windows]], [[First_Person_Animation_Terminal_Ballistics|First-Person Animation & Terminal Ballistics]]
 
 ---
@@ -44,6 +46,8 @@ Doğrusal (lineer) rastgele kamera titremesi yapay ve mide bulandırıcıdır. E
 | `MaxRotationalShake` | `Pitch/Yaw 2.5 deg, Roll 4.0 deg` | `Vector3` | Prefer angular shake over translation |
 | `PerlinNoiseFrequency` | `18 - 28 Hz` | `Float` | Smooth organic oscillation vs harsh random |
 | `SpringArmLagSpeed` | `10.0 - 16.0` | `Float` | Camera follow damping on sprint/dash |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 5
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Karakter hareketine geri bildirim sağlar: We can structure the life of a mechanic in 3 steps, input, action and feedback. Input entails in itself the conditions that have to be met, be it players pressing a button or som

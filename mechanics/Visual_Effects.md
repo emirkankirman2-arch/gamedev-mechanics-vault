@@ -1,18 +1,20 @@
 ---
 title: "Visual Effects"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Visual Effects (Diegetic Guidance, DESIGN). Linked systems: Diegetic Guidance, Game Feel, Player Agency."
 aliases: ["Visual Effects"]
 domain: "Diegetic Guidance"
 department: "DESIGN"
 bundle: "Bundle_3"
 ku_count: 30
+dual_core: "62% Creative / 38% Technical"
 tags: [diegetic_guidance, design, bundle_3, 4-bucket-module]
-linked_systems: ["Diegetic Guidance", "Game Feel", "Player Agency", "Character Design", "G Rsel Efektler", "Game Design Systems"]
+linked_systems: ["Diegetic Guidance", "Game Feel", "Player Agency", "G Rsel Efektler", "Game Design Systems"]
 ---
 
 # Visual Effects
 
-> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `DESIGN` | **Evidence Units:** `30`  
-> **Linked Systems:** [[Diegetic_Guidance|Diegetic Guidance]], [[Game_Feel|Game Feel]], [[Player_Agency|Player Agency]], [[Character_Design|Character Design]], [[G_Rsel_Efektler|G Rsel Efektler]], [[Game_Design_Systems|Game Design Systems]]
+> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `DESIGN` | **Evidence Units:** `30` | **Dual-Core Balance:** `62% Creative / 38% Technical`  
+> **Linked Systems:** [[Diegetic_Guidance|Diegetic Guidance]], [[Game_Feel|Game Feel]], [[Player_Agency|Player Agency]], [[G_Rsel_Efektler|G Rsel Efektler]], [[Game_Design_Systems|Game Design Systems]]
 
 ---
 
@@ -37,9 +39,11 @@ Görsel efektlerin oluşturulması ve geliştirilmesi için kullanılan sistem.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Visual Effects |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `VisualEffectsCanvasGroupSort` | `10 - 60 Order` | `Int32` | Layer priority for Visual Effects without triggering root canvas dirty rebuild |
+| `UiTransitionDuration` | `0.12 - 0.22 s` | `Float` | Responsive tween window preserving snappy player agency |
+| `MinAccessibleContrast` | `>= 4.5 : 1` | `Ratio` | WCAG AA text/icon contrast against dynamic gameplay backdrop |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncuların oyunu daha kolay görmesi için kullanılabilir görüntü efektleri.
@@ -70,7 +74,6 @@ Görsel efektlerin oluşturulması ve geliştirilmesi için kullanılan sistem.
 - [[Diegetic_Guidance|Diegetic Guidance]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Game_Feel|Game Feel]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Player_Agency|Player Agency]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
-- [[Character_Design|Character Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[G_Rsel_Efektler|G Rsel Efektler]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Game_Design_Systems|Game Design Systems]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 

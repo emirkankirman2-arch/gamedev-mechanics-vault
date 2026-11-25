@@ -1,17 +1,19 @@
 ---
 title: "Permadeath & Meta-Progression"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Permadeath & Meta-Progression (Progression, DESIGN). Linked systems: Progression, Risk & Reward, Reward Systems."
 aliases: ["Permadeath & Meta-Progression"]
 domain: "Progression"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 186
+dual_core: "50% Creative / 50% Technical"
 tags: [progression, design, bundle_4, 4-bucket-module]
 linked_systems: ["Progression", "Risk & Reward", "Reward Systems", "Difficulty Design", "Procedural World Generation"]
 ---
 
 # Permadeath & Meta-Progression
 
-> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `186`  
+> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `186` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Progression]], [[Risk_Reward|Risk & Reward]], [[Reward_Systems|Reward Systems]], [[Difficulty_Design|Difficulty Design]], [[Procedural_World_Generation|Procedural World Generation]]
 
 ---
@@ -41,6 +43,8 @@ linked_systems: ["Progression", "Risk & Reward", "Reward Systems", "Difficulty D
 | `MetaCurrencyRetention` | `15 - 30 % Kept on Death` | `Float` | Prevents runaway grinding while softening loss |
 | `FirstRunUnlockMilestone` | `First 5-10 min` | `Trigger` | Guarantees player unlocks 1 permanent thing after first death |
 | `SynergyTagPoolSize` | `3 - 5 Build Archetypes` | `Int32` | Ensures run-to-run tactical variety |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncunun seviye ilerlemesini ve geçici envanterini sıfırlayan sistem: unique and challenging, but without making you feel like the game is unwinnable at any point. This is helped by the crystal clear UI and the ability 

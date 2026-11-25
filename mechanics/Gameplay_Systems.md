@@ -1,17 +1,19 @@
 ---
 title: "Gameplay Systems"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Gameplay Systems (Level Design, DESIGN). Linked systems: Level Design, Player Agency, Combat."
 aliases: ["Gameplay Systems"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 269
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Player Agency", "Combat", "Enemy Design"]
 ---
 
 # Gameplay Systems
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `269`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `269` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]], [[Enemy_Design|Enemy Design]]
 
 ---
@@ -37,9 +39,11 @@ Oyun tasarımı, programlama, renk teorisi, karakter arkalıkları, hikaye yapı
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Gameplay Systems |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GameplaySystemsVoiceStealLimit` | `4 - 12 Voices` | `Int32` | Prevents channel saturation during clustered Gameplay Systems events |
+| `DynamicDuckingDb` | `-3.0 to -6.5 dB` | `Float` | Preserves dialogue & critical telegraph clarity in combat |
+| `PitchVarianceSemitones` | `+/- 1.2 st` | `Float` | Eliminates repetitive ear fatigue across rapid triggers |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyun tasarımı, programlama, renk teorisi, karakter arkalıkları, hikaye yapısı, oyun mekanı, grafik tasarımı, UI tasarımı, senaryo yazımı, animasyon, dizayn, teknik beceriler, proje yönetimi, takım işbirliği ve devrimci d

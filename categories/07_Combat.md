@@ -17,9 +17,9 @@ Risk-reward spacing, frame-accurate hitboxes, telegraphing windows, stagger stat
 
 ## Bu Alandaki 4-Sepetli Mekanik Modülleri
 
-- [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]] (`ANIMATION`, `142 KUs`)
+- [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]] (`ANIMATION`, `251 KUs`)
 - [[Parry_Deflect_Windows|Parry & Deflect Windows]] (`DESIGN`, `143 KUs`)
-- [[First_Person_Animation_Terminal_Ballistics|First-Person Animation & Terminal Ballistics]] (`DESIGN`, `201 KUs`)
+- [[First_Person_Animation_Terminal_Ballistics|First-Person Animation & Terminal Ballistics]] (`DESIGN`, `310 KUs`)
 - [[Combat]] (`DESIGN`, `97 KUs`)
 - [[Boss_Fight_Secrets_Are_Crazy|Boss Fight Secrets Are Crazy]] (`DESIGN`, `48 KUs`)
 - [[The_Anatomy_Of_A_Bossfight|The Anatomy Of A Bossfight]] (`DESIGN`, `39 KUs`)

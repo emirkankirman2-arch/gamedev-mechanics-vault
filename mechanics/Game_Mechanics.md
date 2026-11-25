@@ -1,18 +1,20 @@
 ---
 title: "Game Mechanics"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Game Mechanics (Level Design, DESIGN). Linked systems: Level Design, Player Agency, Combat."
 aliases: ["Game Mechanics"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 59
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
-linked_systems: ["Level Design", "Player Agency", "Combat", "Player Choice", "Game Balance", "Sound Effects"]
+linked_systems: ["Level Design", "Player Agency", "Combat", "Global Information", "Player Choice", "Game Balance"]
 ---
 
 # Game Mechanics
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `59`  
-> **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]], [[Player_Choice|Player Choice]], [[Game_Balance|Game Balance]], [[Sound_Effects|Sound Effects]]
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `59` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
+> **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]], [[Global_Information|Global Information]], [[Player_Choice|Player Choice]], [[Game_Balance|Game Balance]]
 
 ---
 
@@ -37,9 +39,11 @@ Oyunun temel mekaniklerini tanımlayan sistem.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Game Mechanics |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GameMechanicsSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Game Mechanics |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Characterization Through Mechanics: Hi, my name is Nisofka Stuk and this is Farlands, a series about video games and video game design. And today we'll talk about characterization through mechanics. In any artistic work,
@@ -70,9 +74,9 @@ Oyunun temel mekaniklerini tanımlayan sistem.
 - [[Level_Design|Level Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Player_Agency|Player Agency]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Combat]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
+- [[Global_Information|Global Information]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Player_Choice|Player Choice]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Game_Balance|Game Balance]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
-- [[Sound_Effects|Sound Effects]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 
 **Kaynak Analiz Referansları:** `[OLD] Farlands - Characterization Through Mechanics`, `Ask a Game Designer Anything #1 - Difficulty, Standardization, Depth`, `Building_Games_That_Can_Be_Understood_at_a_Glance`, `Good_Design_Bad_Design_Vol._4_-_The_Best_and_Worst_of_Video_Game_Graphic_Design_~_Design_Doc`, `How_Do_Games_Design_Around_No_Damage`
 

@@ -1,0 +1,62 @@
+# Automated Discoverability, Links & Zero-Leak QA Workflow
+name: Discoverability & Link QA
+
+on:
+  push:
+    branches: ["main", "master", "feat/*"]
+  pull_request:
+    branches: ["main", "master"]
+  workflow_dispatch:
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify Discovery Manifest, Robots, llms.txt & Zero Broken Links
+        run: |
+          python - << 'PY'
+          import json, re, sys
+          from pathlib import Path
+
+          root = Path(".")
+          required = [
+              "index.md", "README.md", "llms.txt", "llms-full.txt",
+              "discover.json", "robots.txt", "linked_systems_graph.md",
+              ".github/workflows/deploy.yml",
+          ]
+          missing = [f for f in required if not (root / f).exists()]
+          assert not missing, f"Missing required files: {missing}"
+
+          # Validate discover.json schema & local targets
+          manifest = json.loads((root / "discover.json").read_text(encoding="utf-8"))
+          assert manifest["counts"]["mechanics"] >= 100
+          for d in manifest["domains"]:
+              assert (root / d["file_path"]).exists(), f"Missing domain file: {d['file_path']}"
+          for m in manifest["mechanics"]:
+              assert (root / m["file_path"]).exists(), f"Missing mechanic file: {m['file_path']}"
+
+          # Verify zero secret/private file leaks
+          forbidden_exts = {".py", ".bat", ".sh", ".env"}
+          for p in root.rglob("*"):
+              if ".git" in p.parts or p.is_dir():
+                  continue
+              assert p.suffix.lower() not in forbidden_exts, f"Forbidden file in public repo: {p}"
+
+          # Verify zero broken local Markdown links across all .md docs
+          broken = []
+          for md_path in root.rglob("*.md"):
+              txt = re.sub(r"```[\s\S]*?```", "", md_path.read_text(encoding="utf-8", errors="replace"))
+              for match in re.finditer(r"\[[^\]]+\]\(([^)]+)\)", txt):
+                  href = match.group(1).strip()
+                  if href.startswith(("http://", "https://", "#", "mailto:")):
+                      continue
+                  if not (md_path.parent / href).exists() and not (root / href).exists():
+                      broken.append(f"{md_path}: {href}")
+          assert not broken, f"Broken markdown links: {broken[:10]}"
+          print(f"QA passed: {len(manifest['mechanics'])} mechanics, {len(manifest['domains'])} domains verified.")
+          PY

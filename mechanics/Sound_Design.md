@@ -1,17 +1,19 @@
 ---
 title: "Sound Design"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Sound Design (Diegetic Guidance, DESIGN). Linked systems: Diegetic Guidance, Level Design, Gameplay Mechanics."
 aliases: ["Sound Design"]
 domain: "Diegetic Guidance"
 department: "DESIGN"
 bundle: "Bundle_3"
 ku_count: 29
+dual_core: "50% Creative / 50% Technical"
 tags: [diegetic_guidance, design, bundle_3, 4-bucket-module]
 linked_systems: ["Diegetic Guidance", "Level Design", "Gameplay Mechanics"]
 ---
 
 # Sound Design
 
-> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `DESIGN` | **Evidence Units:** `29`  
+> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `DESIGN` | **Evidence Units:** `29` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Diegetic_Guidance|Diegetic Guidance]], [[Level_Design|Level Design]], [[Gameplay_Mechanics|Gameplay Mechanics]]
 
 ---
@@ -37,9 +39,11 @@ Oyunun ses tasarımı mekanizmaları
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Sound Design |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `SoundDesignCanvasGroupSort` | `10 - 60 Order` | `Int32` | Layer priority for Sound Design without triggering root canvas dirty rebuild |
+| `UiTransitionDuration` | `0.12 - 0.22 s` | `Float` | Responsive tween window preserving snappy player agency |
+| `MinAccessibleContrast` | `>= 4.5 : 1` | `Ratio` | WCAG AA text/icon contrast against dynamic gameplay backdrop |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Event delegate: Player -> World -> SoundDesign

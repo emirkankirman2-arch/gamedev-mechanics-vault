@@ -1,17 +1,19 @@
 ---
 title: "Procedural World Generation"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Procedural World Generation (World Building, WORLD_DEVELOPMENT). Linked systems: World Building, Level Design, Exploration."
 aliases: ["Procedural World Generation"]
 domain: "World Building"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
 ku_count: 46
+dual_core: "50% Creative / 50% Technical"
 tags: [world_building, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["World Building", "Level Design", "Exploration", "Permadeath & Meta-Progression"]
 ---
 
 # Procedural World Generation
 
-> **Domain:** [[World_Building|World Building]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `46`  
+> **Domain:** [[World_Building|World Building]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `46` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[World_Building|World Building]], [[Level_Design|Level Design]], [[Exploration]], [[Permadeath_Meta_Progression|Permadeath & Meta-Progression]]
 
 ---
@@ -42,6 +44,8 @@ Tamamen rastgele (pure random) üretilen dünyalar ruhsuz, anlamsız ve tekrarla
 | `CriticalPathConstraint` | `Guaranteed Solvable DAG` | `Validator` | BFS/A* reachability pass before spawn |
 | `SeedDeterminism` | `uint64 Master Seed` | `Int64` | Reproducible bug reports & daily runs |
 | `BiomeTransitionBlend` | `12 - 24 m Buffer Zone` | `Float` | Avoids jarring hard grid seams |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 3, `AI_SYNTHESIZED`: 1
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Metroidvania design mekanik sistemi: Hollow Knight is maybe one of the least innovative games on this list, but man does it deserve the spot. Not only is it the epitome of Metroidvania design, but it's also brilliant tra

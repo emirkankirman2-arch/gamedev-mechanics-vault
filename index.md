@@ -1,16 +1,18 @@
 ---
-title: "Game Mechanics Vault — Living Library (Updated Every 10K Videos)"
-tags: [index, home, gamedev-vault, living-library]
+title: "Game Mechanics Vault — AI-Ready Game Design Knowledge Graph"
+description: "Open-access 4-Bucket game mechanics and engine implementation knowledge graph (149 modules, 28 domains) for Unreal Engine 5, Unity 6, Godot 4, and AI MCP agents."
+tags: [index, home, gamedev-vault, living-library, ue5, unity6, godot4, mcp]
 ---
 
-# 🎮 Game Mechanics Vault — Living Library (Her 10.000 Videoda Güncellenen Yaşayan Kütüphane)
+# Game Mechanics Vault — AI-Ready Game Design Knowledge Graph
 
-Hoş geldiniz! **7/24 çalışan video analiz motorumuzla sürekli büyüyen ve her 10.000 videoda bir büyük güncelleme alan** bu yaşayan bilgi ağı, oyun mekaniklerini **Teori**, **Motor/Kod (UE5, Unity 6, Godot 4)**, **Game Juice** ve **Anti-Pattern** olmak üzere **4 eşit sepette** sunar ve `[[WikiLinks]]` bağlantılarıyla birbirine bağlar.
+Welcome! **Game Mechanics Vault** organizes **149 game mechanic modules** across **28 core domains** into a structured **4-Bucket Architecture** (**Theory**, **Engine & Code for UE5 / Unity 6 / Godot 4**, **Game Juice**, and **Anti-Patterns**) connected via a bidirectional `[[Linked Systems Graph]]`.
 
-- 💎 **Supporter Pack (Itch.io — `$0 or Donate`):** [Çevrimdışı Vault + UE5/Unity/Godot + AI CLI + MCP İndir](https://emirkankirman2353.itch.io/game-mechanics-systems-vault-ue5-unity-6-godot-4-aimcp)
-- 🔥 **Tam Master Rapor:** [[Real_Library_Showcase_5_Core_Mechanics|5 Kategori Master Raporu (Işık, Dünya, FPS, Çiftçilik, Mevsim/Doğa)]]
-- 🔗 **Tüm Bağlantı Ağı:** [[linked_systems_graph|Linked Systems Graph]]
-- 🤖 **AI / Cursor `@Docs` İndeksi:** [`llms.txt`](llms.txt) | [`llms-full.txt`](llms-full.txt)
+- **AI & Search Indexes:** [`llms.txt`](llms.txt) | [`llms-full.txt`](llms-full.txt) | [`discover.json`](discover.json) | [`robots.txt`](robots.txt)
+- **Raw GitHub Fallback:** [`llms.txt (raw)`](https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/llms.txt)
+- **Linked Network:** [[linked_systems_graph|Linked Systems Graph]]
+- **Supporter Pack (Itch.io — `$0 or Donate`):** [Offline Obsidian Vault + UE5/Unity/Godot CSVs + Local AI CLI + Zero-Key MCP Server](https://emirkankirman2353.itch.io/game-mechanics-systems-vault-ue5-unity-6-godot-4-aimcp)
+- **Showcase Report:** [[Real_Library_Showcase_5_Core_Mechanics|5-Category Core Corpus Showcase]]
 
 ---
 
@@ -51,7 +53,7 @@ Aşağıdaki özetler sentetik şablon değil; **7/24 çalışan analiz motorumu
 
 ---
 
-## ⭐ Öne Çıkan Çekirdek Mekanikler (Featured Mechanics)
+## ⭐ Featured Core Mechanics
 
 - [[Coyote_Time_Input_Buffering|Coyote Time & Input Buffering]] (`Traversal`)
 - [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]] (`Combat`)
@@ -68,7 +70,7 @@ Aşağıdaki özetler sentetik şablon değil; **7/24 çalışan analiz motorumu
 - [[Rollback_Netcode_Prediction|Rollback Netcode & Prediction]] (`Multiplayer`)
 - [[Permadeath_Meta_Progression|Permadeath & Meta-Progression]] (`Progression`)
 
-## 🗂️ 28 Oyun Tasarımı Alanı (28 Canonical Domains)
+## 🗂️ 28 Canonical Game Design Domains
 
 - [[Exploration]] — *Keşif ve Merak Döngüleri*
 - [[Player_Guidance|Player Guidance]] — *Oyuncu Yönlendirme Sistemleri*
@@ -98,6 +100,11 @@ Aşağıdaki özetler sentetik şablon değil; **7/24 çalışan analiz motorumu
 - [[Discovery]] — *Gizli Keşif ve Sır Tasarımı*
 - [[Risk_Reward|Risk & Reward]] — *Risk-Ödül Dengesi ve Gerilim*
 - [[Retention_Live_Systems|Retention & Live Systems]] — *Oyuncu Tutma ve Canlı Sistemler*
+
+---
+
+### 🇹🇷 Türkçe Özet
+Her mekanik sayfası 4 eşit sepette sunulur: **Sepet 1 (Teori)**, **Sepet 2 (UE5 / Unity 6 / Godot 4 Kod & Parametre Tablosu)**, **Sepet 3 (Game Juice & Duyusal UX)** ve **Sepet 4 (Anti-Pattern & Tasarım Tuzakları)**.
 
 ---
 

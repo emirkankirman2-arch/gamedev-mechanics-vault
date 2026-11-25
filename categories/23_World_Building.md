@@ -18,9 +18,9 @@ Cohesive faction ecology, systemic weather rules, architectural logic, and belie
 ## Bu Alandaki 4-Sepetli Mekanik Modülleri
 
 - [[Procedural_World_Generation|Procedural World Generation]] (`WORLD_DEVELOPMENT`, `46 KUs`)
-- [[Virtual_Home_Belonging_Hubs|Virtual Home & Belonging Hubs]] (`WORLD_DEVELOPMENT`, `18 KUs`)
-- [[Seasonal_Switch_Weather_Mechanics|Seasonal Switch & Weather Mechanics]] (`WORLD_DEVELOPMENT`, `151 KUs`)
-- [[World_Building|World Building]] (`WORLD_DEVELOPMENT`, `18 KUs`)
+- [[Virtual_Home_Belonging_Hubs|Virtual Home & Belonging Hubs]] (`WORLD_DEVELOPMENT`, `19 KUs`)
+- [[Seasonal_Switch_Weather_Mechanics|Seasonal Switch & Weather Mechanics]] (`WORLD_DEVELOPMENT`, `153 KUs`)
+- [[World_Building|World Building]] (`WORLD_DEVELOPMENT`, `19 KUs`)
 
 ---
 

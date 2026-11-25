@@ -1,17 +1,19 @@
 ---
 title: "Game A Week Teaching Students To Prototype"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Game A Week Teaching Students To Prototype (Level Design, DESIGN). Linked systems: Level Design, Game Development Process, Player Agency."
 aliases: ["Game A Week Teaching Students To Prototype"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 43
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Game Development Process", "Player Agency"]
 ---
 
 # Game A Week Teaching Students To Prototype
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `43`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `43` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Game_Development_Process|Game Development Process]], [[Player_Agency|Player Agency]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in Game_a_Week_-_Teaching_Students_to_Prototype
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Game A Week Teaching Students To Prototype |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GameAWeekTeachingSSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Game A Week Teaching Students To Prototype |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

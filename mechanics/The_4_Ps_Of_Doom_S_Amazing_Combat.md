@@ -1,17 +1,19 @@
 ---
 title: "The 4 Ps Of Doom S Amazing Combat"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for The 4 Ps Of Doom S Amazing Combat (Combat, DESIGN). Linked systems: Combat, Player Agency, Level Design."
 aliases: ["The 4 Ps Of Doom S Amazing Combat"]
 domain: "Combat"
 department: "DESIGN"
 bundle: "Bundle_2"
 ku_count: 30
+dual_core: "50% Creative / 50% Technical"
 tags: [combat, design, bundle_2, 4-bucket-module]
 linked_systems: ["Combat", "Player Agency", "Level Design"]
 ---
 
 # The 4 Ps Of Doom S Amazing Combat
 
-> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `30`  
+> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `30` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Combat]], [[Player_Agency|Player Agency]], [[Level_Design|Level Design]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in The_4_Ps_of_DOOM_s_Amazing_Combat.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for The 4 Ps Of Doom S Amazing Combat |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `The4PsOfDoomSAmaziWindowSec` | `0.12 - 0.28 s` | `Float` | Core input/state forgiveness window for The 4 Ps Of Doom S Amazing Combat |
+| `ResponseFeedbackDelay` | `<= 45 ms` | `Millisecond` | Audio-visual confirmation latency ceiling |
+| `StatePriorityTier` | `1 - 4 Tier` | `Int32` | Deterministic arbitration order for The 4 Ps Of Doom S Amazing Combat vs adjacent systems |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

@@ -1,18 +1,20 @@
 ---
 title: "Global Information"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Global Information (Level Design, DESIGN). Linked systems: Level Design, Game Design Systems, Game Loop."
 aliases: ["Global Information"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 35
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
-linked_systems: ["Level Design", "Game Design Systems", "Game Loop", "Animation", "Character Design"]
+linked_systems: ["Level Design", "Game Design Systems", "Game Loop", "Game Mechanics"]
 ---
 
 # Global Information
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `35`  
-> **Linked Systems:** [[Level_Design|Level Design]], [[Game_Design_Systems|Game Design Systems]], [[Game_Loop|Game Loop]], [[Animation]], [[Character_Design|Character Design]]
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `35` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
+> **Linked Systems:** [[Level_Design|Level Design]], [[Game_Design_Systems|Game Design Systems]], [[Game_Loop|Game Loop]], [[Game_Mechanics|Game Mechanics]]
 
 ---
 
@@ -37,9 +39,11 @@ Küresel Bilgi Haritası, oyunun temel yapısını oluşturan sistem.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Global Information |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GlobalInformationSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Global Information |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Küresel Bilgi Haritası: XCOM is one of my favourite game franchises of all time. It's got it all. Tense, tactical combat, deep strategic gameplay and a wide variety of things. Oh come on! That was a 95% shot! Ah, this ga
@@ -70,8 +74,7 @@ Küresel Bilgi Haritası, oyunun temel yapısını oluşturan sistem.
 - [[Level_Design|Level Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Game_Design_Systems|Game Design Systems]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Game_Loop|Game Loop]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
-- [[Animation]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
-- [[Character_Design|Character Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
+- [[Game_Mechanics|Game Mechanics]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 
 **Kaynak Analiz Referansları:** `Difficulty_By_Design-_X-COM_2_s_Endless_Arms_Race`, `What_Was_Disco_Elysium_Actually_About`, `Concrete_Jungle_Gym_-_Building_Traversal_in_Marvel_s_Spider-Man`, `Rewards_in_Video_Games`, `Balatro_s_Cursed_Design_Problem`
 

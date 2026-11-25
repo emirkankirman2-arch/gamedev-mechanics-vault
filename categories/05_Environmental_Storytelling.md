@@ -18,8 +18,9 @@ Prop placement, architectural decay, spatial vignettes, and visual juxtaposition
 ## Bu Alandaki 4-Sepetli Mekanik Modülleri
 
 - [[Shader_Rim_Silhouette|Shader Rim & Silhouette]] (`ART`, `64 KUs`)
-- [[Interactive_Wind_Vegetation_WPO_Shaders|Interactive Wind & Vegetation WPO Shaders]] (`ART`, `60 KUs`)
-- [[Environmental_Storytelling|Environmental Storytelling]] (`NARRATIVE_WORLD_STORY`, `12 KUs`)
+- [[Interactive_Wind_Vegetation_WPO_Shaders|Interactive Wind & Vegetation WPO Shaders]] (`ART`, `61 KUs`)
+- [[Art_Direction_Style_Pipelines_Stylized_PBR_Pixel_Art_Anime_Cel_Dark_Fantasy|Art Direction Style Pipelines — Stylized PBR, Pixel Art, Anime Cel & Dark Fantasy]] (`ART`, `12 KUs`)
+- [[Environmental_Storytelling|Environmental Storytelling]] (`NARRATIVE_WORLD_STORY`, `13 KUs`)
 
 ---
 

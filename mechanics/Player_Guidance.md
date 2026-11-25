@@ -1,17 +1,19 @@
 ---
 title: "Player Guidance"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Player Guidance (Player Guidance, UI_UX). Linked systems: Diegetic Guidance, Landmark Guidance, Tutorial & Onboarding."
 aliases: ["Player Guidance"]
 domain: "Player Guidance"
 department: "UI_UX"
 bundle: "Bundle_1"
 ku_count: 8
+dual_core: "55% Creative / 45% Technical"
 tags: [player_guidance, ui_ux, bundle_1, 4-bucket-module]
 linked_systems: ["Diegetic Guidance", "Landmark Guidance", "Tutorial & Onboarding", "Navigation", "Level Design", "Anti-Pattern Playbook"]
 ---
 
 # Player Guidance
 
-> **Domain:** [[Player_Guidance|Player Guidance]] | **Department:** `UI_UX` | **Evidence Units:** `8`  
+> **Domain:** [[Player_Guidance|Player Guidance]] | **Department:** `UI_UX` | **Evidence Units:** `8` | **Dual-Core Balance:** `55% Creative / 45% Technical`  
 > **Linked Systems:** [[Diegetic_Guidance|Diegetic Guidance]], [[Landmark_Guidance|Landmark Guidance]], [[Tutorial_Onboarding|Tutorial & Onboarding]], [[Navigation]], [[Level_Design|Level Design]], [[Anti_Pattern_Playbook|Anti-Pattern Playbook]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Diegetic Guidance", "Landmark Guidance", "Tutorial & Onboardin
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Agnostic] PuzzleDesignerComponent ile PuzzleSolverComponent arasında bir akış oluşturmak için bir state machine kullanın.

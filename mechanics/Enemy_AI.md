@@ -1,17 +1,19 @@
 ---
 title: "Enemy AI"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Enemy AI (Enemy AI, GAME_AI). Linked systems: Behavior Trees & Utility AI, Combat, Stealth."
 aliases: ["Enemy AI"]
 domain: "Enemy AI"
 department: "GAME_AI"
 bundle: "Bundle_4"
 ku_count: 14
+dual_core: "35% Creative / 65% Technical"
 tags: [enemy_ai, game_ai, bundle_4, 4-bucket-module]
 linked_systems: ["Behavior Trees & Utility AI", "Combat", "Stealth", "Boss Design", "Parry & Deflect Windows", "Dynamic Difficulty Adjustment"]
 ---
 
 # Enemy AI
 
-> **Domain:** [[Enemy_AI|Enemy AI]] | **Department:** `GAME_AI` | **Evidence Units:** `14`  
+> **Domain:** [[Enemy_AI|Enemy AI]] | **Department:** `GAME_AI` | **Evidence Units:** `14` | **Dual-Core Balance:** `35% Creative / 65% Technical`  
 > **Linked Systems:** [[Behavior_Trees_Utility_AI|Behavior Trees & Utility AI]], [[Combat]], [[Stealth]], [[Boss_Design|Boss Design]], [[Parry_Deflect_Windows|Parry & Deflect Windows]], [[Dynamic_Difficulty_Adjustment|Dynamic Difficulty Adjustment]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Behavior Trees & Utility AI", "Combat", "Stealth", "Boss Desig
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Düşmanların oyuncunun hareketlerini taklit etmesine izin veren oyun sistemleri: and also make a weird sort of aah noise. These beak-faced enemies only move when you do. These stalactites work in real time and will fall w

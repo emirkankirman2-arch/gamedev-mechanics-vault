@@ -1,17 +1,19 @@
 ---
 title: "Interactive Wind & Vegetation WPO Shaders"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Interactive Wind & Vegetation WPO Shaders (Environmental Storytelling, ART). Linked systems: Seasonal Switch & Weather Mechanics, Volumetric Lighting & Darkness, Shader Rim & Silhouette."
 aliases: ["Interactive Wind & Vegetation WPO Shaders"]
 domain: "Environmental Storytelling"
 department: "ART"
 bundle: "Bundle_3"
-ku_count: 60
+ku_count: 61
+dual_core: "71% Creative / 29% Technical"
 tags: [environmental_storytelling, art, bundle_3, 4-bucket-module]
 linked_systems: ["Seasonal Switch & Weather Mechanics", "Volumetric Lighting & Darkness", "Shader Rim & Silhouette", "World Building"]
 ---
 
 # Interactive Wind & Vegetation WPO Shaders
 
-> **Domain:** [[Environmental_Storytelling|Environmental Storytelling]] | **Department:** `ART` | **Evidence Units:** `60`  
+> **Domain:** [[Environmental_Storytelling|Environmental Storytelling]] | **Department:** `ART` | **Evidence Units:** `61` | **Dual-Core Balance:** `71% Creative / 29% Technical`  
 > **Linked Systems:** [[Seasonal_Switch_Weather_Mechanics|Seasonal Switch & Weather Mechanics]], [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]], [[Shader_Rim_Silhouette|Shader Rim & Silhouette]], [[World_Building|World Building]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Seasonal Switch & Weather Mechanics", "Volumetric Lighting & D
 | `CosineFalloffExponent` | `1.8 - 2.5` | `Shader Scalar` | Stiff root, flexible canopy weight distribution |
 | `DivergingNeighborPhaseRad` | `0.25 - 0.60 rad` | `Per-Instance Float` | Breaks robotic synchronized grass waving |
 | `HeightFieldSnowCompress` | `0.0 - 0.35 m` | `RenderTarget` | Persistent actor footprint & foliage pushdown |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 5
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Backtracking mekanik sisteminin temel tasarım amacı ve işlevi: Instead of extrinsic abilities that give you access to blocked areas like in Hollow Knight, in outer wilds you're gaining access to areas thanks to the knowl

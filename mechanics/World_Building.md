@@ -1,17 +1,19 @@
 ---
 title: "World Building"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for World Building (World Building, WORLD_DEVELOPMENT). Linked systems: Environmental Storytelling, Exploration, Procedural World Generation."
 aliases: ["World Building"]
 domain: "World Building"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
-ku_count: 18
+ku_count: 19
+dual_core: "50% Creative / 50% Technical"
 tags: [world_building, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["Environmental Storytelling", "Exploration", "Procedural World Generation", "Quest Design", "Farming & Seasonal Loops", "Virtual Home & Belonging Hubs"]
 ---
 
 # World Building
 
-> **Domain:** [[World_Building|World Building]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `18`  
+> **Domain:** [[World_Building|World Building]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `19` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Environmental_Storytelling|Environmental Storytelling]], [[Exploration]], [[Procedural_World_Generation|Procedural World Generation]], [[Quest_Design|Quest Design]], [[Farming_Seasonal_Loops|Farming & Seasonal Loops]], [[Virtual_Home_Belonging_Hubs|Virtual Home & Belonging Hubs]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Environmental Storytelling", "Exploration", "Procedural World 
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Event delegate: Player -> World -> WorldBuilding

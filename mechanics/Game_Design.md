@@ -1,17 +1,19 @@
 ---
 title: "Game Design"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Game Design (Level Design, DESIGN). Linked systems: Level Design, Sound Effects, Combat."
 aliases: ["Game Design"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 139
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Sound Effects", "Combat", "Exploration", "Resource Management", "Game Maker S Toolkit In 2019"]
 ---
 
 # Game Design
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `139`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `139` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Sound_Effects|Sound Effects]], [[Combat]], [[Exploration]], [[Resource_Management|Resource Management]], [[Game_Maker_S_Toolkit_In_2019|Game Maker S Toolkit In 2019]]
 
 ---
@@ -37,9 +39,11 @@ Game Design mekanik sistemi.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Game Design |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GameDesignSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Game Design |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] State machine mantığı ile karakterin moral durumunu güncelleme

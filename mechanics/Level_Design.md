@@ -1,17 +1,19 @@
 ---
 title: "Level Design"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Level Design (Level Design, WORLD_DEVELOPMENT). Linked systems: Navigation, Landmark Guidance, Traversal."
 aliases: ["Level Design"]
 domain: "Level Design"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
-ku_count: 117
+ku_count: 118
+dual_core: "62% Creative / 38% Technical"
 tags: [level_design, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["Navigation", "Landmark Guidance", "Traversal", "Vertical Level Architecture", "Coyote Time & Input Buffering", "Procedural World Generation"]
 ---
 
 # Level Design
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `117`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `118` | **Dual-Core Balance:** `62% Creative / 38% Technical`  
 > **Linked Systems:** [[Navigation]], [[Landmark_Guidance|Landmark Guidance]], [[Traversal]], [[Vertical_Level_Architecture|Vertical Level Architecture]], [[Coyote_Time_Input_Buffering|Coyote Time & Input Buffering]], [[Procedural_World_Generation|Procedural World Generation]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Navigation", "Landmark Guidance", "Traversal", "Vertical Level
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] difficulty_level = player_stats.get_difficulty_level()

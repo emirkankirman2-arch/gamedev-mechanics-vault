@@ -1,17 +1,19 @@
 ---
 title: "Movement"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Movement (Combat, DESIGN). Linked systems: Combat, Player Agency, Level Design."
 aliases: ["Movement"]
 domain: "Combat"
 department: "DESIGN"
 bundle: "Bundle_2"
 ku_count: 21
+dual_core: "50% Creative / 50% Technical"
 tags: [combat, design, bundle_2, 4-bucket-module]
 linked_systems: ["Combat", "Player Agency", "Level Design"]
 ---
 
 # Movement
 
-> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `21`  
+> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `21` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Combat]], [[Player_Agency|Player Agency]], [[Level_Design|Level Design]]
 
 ---
@@ -37,9 +39,11 @@ linked_systems: ["Combat", "Player Agency", "Level Design"]
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Movement |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `MovementWindowSec` | `0.12 - 0.28 s` | `Float` | Core input/state forgiveness window for Movement |
+| `ResponseFeedbackDelay` | `<= 45 ms` | `Millisecond` | Audio-visual confirmation latency ceiling |
+| `StatePriorityTier` | `1 - 4 Tier` | `Int32` | Deterministic arbitration order for Movement vs adjacent systems |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Cursed Dj mekanik sisteminin temel tasarım amacı ve işlevi: Recording myself dancing is inspiration for the movements and giggling to myself, doodling. It was like a capsule of a lot of my interests. These past few month

@@ -1,17 +1,19 @@
 ---
 title: "Game Loop"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Game Loop (Level Design, DESIGN). Linked systems: Level Design, Discovery, Gameplay Mechanics."
 aliases: ["Game Loop"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 23
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Discovery", "Gameplay Mechanics", "Player Experience", "Global Information"]
 ---
 
 # Game Loop
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `23`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `23` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Discovery]], [[Gameplay_Mechanics|Gameplay Mechanics]], [[Player_Experience|Player Experience]], [[Global_Information|Global Information]]
 
 ---
@@ -37,9 +39,11 @@ Oyun döngüsü, oyunun temel yapısını oluşturan sistem.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Game Loop |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GameLoopSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Game Loop |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Game Loop sisteminin temel amacı, oyunun genel döngüsünü belirlemek için oyun döngüsü sistemlerini kullanmaktır: Overcoming the travel guides you to more places to discover, which leads you to more collectibles as milest

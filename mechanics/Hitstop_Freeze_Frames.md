@@ -1,17 +1,19 @@
 ---
 title: "Hitstop & Freeze Frames"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Hitstop & Freeze Frames (Combat, ANIMATION). Linked systems: Combat, Camera Trauma & Screenshake, Parry & Deflect Windows."
 aliases: ["Hitstop & Freeze Frames"]
 domain: "Combat"
 department: "ANIMATION"
 bundle: "Bundle_3"
-ku_count: 142
+ku_count: 251
+dual_core: "55% Creative / 45% Technical"
 tags: [combat, animation, bundle_3, 4-bucket-module]
 linked_systems: ["Combat", "Camera Trauma & Screenshake", "Parry & Deflect Windows", "Adaptive Audio & Stems", "First-Person Animation & Terminal Ballistics"]
 ---
 
 # Hitstop & Freeze Frames
 
-> **Domain:** [[Combat]] | **Department:** `ANIMATION` | **Evidence Units:** `142`  
+> **Domain:** [[Combat]] | **Department:** `ANIMATION` | **Evidence Units:** `251` | **Dual-Core Balance:** `55% Creative / 45% Technical`  
 > **Linked Systems:** [[Combat]], [[Camera_Trauma_Screenshake|Camera Trauma & Screenshake]], [[Parry_Deflect_Windows|Parry & Deflect Windows]], [[Adaptive_Audio_Stems|Adaptive Audio & Stems]], [[First_Person_Animation_Terminal_Ballistics|First-Person Animation & Terminal Ballistics]]
 
 ---
@@ -44,6 +46,8 @@ linked_systems: ["Combat", "Camera Trauma & Screenshake", "Parry & Deflect Windo
 | `VictimJitterAmplitude` | `2.0 - 5.0 cm` | `Vector Offset Curve` | High-frequency sine shake on frozen victim mesh |
 | `TimeDilationCurve` | `0.01 -> 1.0 EaseOut` | `UCurveFloat / AnimationCurve` | Smooth exit avoids jarring resume snap |
 | `CameraFOVPunch` | `-3.5 deg for 0.09 s` | `Float Curve` | Subtle micro-zoom inward on heavy impact |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 5
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Hitstop, oyuncunun hareketini durdurur ve kontrolünü sağlar: intensity and also the direction. In Celeste, the camera wobbles in the same direction as Madeline's dash to really sell the speed and power of her special mov

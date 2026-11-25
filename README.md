@@ -1,40 +1,56 @@
-# 🎮 Game Mechanics Vault — Living Library (Updated Every 10K Videos)
+# Game Mechanics Vault — AI-Ready Game Design Knowledge Graph
 
-> **Bilingual Game Design Knowledge Graph (EN & TR) — Continuously Growing 24/7 • Major Release Every 10,000 Analyzed Videos**  
-> **4-Bucket Architecture:** Theory (25%) • Engine/Code (25%) • Game Juice (25%) • Anti-Patterns (25%)
+> **Open-Access Game Mechanics & Engine Architecture Reference**  
+> **4-Bucket Architecture:** Theory (25%) • Engine/Code (25%) • Game Juice (25%) • Anti-Patterns (25%)  
+> **Verified Scale:** `149` mechanic modules across `28` canonical game design domains • **Engines:** Unreal Engine 5, Unity 6, Godot 4 • **MCP Ready**
 
 [![Built with Quartz 4](https://img.shields.io/badge/Built%20with-Quartz%204-7c3aed)](https://quartz.jzhao.xyz/)
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-WikiLinks%20Graph-483699)](https://obsidian.md/)
-[![Living Library](https://img.shields.io/badge/Living%20Library-Updated%20Every%2010K%20Videos-10b981)](https://emirkankirman2353.itch.io/game-mechanics-systems-vault-ue5-unity-6-godot-4-aimcp)
+[![MCP Ready](https://img.shields.io/badge/MCP-Zero%20Key%20Server-0ea5e9)](https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/llms.txt)
 [![Support on Itch.io](https://img.shields.io/badge/Support-Itch.io%20Supporter%20Pack-fa5c5c)](https://emirkankirman2353.itch.io/game-mechanics-systems-vault-ue5-unity-6-godot-4-aimcp)
 
 ---
 
-## 🌍 What Is This? (English)
+## Why Developers & AI Agents Use This Vault
 
-**Game Mechanics Vault** is a **Living Library** powered by a **24/7 automated game-dev video dissection engine** — delivering a major corpus expansion **every 10,000 analyzed videos**. It structures **144+ core game mechanics** across **28 game design domains** into an interconnected knowledge graph distilled from real postmortems, GDC talks, and technical engine dissections.
+**Game Mechanics Vault** turns scattered video dissections and technical postmortems into deterministic, cross-linked engineering specs for **Unreal Engine 5**, **Unity 6**, and **Godot 4**. Instead of vague design prose, every mechanic module separates theory from concrete engine components, numeric ranges, sensory feel hooks, and failure-mode anti-patterns.
 
-Every mechanic page uses a strict **4-Bucket Architecture**:
-1. **Theory & Heuristics (25%)** — Cognitive psychology, design intent, and systemic rules.
-2. **Engine & Code (25% — UE5 / Unity 6 / Godot 4)** — Concrete component names and numerical parameter tables (Floats, Curves, Raycasts, WPO Vertex Shaders).
-3. **Game Juice & Sensory UX (25%)** — Hitstop durations, trauma screenshake, SFX cues, and shader rim highlights.
-4. **Anti-Patterns & Failure Modes (25%)** — Common traps, tautologies, and edge cases to avoid.
+### Architecture Overview (Preserved 4-Bucket + Linked Systems Graph)
 
-### 🤖 AI-Ready (`llms.txt`)
-Point **ChatGPT**, **Claude**, **Gemini**, or **Cursor (`@Docs`)** directly to:
-- `/llms.txt` — Structured AI sitemap & `linked_systems` index.
-- `/llms-full.txt` — Clean, full plain-text vault context.
+```mermaid
+flowchart LR
+    M["Mechanic Module (1 of 149)"] --> B1["1. Theory & Heuristics (25%)"]
+    M --> B2["2. Engine & Code: UE5 / Unity 6 / Godot 4 (25%)"]
+    M --> B3["3. Game Juice, VFX & Audio UX (25%)"]
+    M --> B4["4. Anti-Patterns & Edge Cases (25%)"]
+    M <--> LSG["Linked Systems Graph (bidirectional WikiLinks across 28 domains)"]
+```
+
+### Real Output Example (`Parry & Deflect Windows`)
+- **Theory:** Risk-reward timing window rewarding active reads over passive blocking.
+- **Engine/Code (`UE5 / Unity 6 / Godot 4`):** `ParryActiveWindow = 0.14 - 0.22 s`, `PostureDamageOnParry = 25% - 40%`, `AnimNotifyState` / `GameplayTag`.
+- **Game Juice:** Golden spark burst + ascending pitch chime + `0.08 s` heavy hitstop.
+- **Anti-Pattern:** Narrowing or hiding enemy windup below the `220 ms` human reaction floor.
 
 ---
 
-## 🇹🇷 Bu Proje Nedir? (Türkçe — Her 10K Videoda Güncellenen Yaşayan Kütüphane)
+## AI & LLM Discoverability (`llms.txt` + `discover.json` + MCP)
 
-**Game Mechanics Vault**, arka planda **7/24 kesintisiz çalışan analiz motoruyla sürekli büyüyen ve her 10.000 videoda bir büyük sürüm güncellemesi alan yaşayan bir oyun tasarımı kütüphanesidir.** **144+ mekanik modülünü** ve **28 oyun tasarımı disiplinini** `[[WikiLinks]]` bağlantı ağıyla açık erişimli olarak sunar.
+Point **ChatGPT**, **Claude**, **Gemini**, **Perplexity**, or **Cursor (`@Docs`)** to these verified endpoints:
+- **Pages Root:** `https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/`
+- **AI Entry Index (`llms.txt`):** `https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/llms.txt` ([Raw GitHub Fallback](https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/llms.txt))
+- **Full Plain-Text Corpus (`llms-full.txt`):** `https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/llms-full.txt` ([Raw GitHub Fallback](https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/llms-full.txt))
+- **Read-Only Discovery Manifest (`discover.json`):** `https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/discover.json` ([Raw GitHub Fallback](https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/discover.json))
 
-### Gerçek Veritabanından Örnek Sorgular
-- *"God of War rüzgar ve bitki örtüsü WPO shader sistemini Zelda: Oracle of Seasons mevsim geçişiyle nasıl birleştiririm?"* -> [[Real_Library_Showcase_5_Core_Mechanics|5 Kategori Master Raporu]]
-- *"Overwatch Gameplay First FPS animasyon katmanları ile CS:GO Terminal Ballistics duvar delme mekaniğini nasıl kurarım?"* -> [[Combat]] + [[Camera Trauma & Screenshake]]
-- *"No Man's Sky Uber/Domain Warping Noise ve Cognitive Maps ile pusulasız dünya nasıl tasarlanır?"* -> [[Mental Mapping]] + [[Procedural World Generation]]
+### Example AI Prompts & Citation Format
+- *"Using Game Mechanics Vault (`llms.txt`), design a Soulslike Parry system linked to Boss Telegraphs for Unreal Engine 5 with explicit millisecond parameters and anti-patterns."*
+- **Recommended Citation:** `Source: Game Mechanics Vault — <Mechanic Title> (https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/<Slug>)`
+
+---
+
+## 🇹🇷 Türkçe Özet (Her 10K Videoda Güncellenen Yaşayan Kütüphane)
+
+**Game Mechanics Vault**, **149 mekanik modülünü** ve **28 oyun tasarımı disiplinini** 4 eşit sepette (`Teori`, `Motor/Kod`, `Game Juice`, `Anti-Pattern`) ve çift yönlü `[[WikiLinks]]` grafiğinde açık erişimli olarak sunar.
 
 ---
 
@@ -75,10 +91,10 @@ Aşağıdaki özetler sentetik şablon değil; **7/24 çalışan analiz motorumu
 
 ---
 
-## 💎 Supporter Pack (Offline Vault + Engine Tables + Local AI CLI + MCP Server)
+## 💎 Supporter Pack (Offline Obsidian Vault + Engine CSVs + Local AI CLI + MCP Server)
 
-Want the **offline Obsidian Vault**, **UE5/Unity 6/Godot 4 CSV & C++/GDScript templates**, **6 AI Drag-and-Drop Bundles** (for ChatGPT/Claude/NotebookLM), **Local CLI (`ask_vault.py`)**, and **Zero-Key MCP Server** — including future **10K-video milestone updates**?
+Want the **offline Obsidian Vault**, **UE5/Unity 6/Godot 4 CSV & C++/C#/GDScript templates**, **6 AI Drag-and-Drop Bundles**, **Local CLI (`ask_vault.py`)**, and **Zero-Key MCP Server (`gamedev_vault_mcp.py`)**?
 
-👉 **[Download & Support on Itch.io ($0 or Donate)](https://emirkankirman2353.itch.io/game-mechanics-systems-vault-ue5-unity-6-godot-4-aimcp)**  
-📦 **[GitHub Repository](https://github.com/emirkankirman2-arch/gamedev-mechanics-vault)**  
-🌐 **[Interactive Web Graph (GitHub Pages)](https://emirkankirman2-arch.github.io/gamedev-mechanics-vault)**
+- **[Download & Support on Itch.io ($0 or Donate)](https://emirkankirman2353.itch.io/game-mechanics-systems-vault-ue5-unity-6-godot-4-aimcp)**
+- **[GitHub Repository](https://github.com/emirkankirman2-arch/gamedev-mechanics-vault)**
+- **[Interactive Web Graph (GitHub Pages)](https://emirkankirman2-arch.github.io/gamedev-mechanics-vault)**
