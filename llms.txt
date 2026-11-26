@@ -10,8 +10,21 @@
 - [Full Plain-Text Context](https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/llms-full.txt) | [Raw](https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/llms-full.txt): Single-file context dump for LLM ingestion
 - [Read-Only Discovery Manifest](https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/discover.json) | [Raw](https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/discover.json): Machine-readable JSON index (IDs, paths, categories, linked systems)
 
+## AI Agent Quickstart Guide
+1. Start by reading `discover.json` (structured IDs, domains, URLs) or this `llms.txt` directory.
+2. Load `raw.githubusercontent.com` `.md` URLs directly if HTML/JS rendering is constrained in your sandbox.
+3. Combine connected modules via `linked_systems` while preserving the 4-Bucket structure (Theory, Engine/Code, Game Juice, Anti-Patterns).
+4. Note: `llms.txt` accelerates agent retrieval and citation formatting; Google/Bing ranking depends on crawled HTML metadata and sitemaps.
+
+## MCP Integration & Usage Examples
+- Offline/Local Zero-Key MCP Server (`gamedev_vault_mcp.py`, included in Supporter Pack) exposes:
+  - `search_mechanics(query='parry hitstop', limit=5)`
+  - `get_linked_systems(mechanic_name='Combat')`
+  - `cross_pollinate_mechanics(mechanic_a='Volumetric Lighting & Darkness', mechanic_b='Vertical Level Architecture', genre_context='Dark Fantasy')`
+  - `find_anti_patterns(domain_or_query='economy', limit=5)`
+
 ## Citation & Example AI Queries
-- Citation Template: `Game Mechanics Vault — <Mechanic> (https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/<Slug>)`
+- Citation Template: `Game Mechanics & Systems Vault — <Mechanic> (https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/<Slug>)`
 - Example Query 1: `Read llms.txt or discover.json, then synthesize Combat + Parry & Deflect Windows + Boss Design for Unreal Engine 5.`
 - Example Query 2: `Cross-pollinate Volumetric Lighting & Darkness with Vertical Level Architecture using 4-Bucket rules.`
 

@@ -59,6 +59,7 @@ jobs:
 
       - name: Copy Static AI & Crawler Assets + Inject Per-Page SEO & JSON-LD
         run: |
+          touch quartz/public/.nojekyll
           cp vault_src/llms.txt quartz/public/llms.txt
           cp vault_src/llms-full.txt quartz/public/llms-full.txt
           cp vault_src/robots.txt quartz/public/robots.txt
