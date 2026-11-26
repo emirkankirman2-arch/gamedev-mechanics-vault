@@ -131,9 +131,7 @@ jobs:
                   extra_head.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
 
               if extra_head:
-                  raw = raw.replace("</head>", "
-".join(extra_head) + "
-</head>", 1)
+                  raw = raw.replace("</head>", "\n".join(extra_head) + "\n</head>", 1)
                   hp.write_text(raw, encoding="utf-8")
                   injected += 1
           print(f"SEO/JSON-LD postprocess injected headers into {injected} HTML files.")
