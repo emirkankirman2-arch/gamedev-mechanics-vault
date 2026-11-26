@@ -1,17 +1,19 @@
 ---
 title: "Volumetric Lighting & Darkness"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Volumetric Lighting & Darkness (Diegetic Guidance, ART). Linked systems: Diegetic Guidance, Stealth, Shader Rim & Silhouette."
 aliases: ["Volumetric Lighting & Darkness"]
 domain: "Diegetic Guidance"
 department: "ART"
 bundle: "Bundle_3"
-ku_count: 58
+ku_count: 60
+dual_core: "77% Creative / 23% Technical"
 tags: [diegetic_guidance, art, bundle_3, 4-bucket-module]
 linked_systems: ["Diegetic Guidance", "Stealth", "Shader Rim & Silhouette", "Landmark Guidance", "Environmental Storytelling", "Camera Trauma & Screenshake"]
 ---
 
 # Volumetric Lighting & Darkness
 
-> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `ART` | **Evidence Units:** `58`  
+> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `ART` | **Evidence Units:** `60` | **Dual-Core Balance:** `77% Creative / 23% Technical`  
 > **Linked Systems:** [[Diegetic_Guidance|Diegetic Guidance]], [[Stealth]], [[Shader_Rim_Silhouette|Shader Rim & Silhouette]], [[Landmark_Guidance|Landmark Guidance]], [[Environmental_Storytelling|Environmental Storytelling]], [[Camera_Trauma_Screenshake|Camera Trauma & Screenshake]]
 
 ---
@@ -44,6 +46,8 @@ Karanlık fantezi ve korku/FPS oyunlarında ışık yalnızca atmosferik bir sü
 | `RimLightFresnelPower` | `3.5 - 5.5` | `Shader Scalar` | Separates enemy silhouette in pitch darkness |
 | `TorchFlickerFrequency` | `6.0 - 11.0 Hz` | `Noise Curve` | Subtle organic intensity +-12% modulation |
 | `StealthLightThreshold` | `0.22 Normalized Lux` | `Float` | Visibility detection cutoff for AI stealth |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 5
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] {'stateMachine': 'CinematicEnvironmentProductionStateMachine', 'eventDelegates': ['OnCinematicEnvironmentProductionEvent', 'OnArtExperienceEvent']}

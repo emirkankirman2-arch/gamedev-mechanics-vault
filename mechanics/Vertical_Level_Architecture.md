@@ -1,17 +1,19 @@
 ---
 title: "Vertical Level Architecture"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Vertical Level Architecture (Level Design, WORLD_DEVELOPMENT). Linked systems: Level Design, Landmark Guidance, Navigation."
 aliases: ["Vertical Level Architecture"]
 domain: "Level Design"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
-ku_count: 203
+ku_count: 204
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Landmark Guidance", "Navigation", "Traversal", "Volumetric Lighting & Darkness", "Mental Mapping"]
 ---
 
 # Vertical Level Architecture
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `203`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `204` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Landmark_Guidance|Landmark Guidance]], [[Navigation]], [[Traversal]], [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]], [[Mental_Mapping|Mental Mapping]]
 
 ---
@@ -44,6 +46,8 @@ linked_systems: ["Level Design", "Landmark Guidance", "Navigation", "Traversal",
 | `ShortcutUnlockRatio` | `1 loop / 3-5 min play` | `Pacing Cadence` | Connects deep wing back to central bonfire/hub |
 | `DropDownSafeHeight` | `6.0 m Max Free Fall` | `Float` | Avoids accidental instant-death leaps |
 | `NavMeshJumpLinkDist` | `3.5 - 7.0 m` | `AI Link Width` | Allows enemies to pursue across tiers |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 5
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] difficulty_level = player_stats.get_difficulty_level()

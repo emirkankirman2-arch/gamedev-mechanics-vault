@@ -17,6 +17,7 @@ Multi-phase escalation, arena geometry shifts, punish windows, and rhythm-testin
 
 ## Bu Alandaki 4-Sepetli Mekanik Modülleri
 
+- [[Boss_Enemy_Design_Visual_Tells_Silhouettes_Phase_Clarity|Boss & Enemy Design — Visual Tells, Silhouettes & Phase Clarity]] (`ART`, `112 KUs`)
 - [[Boss_Design|Boss Design]] (`DESIGN`, `8 KUs`)
 
 ---

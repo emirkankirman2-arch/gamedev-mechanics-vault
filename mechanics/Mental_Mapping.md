@@ -1,17 +1,19 @@
 ---
 title: "Mental Mapping"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Mental Mapping (Navigation, WORLD_DEVELOPMENT). Linked systems: Navigation, Landmark Guidance, Vertical Level Architecture."
 aliases: ["Mental Mapping"]
 domain: "Navigation"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
 ku_count: 58
+dual_core: "50% Creative / 50% Technical"
 tags: [navigation, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["Navigation", "Landmark Guidance", "Vertical Level Architecture", "Environmental Storytelling", "Diegetic Guidance"]
 ---
 
 # Mental Mapping
 
-> **Domain:** [[Navigation]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `58`  
+> **Domain:** [[Navigation]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `58` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Navigation]], [[Landmark_Guidance|Landmark Guidance]], [[Vertical_Level_Architecture|Vertical Level Architecture]], [[Environmental_Storytelling|Environmental Storytelling]], [[Diegetic_Guidance|Diegetic Guidance]]
 
 ---
@@ -42,6 +44,8 @@ Oyuncular mini-harita okuna baktıklarında dünyaya değil, ekranın köşesind
 | `DistrictPaletteShift` | `Hue Shift >= 30 deg` | `Color Theory` | Each wing has distinct lighting & architecture |
 | `AnchorVisibilityRadius` | `300 - 1200 m` | `LOD Distance` | Macro landmark stays silhouetted at horizon |
 | `WeenieGuidancePull` | `2 - 3 Visual Layers` | `Composition` | Foreground -> Midground -> Vista Hierarchy |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncunun oyun dünyasını anlama ve navigasyonunu sağlayan sistem: We can use a toolkit using paths, landmarks, districts, edges and nodes to make sure that our spaces are robust and can actually foster these robust cogni

@@ -1,17 +1,19 @@
 ---
 title: "Stealth"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Stealth (Stealth, GAME_AI). Linked systems: Enemy AI, Volumetric Lighting & Darkness, Level Design."
 aliases: ["Stealth"]
 domain: "Stealth"
 department: "GAME_AI"
 bundle: "Bundle_4"
 ku_count: 37
+dual_core: "35% Creative / 65% Technical"
 tags: [stealth, game_ai, bundle_4, 4-bucket-module]
 linked_systems: ["Enemy AI", "Volumetric Lighting & Darkness", "Level Design", "Player Agency", "Behavior Trees & Utility AI", "Adaptive Audio & Stems"]
 ---
 
 # Stealth
 
-> **Domain:** [[Stealth]] | **Department:** `GAME_AI` | **Evidence Units:** `37`  
+> **Domain:** [[Stealth]] | **Department:** `GAME_AI` | **Evidence Units:** `37` | **Dual-Core Balance:** `35% Creative / 65% Technical`  
 > **Linked Systems:** [[Enemy_AI|Enemy AI]], [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]], [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Behavior_Trees_Utility_AI|Behavior Trees & Utility AI]], [[Adaptive_Audio_Stems|Adaptive Audio & Stems]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Enemy AI", "Volumetric Lighting & Darkness", "Level Design", "
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Role-Playing: side quest that takes place in this hotel to see how developer Obsidian packs so many opportunities for role-playing into just one quest. Because, while you perhaps wouldn't know it to look at full-out four

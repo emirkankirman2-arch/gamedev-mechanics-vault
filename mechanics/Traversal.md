@@ -1,17 +1,19 @@
 ---
 title: "Traversal"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Traversal (Traversal, DESIGN). Linked systems: Coyote Time & Input Buffering, Level Design, Camera & Player Perspective."
 aliases: ["Traversal"]
 domain: "Traversal"
 department: "DESIGN"
 bundle: "Bundle_2"
 ku_count: 8
+dual_core: "50% Creative / 50% Technical"
 tags: [traversal, design, bundle_2, 4-bucket-module]
 linked_systems: ["Coyote Time & Input Buffering", "Level Design", "Camera & Player Perspective", "Combat", "Vertical Level Architecture", "Navigation"]
 ---
 
 # Traversal
 
-> **Domain:** [[Traversal]] | **Department:** `DESIGN` | **Evidence Units:** `8`  
+> **Domain:** [[Traversal]] | **Department:** `DESIGN` | **Evidence Units:** `8` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Coyote_Time_Input_Buffering|Coyote Time & Input Buffering]], [[Level_Design|Level Design]], [[Camera_Player_Perspective|Camera & Player Perspective]], [[Combat]], [[Vertical_Level_Architecture|Vertical Level Architecture]], [[Navigation]]
 
 ---
@@ -40,6 +42,8 @@ linked_systems: ["Coyote Time & Input Buffering", "Level Design", "Camera & Play
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncunun oyun dünyasını keşfetmesine ve hareket etmesine izin veren sistem: something early in, something easy and early can, even if it's irrelevant detail like responding, can make a big difference. So near the beginn

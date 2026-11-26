@@ -1,17 +1,19 @@
 ---
 title: "Game Design Systems"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Game Design Systems (Level Design, DESIGN). Linked systems: Level Design, Character Development, Enemy Design."
 aliases: ["Game Design Systems"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 19
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Character Development", "Enemy Design", "Sound Effects", "Visual Effects", "Global Information"]
 ---
 
 # Game Design Systems
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `19`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `19` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Character_Development|Character Development]], [[Enemy_Design|Enemy Design]], [[Sound_Effects|Sound Effects]], [[Visual_Effects|Visual Effects]], [[Global_Information|Global Information]]
 
 ---
@@ -37,9 +39,11 @@ Oyunun tasarım sistemleri, oyuncunun deneyimini şekillendiren sistem.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Game Design Systems |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GameDesignSystemsVoiceStealLimit` | `4 - 12 Voices` | `Int32` | Prevents channel saturation during clustered Game Design Systems events |
+| `DynamicDuckingDb` | `-3.0 to -6.5 dB` | `Float` | Preserves dialogue & critical telegraph clarity in combat |
+| `PitchVarianceSemitones` | `+/- 1.2 st` | `Float` | Eliminates repetitive ear fatigue across rapid triggers |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyun dünyası ile etkileşim kontrol eden state machine.

@@ -17,7 +17,7 @@ Currency faucets vs. sinks, inflation containment, scarcity friction, and meanin
 
 ## Bu Alandaki 4-Sepetli Mekanik Modülleri
 
-- [[Farming_Seasonal_Loops|Farming & Seasonal Loops]] (`ECONOMY`, `115 KUs`)
+- [[Farming_Seasonal_Loops|Farming & Seasonal Loops]] (`ECONOMY`, `220 KUs`)
 - [[Economy]] (`ECONOMY`, `8 KUs`)
 
 ---

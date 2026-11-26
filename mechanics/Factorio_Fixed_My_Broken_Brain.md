@@ -1,17 +1,19 @@
 ---
 title: "Factorio Fixed My Broken Brain"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Factorio Fixed My Broken Brain (Progression, DESIGN). Linked systems: Progression, Game Design, Resource Management."
 aliases: ["Factorio Fixed My Broken Brain"]
 domain: "Progression"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 30
+dual_core: "50% Creative / 50% Technical"
 tags: [progression, design, bundle_4, 4-bucket-module]
 linked_systems: ["Progression", "Game Design", "Resource Management"]
 ---
 
 # Factorio Fixed My Broken Brain
 
-> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `30`  
+> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `30` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Progression]], [[Game_Design|Game Design]], [[Resource_Management|Resource Management]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in Factorio_Fixed_My_Broken_Brain.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Factorio Fixed My Broken Brain |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `FactorioFixedMyBroSenseInterval` | `0.10 - 0.25 s` | `Float` | Staggered perception/EQS update tick for Factorio Fixed My Broken Brain (non-per-frame) |
+| `WindupTelegraphWindow` | `0.35 - 0.65 s` | `Float` | Fair human reaction & parry/dodge readability window |
+| `ConcurrentTokenCap` | `2 - 3 Attackers` | `Int32` | Prevents off-screen dogpiling & unfair stagger loops |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

@@ -1,17 +1,19 @@
 ---
 title: "First-Person Animation & Terminal Ballistics"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for First-Person Animation & Terminal Ballistics (Combat, DESIGN). Linked systems: Combat, Hitstop & Freeze Frames, Camera Trauma & Screenshake."
 aliases: ["First-Person Animation & Terminal Ballistics"]
 domain: "Combat"
 department: "DESIGN"
 bundle: "Bundle_2"
-ku_count: 201
+ku_count: 310
+dual_core: "50% Creative / 50% Technical"
 tags: [combat, design, bundle_2, 4-bucket-module]
 linked_systems: ["Combat", "Hitstop & Freeze Frames", "Camera Trauma & Screenshake", "Parry & Deflect Windows", "Rollback Netcode & Prediction"]
 ---
 
 # First-Person Animation & Terminal Ballistics
 
-> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `201`  
+> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `310` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Combat]], [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]], [[Camera_Trauma_Screenshake|Camera Trauma & Screenshake]], [[Parry_Deflect_Windows|Parry & Deflect Windows]], [[Rollback_Netcode_Prediction|Rollback Netcode & Prediction]]
 
 ---
@@ -42,6 +44,8 @@ linked_systems: ["Combat", "Hitstop & Freeze Frames", "Camera Trauma & Screensha
 | `PenetrationTraceStepCm` | `4.0 - 8.0 cm` | `Raycast Step` | Finds exit point through wall geometry |
 | `WoodPenetrationLoss` | `0.35 Damage Ratio` | `Float` | Retains 65% energy after thin wood penetration |
 | `ConcretePenetrationLoss` | `0.85 Damage Ratio` | `Float` | Heavy energy drop through masonry walls |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 5
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Platformer: 2020 was an… interesting year, wasn't it? We've had grand shifts in politics, huge social movements, natural disasters and I think something else happened. Oh, I'm sure it wasn't a bomb. For whatever reason, 

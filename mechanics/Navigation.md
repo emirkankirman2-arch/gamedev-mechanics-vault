@@ -1,17 +1,19 @@
 ---
 title: "Navigation"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Navigation (Navigation, WORLD_DEVELOPMENT). Linked systems: Landmark Guidance, Mental Mapping, Level Design."
 aliases: ["Navigation"]
 domain: "Navigation"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
 ku_count: 10
+dual_core: "50% Creative / 50% Technical"
 tags: [navigation, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["Landmark Guidance", "Mental Mapping", "Level Design", "Traversal", "Vertical Level Architecture", "Exploration"]
 ---
 
 # Navigation
 
-> **Domain:** [[Navigation]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `10`  
+> **Domain:** [[Navigation]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `10` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Landmark_Guidance|Landmark Guidance]], [[Mental_Mapping|Mental Mapping]], [[Level_Design|Level Design]], [[Traversal]], [[Vertical_Level_Architecture|Vertical Level Architecture]], [[Exploration]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Landmark Guidance", "Mental Mapping", "Level Design", "Travers
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncunun oyun dünyasını anlama ve navigasyonunu sağlayan sistem: We can use a toolkit using paths, landmarks, districts, edges and nodes to make sure that our spaces are robust and can actually foster these robust cogni

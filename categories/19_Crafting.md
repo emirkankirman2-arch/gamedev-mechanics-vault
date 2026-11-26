@@ -17,7 +17,7 @@ Inventory-pressure recipes, meaningful material sinks, experimentation discovery
 
 ## Bu Alandaki 4-Sepetli Mekanik Modülleri
 
-- [[Automated_Drone_Farming_Batch_Crafting|Automated Drone Farming & Batch Crafting]] (`ECONOMY`, `115 KUs`)
+- [[Automated_Drone_Farming_Batch_Crafting|Automated Drone Farming & Batch Crafting]] (`ECONOMY`, `220 KUs`)
 - [[Crafting]] (`ECONOMY`, `11 KUs`)
 
 ---

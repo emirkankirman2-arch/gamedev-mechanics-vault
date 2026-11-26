@@ -1,17 +1,19 @@
 ---
 title: "Word Play Is Now Available On Ios"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Word Play Is Now Available On Ios (Progression, DESIGN). Linked systems: Progression, Player Agency, Combat."
 aliases: ["Word Play Is Now Available On Ios"]
 domain: "Progression"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 29
+dual_core: "50% Creative / 50% Technical"
 tags: [progression, design, bundle_4, 4-bucket-module]
 linked_systems: ["Progression", "Player Agency", "Combat"]
 ---
 
 # Word Play Is Now Available On Ios
 
-> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `29`  
+> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `29` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Progression]], [[Player_Agency|Player Agency]], [[Combat]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in Word_Play_is_now_available_on_iOS.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Word Play Is Now Available On Ios |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `WordPlayIsNowAvailSenseInterval` | `0.10 - 0.25 s` | `Float` | Staggered perception/EQS update tick for Word Play Is Now Available On Ios (non-per-frame) |
+| `WindupTelegraphWindow` | `0.35 - 0.65 s` | `Float` | Fair human reaction & parry/dodge readability window |
+| `ConcurrentTokenCap` | `2 - 3 Attackers` | `Int32` | Prevents off-screen dogpiling & unfair stagger loops |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

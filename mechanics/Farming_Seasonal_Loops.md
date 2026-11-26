@@ -1,17 +1,19 @@
 ---
 title: "Farming & Seasonal Loops"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Farming & Seasonal Loops (Economy, ECONOMY). Linked systems: Economy, Crafting, Progression."
 aliases: ["Farming & Seasonal Loops"]
 domain: "Economy"
 department: "ECONOMY"
 bundle: "Bundle_4"
-ku_count: 115
+ku_count: 220
+dual_core: "50% Creative / 50% Technical"
 tags: [economy, economy, bundle_4, 4-bucket-module]
 linked_systems: ["Economy", "Crafting", "Progression", "Reward Systems", "World Building", "Virtual Home & Belonging Hubs"]
 ---
 
 # Farming & Seasonal Loops
 
-> **Domain:** [[Economy]] | **Department:** `ECONOMY` | **Evidence Units:** `115`  
+> **Domain:** [[Economy]] | **Department:** `ECONOMY` | **Evidence Units:** `220` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Economy]], [[Crafting]], [[Progression]], [[Reward_Systems|Reward Systems]], [[World_Building|World Building]], [[Virtual_Home_Belonging_Hubs|Virtual Home & Belonging Hubs]]
 
 ---
@@ -41,6 +43,8 @@ linked_systems: ["Economy", "Crafting", "Progression", "Reward Systems", "World 
 | `CropROI_Multiplier` | `1.8x - 3.2x Seed Cost` | `Float` | Multi-harvest crops scale slower upfront |
 | `SeasonDurationDays` | `28 Days (4 Weeks)` | `Int32` | Clear deadline for seasonal crop planning |
 | `StaminaActionCost` | `2 - 4 Energy / Tile` | `Int32` | Upgraded tools drop cost or expand 3x3 AoE |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 3, `CROSS_SOURCE_VERIFIED`: 1
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Survival: your base to people and that kind of thing. But then all of the actual monetization was going to come into aesthetics and options. So with that procedural world generation that we are experimenting with, there 

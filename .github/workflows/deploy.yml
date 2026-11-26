@@ -1,4 +1,4 @@
-# GitHub Pages Deployment Workflow for Quartz 4
+# GitHub Pages Deployment Workflow for Quartz 4 (+ SEO, Canonical & JSON-LD Injection)
 name: Deploy Game Mechanics Vault to GitHub Pages
 
 on:
@@ -49,7 +49,7 @@ jobs:
           cp -r vault_src/index.md vault_src/README.md vault_src/linked_systems_graph.md quartz/content/
           cp -r vault_src/categories vault_src/mechanics vault_src/reports quartz/content/
           mkdir -p quartz/quartz/static
-          cp vault_src/llms.txt vault_src/llms-full.txt quartz/quartz/static/
+          cp vault_src/llms.txt vault_src/llms-full.txt vault_src/robots.txt vault_src/discover.json quartz/quartz/static/
           sed -i 's|baseUrl: ".*"|baseUrl: "emirkankirman2-arch.github.io/gamedev-mechanics-vault"|g' quartz/quartz.config.ts
           sed -i 's|pageTitle: ".*"|pageTitle: "Game Mechanics Vault"|g' quartz/quartz.config.ts
 
@@ -57,10 +57,87 @@ jobs:
         working-directory: quartz
         run: npx quartz build
 
-      - name: Copy llms.txt to Public Root
+      - name: Copy Static AI & Crawler Assets + Inject Per-Page SEO & JSON-LD
         run: |
+          touch quartz/public/.nojekyll
           cp vault_src/llms.txt quartz/public/llms.txt
           cp vault_src/llms-full.txt quartz/public/llms-full.txt
+          cp vault_src/robots.txt quartz/public/robots.txt
+          cp vault_src/discover.json quartz/public/discover.json
+          python3 - << 'PY'
+          import html, json, re, xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          pub = Path("quartz/public")
+          base = "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault"
+          repo = "https://github.com/emirkankirman2-arch/gamedev-mechanics-vault"
+
+          # Verify valid sitemap.xml
+          sm_path = pub / "sitemap.xml"
+          assert sm_path.exists(), "sitemap.xml missing after Quartz build"
+          ET.fromstring(sm_path.read_text(encoding="utf-8"))
+
+          injected = 0
+          for hp in pub.rglob("*.html"):
+              rel = hp.relative_to(pub).as_posix()
+              raw = hp.read_text(encoding="utf-8", errors="replace")
+              if "<head>" not in raw:
+                  continue
+
+              url_slug = "" if rel == "index.html" else (rel[:-len("/index.html")] if rel.endswith("/index.html") else rel[:-5] if rel.endswith(".html") else rel)
+              canonical = f"{base}/" if not url_slug else f"{base}/{url_slug}"
+              t_m = re.search(r"<title>(.*?)</title>", raw, re.S)
+              page_title = html.unescape(t_m.group(1)).strip() if t_m else "Game Mechanics Vault"
+
+              # Extract clean per-page description from article paragraph
+              art_m = re.search(r"<article[^>]*>(.*?)</article>", raw, re.S)
+              snippet = "4-Bucket Game Mechanics & Engine Architecture Knowledge Graph for UE5, Unity 6, Godot 4, and AI Agents."
+              if art_m:
+                  plain = " ".join(re.sub(r"<[^>]+>", " ", art_m.group(1)).split())
+                  if len(plain) > 60:
+                      snippet = plain[:155].rsplit(" ", 1)[0] + "..."
+              desc_esc = html.escape(snippet, quote=True)
+
+              extra_head = []
+              if 'rel="canonical"' not in raw:
+                  extra_head.append(f'<link rel="canonical" href="{canonical}" />')
+              if 'name="description"' not in raw:
+                  extra_head.append(f'<meta name="description" content="{desc_esc}" />')
+              if 'property="og:url"' not in raw:
+                  extra_head.append(f'<meta property="og:url" content="{canonical}" />')
+              if 'application/ld+json' not in raw:
+                  if rel == "index.html":
+                      ld = {
+                          "@context": "https://schema.org",
+                          "@type": "Dataset",
+                          "name": "Game Mechanics Vault",
+                          "description": snippet,
+                          "url": canonical,
+                          "sameAs": repo,
+                          "inLanguage": ["en", "tr"],
+                          "keywords": ["unreal-engine-5", "unity-6", "godot-4", "game-mechanics", "game-design", "mcp"],
+                      }
+                  else:
+                      ld = {
+                          "@context": "https://schema.org",
+                          "@type": "SoftwareSourceCode",
+                          "name": page_title,
+                          "description": snippet,
+                          "url": canonical,
+                          "codeRepository": repo,
+                          "programmingLanguage": ["C++ (Unreal Engine 5)", "C# (Unity 6)", "GDScript (Godot 4)"],
+                          "runtimePlatform": ["Unreal Engine 5", "Unity 6", "Godot 4"],
+                      }
+                  extra_head.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
+
+              if extra_head:
+                  raw = raw.replace("</head>", "
+".join(extra_head) + "
+</head>", 1)
+                  hp.write_text(raw, encoding="utf-8")
+                  injected += 1
+          print(f"SEO/JSON-LD postprocess injected headers into {injected} HTML files.")
+          PY
 
       - name: Upload GitHub Pages Artifact
         uses: actions/upload-pages-artifact@v3

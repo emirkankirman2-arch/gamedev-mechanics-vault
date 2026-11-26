@@ -1,17 +1,19 @@
 ---
 title: "Player Choice"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Player Choice (Level Design, DESIGN). Linked systems: Level Design, Game Mechanics, Player Agency."
 aliases: ["Player Choice"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 30
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Game Mechanics", "Player Agency"]
 ---
 
 # Player Choice
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `30`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `30` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Game_Mechanics|Game Mechanics]], [[Player_Agency|Player Agency]]
 
 ---
@@ -37,9 +39,11 @@ Oyunun oyuncunun seçimi mekanizmaları
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Player Choice |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `PlayerChoiceSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Player Choice |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyunun oyuncunun seçimi mekanizmaları: of direction to the player in order to avoid choice paralysis. But when that direction is kept purposefully vague while also leaning on lore and world building, that can lead to a s

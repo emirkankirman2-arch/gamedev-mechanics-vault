@@ -1,17 +1,19 @@
 ---
 title: "Puzzle Design"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Puzzle Design (Puzzle Design, DESIGN). Linked systems: Tutorial & Onboarding, Discovery, Level Design."
 aliases: ["Puzzle Design"]
 domain: "Puzzle Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 16
+dual_core: "56% Creative / 44% Technical"
 tags: [puzzle_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Tutorial & Onboarding", "Discovery", "Level Design", "Player Agency", "Seasonal Switch & Weather Mechanics", "Sound Effects"]
 ---
 
 # Puzzle Design
 
-> **Domain:** [[Puzzle_Design|Puzzle Design]] | **Department:** `DESIGN` | **Evidence Units:** `16`  
+> **Domain:** [[Puzzle_Design|Puzzle Design]] | **Department:** `DESIGN` | **Evidence Units:** `16` | **Dual-Core Balance:** `56% Creative / 44% Technical`  
 > **Linked Systems:** [[Tutorial_Onboarding|Tutorial & Onboarding]], [[Discovery]], [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Seasonal_Switch_Weather_Mechanics|Seasonal Switch & Weather Mechanics]], [[Sound_Effects|Sound Effects]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Tutorial & Onboarding", "Discovery", "Level Design", "Player A
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncuların problem çözme yetenekleri vardır: And I made some of my favourite episodes yet, like the videos on puzzle design, dark souls, systemic games and assist modes. But I think 2019 is going to be even better. And 

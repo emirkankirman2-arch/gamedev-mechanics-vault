@@ -1,17 +1,19 @@
 ---
 title: "Camera & Player Perspective"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Camera & Player Perspective (Camera & Player Perspective, CINEMATICS). Linked systems: Camera Trauma & Screenshake, Combat, Traversal."
 aliases: ["Camera & Player Perspective"]
 domain: "Camera & Player Perspective"
 department: "CINEMATICS"
 bundle: "Bundle_2"
 ku_count: 8
+dual_core: "65% Creative / 35% Technical"
 tags: [camera_player_perspective, cinematics, bundle_2, 4-bucket-module]
 linked_systems: ["Camera Trauma & Screenshake", "Combat", "Traversal", "Shader Rim & Silhouette", "Coyote Time & Input Buffering", "Rollback Netcode & Prediction"]
 ---
 
 # Camera & Player Perspective
 
-> **Domain:** [[Camera_Player_Perspective|Camera & Player Perspective]] | **Department:** `CINEMATICS` | **Evidence Units:** `8`  
+> **Domain:** [[Camera_Player_Perspective|Camera & Player Perspective]] | **Department:** `CINEMATICS` | **Evidence Units:** `8` | **Dual-Core Balance:** `65% Creative / 35% Technical`  
 > **Linked Systems:** [[Camera_Trauma_Screenshake|Camera Trauma & Screenshake]], [[Combat]], [[Traversal]], [[Shader_Rim_Silhouette|Shader Rim & Silhouette]], [[Coyote_Time_Input_Buffering|Coyote Time & Input Buffering]], [[Rollback_Netcode_Prediction|Rollback Netcode & Prediction]]
 
 ---
@@ -39,6 +41,8 @@ linked_systems: ["Camera Trauma & Screenshake", "Combat", "Traversal", "Shader R
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

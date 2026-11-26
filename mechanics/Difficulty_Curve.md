@@ -1,17 +1,19 @@
 ---
 title: "Difficulty Curve"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Difficulty Curve (Progression, DESIGN). Linked systems: Progression, Storytelling, Game Design."
 aliases: ["Difficulty Curve"]
 domain: "Progression"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 19
+dual_core: "50% Creative / 50% Technical"
 tags: [progression, design, bundle_4, 4-bucket-module]
 linked_systems: ["Progression", "Storytelling", "Game Design", "Pacing"]
 ---
 
 # Difficulty Curve
 
-> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `19`  
+> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `19` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Progression]], [[Storytelling]], [[Game_Design|Game Design]], [[Pacing]]
 
 ---
@@ -37,9 +39,11 @@ Difficulty Curve mekanik sistemi.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Difficulty Curve |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `DifficultyCurveSinkToFaucetRatio` | `0.75 - 1.05` | `Float` | Maintains mid/late-game resource tension in Difficulty Curve |
+| `PityVarianceGuard` | `3 - 8 Rolls` | `Int32` | Caps extreme bad-luck streaks without breaking RNG feel |
+| `TelemetrySampleRate` | `1.0 Hz / Event` | `Analytics` | Audits progression friction & inflation curves |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Destructible Shields: surestial threat while hopping in and out from behind destructible shields. There's also a UFO that floats across the top of the screen and begs you a random number of points when it's shot. It's a 

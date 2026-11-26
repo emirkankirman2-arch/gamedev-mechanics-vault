@@ -1,17 +1,19 @@
 ---
 title: "Global Candidate"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Global Candidate (Level Design, DESIGN). Linked systems: Level Design, Player Agency, Combat."
 aliases: ["Global Candidate"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 43
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Player Agency", "Combat"]
 ---
 
 # Global Candidate
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `43`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `43` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]]
 
 ---
@@ -37,9 +39,11 @@ Metroid serisinde küresel aday sistemleri, oyuncunun farklı Metroid oyunların
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Global Candidate |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GlobalCandidateSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Global Candidate |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Metroid serisinde küresel aday sistemleri, oyuncunun farklı Metroid oyunlarında deneyimlerini ve yeteneklerini birleştirerek daha güçlü bir karakter haline getirmesine izin verir: Earlier this month, Nintendo and Mercury

@@ -1,17 +1,19 @@
 ---
 title: "Enemy Design"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Enemy Design (Level Design, DESIGN). Linked systems: Level Design, Gameplay Mechanics, Gameplay Systems."
 aliases: ["Enemy Design"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 19
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Gameplay Mechanics", "Gameplay Systems", "Resource Management", "Enemy AI", "Game Maker S Toolkit In 2019"]
 ---
 
 # Enemy Design
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `19`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `19` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Gameplay_Mechanics|Gameplay Mechanics]], [[Gameplay_Systems|Gameplay Systems]], [[Resource_Management|Resource Management]], [[Enemy_AI|Enemy AI]], [[Game_Maker_S_Toolkit_In_2019|Game Maker S Toolkit In 2019]]
 
 ---
@@ -37,9 +39,11 @@ Enemy Design mekanik sistemi.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Enemy Design |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `EnemyDesignSenseInterval` | `0.10 - 0.25 s` | `Float` | Staggered perception/EQS update tick for Enemy Design (non-per-frame) |
+| `WindupTelegraphWindow` | `0.35 - 0.65 s` | `Float` | Fair human reaction & parry/dodge readability window |
+| `ConcurrentTokenCap` | `2 - 3 Attackers` | `Int32` | Prevents off-screen dogpiling & unfair stagger loops |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Sistem, oyuncunun zorluğunu belirlemek için bir state machine kullanır.

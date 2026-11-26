@@ -17,8 +17,10 @@ In-world spatial guidance using wind currents, volumetric god rays, pulsing emis
 
 ## Bu Alandaki 4-Sepetli Mekanik Modülleri
 
-- [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]] (`ART`, `58 KUs`)
+- [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]] (`ART`, `60 KUs`)
 - [[Adaptive_Audio_Stems|Adaptive Audio & Stems]] (`AUDIO`, `60 KUs`)
+- [[Character_Design_Silhouette_Shape_Language_Focal_Hierarchy|Character Design — Silhouette, Shape Language & Focal Hierarchy]] (`ART`, `68 KUs`)
+- [[Complete_UI_HUD_Architecture_14_Screen_Visual_Hierarchy_Accessibility|Complete UI & HUD Architecture — 14-Screen Visual Hierarchy & Accessibility]] (`UI_UX`, `17 KUs`)
 - [[Diegetic_Guidance|Diegetic Guidance]] (`UI_UX`, `8 KUs`)
 - [[Visual_Effects|Visual Effects]] (`DESIGN`, `30 KUs`)
 - [[Sound_Design|Sound Design]] (`DESIGN`, `29 KUs`)

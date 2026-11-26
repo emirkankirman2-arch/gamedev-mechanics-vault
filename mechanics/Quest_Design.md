@@ -1,17 +1,19 @@
 ---
 title: "Quest Design"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Quest Design (Quest Design, NARRATIVE_WORLD_STORY). Linked systems: Player Agency, Environmental Storytelling, World Building."
 aliases: ["Quest Design"]
 domain: "Quest Design"
 department: "NARRATIVE_WORLD_STORY"
 bundle: "Bundle_1"
 ku_count: 8
+dual_core: "65% Creative / 35% Technical"
 tags: [quest_design, narrative_world_story, bundle_1, 4-bucket-module]
 linked_systems: ["Player Agency", "Environmental Storytelling", "World Building", "Navigation"]
 ---
 
 # Quest Design
 
-> **Domain:** [[Quest_Design|Quest Design]] | **Department:** `NARRATIVE_WORLD_STORY` | **Evidence Units:** `8`  
+> **Domain:** [[Quest_Design|Quest Design]] | **Department:** `NARRATIVE_WORLD_STORY` | **Evidence Units:** `8` | **Dual-Core Balance:** `65% Creative / 35% Technical`  
 > **Linked Systems:** [[Player_Agency|Player Agency]], [[Environmental_Storytelling|Environmental Storytelling]], [[World_Building|World Building]], [[Navigation]]
 
 ---
@@ -40,6 +42,8 @@ linked_systems: ["Player Agency", "Environmental Storytelling", "World Building"
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Agnostic] Oyuncu, adayı keşfederken, wildlife ve diğer nesnelerle etkileşime girer. Oyuncu, adayı tamamlamak için görevleri tamamlamalıdır. | Components: `Island`

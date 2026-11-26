@@ -1,17 +1,19 @@
 ---
 title: "Game Development Process"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Game Development Process (Level Design, DESIGN). Linked systems: Level Design, Game Design, Player Agency."
 aliases: ["Game Development Process"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 21
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Game Design", "Player Agency", "Game A Week Teaching Students To Prototype"]
 ---
 
 # Game Development Process
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `21`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `21` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Game_Design|Game Design]], [[Player_Agency|Player Agency]], [[Game_A_Week_Teaching_Students_To_Prototype|Game A Week Teaching Students To Prototype]]
 
 ---
@@ -37,9 +39,11 @@ Game Development Process mekanik sistemi.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Game Development Process |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GameDevelopmentProSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Game Development Process |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Hızlı Prototipleme: and the idea that we could solve these problems by changing the class format comes from the spirit of rapid prototyping and jamming that has been prevalent in the indie game's community. And of course

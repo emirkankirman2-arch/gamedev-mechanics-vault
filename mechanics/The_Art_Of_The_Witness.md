@@ -1,17 +1,19 @@
 ---
 title: "The Art Of The Witness"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for The Art Of The Witness (Diegetic Guidance, DESIGN). Linked systems: Diegetic Guidance, Player Agency, Combat."
 aliases: ["The Art Of The Witness"]
 domain: "Diegetic Guidance"
 department: "DESIGN"
 bundle: "Bundle_3"
 ku_count: 29
+dual_core: "62% Creative / 38% Technical"
 tags: [diegetic_guidance, design, bundle_3, 4-bucket-module]
 linked_systems: ["Diegetic Guidance", "Player Agency", "Combat"]
 ---
 
 # The Art Of The Witness
 
-> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `DESIGN` | **Evidence Units:** `29`  
+> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `DESIGN` | **Evidence Units:** `29` | **Dual-Core Balance:** `62% Creative / 38% Technical`  
 > **Linked Systems:** [[Diegetic_Guidance|Diegetic Guidance]], [[Player_Agency|Player Agency]], [[Combat]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in The_Art_of_The_Witness.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for The Art Of The Witness |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `TheArtOfTheWitnessCanvasGroupSort` | `10 - 60 Order` | `Int32` | Layer priority for The Art Of The Witness without triggering root canvas dirty rebuild |
+| `UiTransitionDuration` | `0.12 - 0.22 s` | `Float` | Responsive tween window preserving snappy player agency |
+| `MinAccessibleContrast` | `>= 4.5 : 1` | `Ratio` | WCAG AA text/icon contrast against dynamic gameplay backdrop |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

@@ -1,17 +1,19 @@
 ---
 title: "The Anatomy Of A Bossfight"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for The Anatomy Of A Bossfight (Combat, DESIGN). Linked systems: Combat, Player Agency, Level Design."
 aliases: ["The Anatomy Of A Bossfight"]
 domain: "Combat"
 department: "DESIGN"
 bundle: "Bundle_2"
 ku_count: 39
+dual_core: "50% Creative / 50% Technical"
 tags: [combat, design, bundle_2, 4-bucket-module]
 linked_systems: ["Combat", "Player Agency", "Level Design"]
 ---
 
 # The Anatomy Of A Bossfight
 
-> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `39`  
+> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `39` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Combat]], [[Player_Agency|Player Agency]], [[Level_Design|Level Design]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in The_Anatomy_of_a_Bossfight.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for The Anatomy Of A Bossfight |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `TheAnatomyOfABossfSenseInterval` | `0.10 - 0.25 s` | `Float` | Staggered perception/EQS update tick for The Anatomy Of A Bossfight (non-per-frame) |
+| `WindupTelegraphWindow` | `0.35 - 0.65 s` | `Float` | Fair human reaction & parry/dodge readability window |
+| `ConcurrentTokenCap` | `2 - 3 Attackers` | `Int32` | Prevents off-screen dogpiling & unfair stagger loops |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

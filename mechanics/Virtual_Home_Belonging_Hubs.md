@@ -1,17 +1,19 @@
 ---
 title: "Virtual Home & Belonging Hubs"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Virtual Home & Belonging Hubs (World Building, WORLD_DEVELOPMENT). Linked systems: Farming & Seasonal Loops, Automated Drone Farming & Batch Crafting, World Building."
 aliases: ["Virtual Home & Belonging Hubs"]
 domain: "World Building"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_4"
-ku_count: 18
+ku_count: 19
+dual_core: "50% Creative / 50% Technical"
 tags: [world_building, world_development, bundle_4, 4-bucket-module]
 linked_systems: ["Farming & Seasonal Loops", "Automated Drone Farming & Batch Crafting", "World Building", "Crafting", "Social Systems"]
 ---
 
 # Virtual Home & Belonging Hubs
 
-> **Domain:** [[World_Building|World Building]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `18`  
+> **Domain:** [[World_Building|World Building]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `19` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Farming_Seasonal_Loops|Farming & Seasonal Loops]], [[Automated_Drone_Farming_Batch_Crafting|Automated Drone Farming & Batch Crafting]], [[World_Building|World Building]], [[Crafting]], [[Social_Systems|Social Systems]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Farming & Seasonal Loops", "Automated Drone Farming & Batch Cr
 | `HomePlotGridSnapSize` | `1.0 x 1.0 m` | `Vector2Int` | Deterministic furniture & garden tile placement grid |
 | `DecorationRotationStep` | `45.0 deg (8-Way)` | `Float` | Clean alignment with quick micro-nudge option |
 | `StaticAnchorResetGuarantee` | `100% Persistent` | `Save Flag` | Hub core layout never resets across runs/seasons |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Event delegate: Player -> World -> WorldBuilding

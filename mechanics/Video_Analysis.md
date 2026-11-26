@@ -1,17 +1,19 @@
 ---
 title: "Video Analysis"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Video Analysis (Level Design, DESIGN). Linked systems: Level Design, Sound Effects, Design Philosophy."
 aliases: ["Video Analysis"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 26
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Sound Effects", "Design Philosophy", "Game Design", "Video Analiz"]
 ---
 
 # Video Analysis
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `26`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `26` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Sound_Effects|Sound Effects]], [[Design_Philosophy|Design Philosophy]], [[Game_Design|Game Design]], [[Video_Analiz|Video Analiz]]
 
 ---
@@ -37,9 +39,11 @@ Oyun içi video analizini sağlayan sistem.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Video Analysis |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `VideoAnalysisSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Video Analysis |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyun içi video analizini sağlayan sistem: One is the behind mode. So basically when you were drawing the tile, that would mean don't do any collision with that and you could walk in front of it. And that meant you could 

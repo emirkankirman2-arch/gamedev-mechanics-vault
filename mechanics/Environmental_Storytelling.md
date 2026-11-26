@@ -1,17 +1,19 @@
 ---
 title: "Environmental Storytelling"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Environmental Storytelling (Environmental Storytelling, NARRATIVE_WORLD_STORY). Linked systems: World Building, Exploration, Diegetic Guidance."
 aliases: ["Environmental Storytelling"]
 domain: "Environmental Storytelling"
 department: "NARRATIVE_WORLD_STORY"
 bundle: "Bundle_1"
-ku_count: 12
+ku_count: 13
+dual_core: "80% Creative / 20% Technical"
 tags: [environmental_storytelling, narrative_world_story, bundle_1, 4-bucket-module]
 linked_systems: ["World Building", "Exploration", "Diegetic Guidance", "Discovery", "Volumetric Lighting & Darkness", "Mental Mapping"]
 ---
 
 # Environmental Storytelling
 
-> **Domain:** [[Environmental_Storytelling|Environmental Storytelling]] | **Department:** `NARRATIVE_WORLD_STORY` | **Evidence Units:** `12`  
+> **Domain:** [[Environmental_Storytelling|Environmental Storytelling]] | **Department:** `NARRATIVE_WORLD_STORY` | **Evidence Units:** `13` | **Dual-Core Balance:** `80% Creative / 20% Technical`  
 > **Linked Systems:** [[World_Building|World Building]], [[Exploration]], [[Diegetic_Guidance|Diegetic Guidance]], [[Discovery]], [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]], [[Mental_Mapping|Mental Mapping]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["World Building", "Exploration", "Diegetic Guidance", "Discover
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Backtracking mekanik sisteminin temel tasarım amacı ve işlevi: Instead of extrinsic abilities that give you access to blocked areas like in Hollow Knight, in outer wilds you're gaining access to areas thanks to the knowl

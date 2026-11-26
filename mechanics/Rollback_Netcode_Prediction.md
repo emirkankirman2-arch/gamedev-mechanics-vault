@@ -1,17 +1,19 @@
 ---
 title: "Rollback Netcode & Prediction"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Rollback Netcode & Prediction (Multiplayer, MULTIPLAYER_ONLINE). Linked systems: Multiplayer, Combat, Parry & Deflect Windows."
 aliases: ["Rollback Netcode & Prediction"]
 domain: "Multiplayer"
 department: "MULTIPLAYER_ONLINE"
 bundle: "Bundle_2"
 ku_count: 49
+dual_core: "20% Creative / 80% Technical"
 tags: [multiplayer, multiplayer_online, bundle_2, 4-bucket-module]
 linked_systems: ["Multiplayer", "Combat", "Parry & Deflect Windows", "Camera & Player Perspective", "First-Person Animation & Terminal Ballistics"]
 ---
 
 # Rollback Netcode & Prediction
 
-> **Domain:** [[Multiplayer]] | **Department:** `MULTIPLAYER_ONLINE` | **Evidence Units:** `49`  
+> **Domain:** [[Multiplayer]] | **Department:** `MULTIPLAYER_ONLINE` | **Evidence Units:** `49` | **Dual-Core Balance:** `20% Creative / 80% Technical`  
 > **Linked Systems:** [[Multiplayer]], [[Combat]], [[Parry_Deflect_Windows|Parry & Deflect Windows]], [[Camera_Player_Perspective|Camera & Player Perspective]], [[First_Person_Animation_Terminal_Ballistics|First-Person Animation & Terminal Ballistics]]
 
 ---
@@ -42,6 +44,8 @@ Gerçek zamanlı rekabetçi oyunlarda gecikme tabanlı ağ (delay-based netcode)
 | `MaxRollbackWindow` | `7 - 10 Frames (~130 ms)` | `Int32` | Snapshot ring-buffer depth |
 | `LocalInputDelay` | `1 - 2 Frames` | `Int32` | Reduces remote teleport artifacts on moderate ping |
 | `LagCompRewindCap` | `200 ms Max Rewind` | `Float` | Prevents high-ping attackers hitting behind cover |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

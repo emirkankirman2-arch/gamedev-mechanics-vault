@@ -1,18 +1,20 @@
 ---
 title: "Player Agency"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Player Agency (Player Agency, DESIGN). Linked systems: Quest Design, Exploration, Stealth."
 aliases: ["Player Agency"]
 domain: "Player Agency"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 51
+dual_core: "50% Creative / 50% Technical"
 tags: [player_agency, design, bundle_1, 4-bucket-module]
-linked_systems: ["Quest Design", "Exploration", "Stealth", "Combat", "Puzzle Design", "Social Systems"]
+linked_systems: ["Quest Design", "Exploration", "Stealth", "Combat", "Character Design — Silhouette, Shape Language & Focal Hierarchy", "Puzzle Design"]
 ---
 
 # Player Agency
 
-> **Domain:** [[Player_Agency|Player Agency]] | **Department:** `DESIGN` | **Evidence Units:** `51`  
-> **Linked Systems:** [[Quest_Design|Quest Design]], [[Exploration]], [[Stealth]], [[Combat]], [[Puzzle_Design|Puzzle Design]], [[Social_Systems|Social Systems]]
+> **Domain:** [[Player_Agency|Player Agency]] | **Department:** `DESIGN` | **Evidence Units:** `51` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
+> **Linked Systems:** [[Quest_Design|Quest Design]], [[Exploration]], [[Stealth]], [[Combat]], [[Character_Design_Silhouette_Shape_Language_Focal_Hierarchy|Character Design — Silhouette, Shape Language & Focal Hierarchy]], [[Puzzle_Design|Puzzle Design]]
 
 ---
 
@@ -43,6 +45,8 @@ linked_systems: ["Quest Design", "Exploration", "Stealth", "Combat", "Puzzle Des
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Event delegate: Player -> World -> PlayerAgency
@@ -76,8 +80,8 @@ linked_systems: ["Quest Design", "Exploration", "Stealth", "Combat", "Puzzle Des
 - [[Exploration]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Stealth]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Combat]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
+- [[Character_Design_Silhouette_Shape_Language_Focal_Hierarchy|Character Design — Silhouette, Shape Language & Focal Hierarchy]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 - [[Puzzle_Design|Puzzle Design]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
-- [[Social_Systems|Social Systems]] — Çapraz sistem etkileşimi ve mekanik sinerjisi
 
 **Kaynak Analiz Referansları:** `[OLD] Aer： Memories of Old - the game with the BEST flight mechanics`, `Are_Morality_Systems_Making_Us_Less_Moral`, `Breath_of_the_Wild_s_Exploration_Cycle_~_Design_Doc`, `Choice_Architecture_Player_Expression_and_Narrative_Design_in_Fallout_-_New_Vegas`, `How_Batman_Takes_Stealth_Back_to_Basics`
 

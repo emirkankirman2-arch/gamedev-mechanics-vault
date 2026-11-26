@@ -1,17 +1,19 @@
 ---
 title: "G Rsel Efektler"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for G Rsel Efektler (Level Design, DESIGN). Linked systems: Level Design, Character Development, Gameplay."
 aliases: ["G Rsel Efektler"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 22
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Character Development", "Gameplay", "Visual Effects"]
 ---
 
 # G Rsel Efektler
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `22`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `22` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Character_Development|Character Development]], [[Gameplay]], [[Visual_Effects|Visual Effects]]
 
 ---
@@ -37,9 +39,11 @@ Görsel efektler mekanik sistemi.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for G Rsel Efektler |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `GRselEfektlerSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding G Rsel Efektler |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] AP sistemi mekanik sistemi: Hey, we're relaunching our Patreon. We have a new Patreon exclusive behind the scenes DesignDoc podcast and we're putting early video access, credit shoutouts, and voting in lower backer tiers

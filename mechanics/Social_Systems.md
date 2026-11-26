@@ -1,17 +1,19 @@
 ---
 title: "Social Systems"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Social Systems (Social Systems, MULTIPLAYER_ONLINE). Linked systems: Multiplayer, Retention & Live Systems, Player Agency."
 aliases: ["Social Systems"]
 domain: "Social Systems"
 department: "MULTIPLAYER_ONLINE"
 bundle: "Bundle_4"
 ku_count: 8
+dual_core: "35% Creative / 65% Technical"
 tags: [social_systems, multiplayer_online, bundle_4, 4-bucket-module]
 linked_systems: ["Multiplayer", "Retention & Live Systems", "Player Agency", "Diegetic Guidance", "Virtual Home & Belonging Hubs"]
 ---
 
 # Social Systems
 
-> **Domain:** [[Social_Systems|Social Systems]] | **Department:** `MULTIPLAYER_ONLINE` | **Evidence Units:** `8`  
+> **Domain:** [[Social_Systems|Social Systems]] | **Department:** `MULTIPLAYER_ONLINE` | **Evidence Units:** `8` | **Dual-Core Balance:** `35% Creative / 65% Technical`  
 > **Linked Systems:** [[Multiplayer]], [[Retention_Live_Systems|Retention & Live Systems]], [[Player_Agency|Player Agency]], [[Diegetic_Guidance|Diegetic Guidance]], [[Virtual_Home_Belonging_Hubs|Virtual Home & Belonging Hubs]]
 
 ---
@@ -39,6 +41,8 @@ linked_systems: ["Multiplayer", "Retention & Live Systems", "Player Agency", "Di
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

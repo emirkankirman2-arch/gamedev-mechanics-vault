@@ -1,17 +1,19 @@
 ---
 title: "Diegetic Guidance"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Diegetic Guidance (Diegetic Guidance, UI_UX). Linked systems: Player Guidance, Volumetric Lighting & Darkness, Environmental Storytelling."
 aliases: ["Diegetic Guidance"]
 domain: "Diegetic Guidance"
 department: "UI_UX"
 bundle: "Bundle_3"
 ku_count: 8
+dual_core: "55% Creative / 45% Technical"
 tags: [diegetic_guidance, ui_ux, bundle_3, 4-bucket-module]
 linked_systems: ["Player Guidance", "Volumetric Lighting & Darkness", "Environmental Storytelling", "Adaptive Audio & Stems", "Mental Mapping", "Shader Rim & Silhouette"]
 ---
 
 # Diegetic Guidance
 
-> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `UI_UX` | **Evidence Units:** `8`  
+> **Domain:** [[Diegetic_Guidance|Diegetic Guidance]] | **Department:** `UI_UX` | **Evidence Units:** `8` | **Dual-Core Balance:** `55% Creative / 45% Technical`  
 > **Linked Systems:** [[Player_Guidance|Player Guidance]], [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]], [[Environmental_Storytelling|Environmental Storytelling]], [[Adaptive_Audio_Stems|Adaptive Audio & Stems]], [[Mental_Mapping|Mental Mapping]], [[Shader_Rim_Silhouette|Shader Rim & Silhouette]]
 
 ---
@@ -39,6 +41,8 @@ linked_systems: ["Player Guidance", "Volumetric Lighting & Darkness", "Environme
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

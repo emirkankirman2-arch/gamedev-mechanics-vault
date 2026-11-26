@@ -1,17 +1,19 @@
 ---
 title: "Coyote Time & Input Buffering"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Coyote Time & Input Buffering (Traversal, DESIGN). Linked systems: Traversal, Camera & Player Perspective, Level Design."
 aliases: ["Coyote Time & Input Buffering"]
 domain: "Traversal"
 department: "DESIGN"
 bundle: "Bundle_2"
 ku_count: 53
+dual_core: "50% Creative / 50% Technical"
 tags: [traversal, design, bundle_2, 4-bucket-module]
 linked_systems: ["Traversal", "Camera & Player Perspective", "Level Design", "Combat"]
 ---
 
 # Coyote Time & Input Buffering
 
-> **Domain:** [[Traversal]] | **Department:** `DESIGN` | **Evidence Units:** `53`  
+> **Domain:** [[Traversal]] | **Department:** `DESIGN` | **Evidence Units:** `53` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Traversal]], [[Camera_Player_Perspective|Camera & Player Perspective]], [[Level_Design|Level Design]], [[Combat]]
 
 ---
@@ -44,6 +46,8 @@ Oyuncu zihnindeki 'tam kenarda bastım' algısı ile gerçek fizik çarpışma k
 | `ApexGravityScale` | `0.55x - 0.70x` | `CurveFloat` | Vertical velocity near 0 (-80..+80 cm/s) |
 | `FallGravityMultiplier` | `1.65x - 2.10x` | `Float` | Snappier descent arc after jump apex |
 | `LedgeCornerNudge` | `8 - 14 px / 0.15 m` | `Raycast Capsule` | Upward raycast pair nudges grazing head corners |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 5
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Tactile Projection state machine, event/delegate akışı ve çalışma mantığı

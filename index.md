@@ -1,16 +1,18 @@
 ---
-title: "Game Mechanics Vault — Living Library (Updated Every 10K Videos)"
-tags: [index, home, gamedev-vault, living-library]
+title: "Game Mechanics & Systems Vault — AI Game Design & Engine Knowledge Base"
+description: "Open-access AI game development knowledge base (149 mechanics, 28 domains) for Unreal Engine 5, Unity 6, Godot 4, Game UI/HUD, Game Feel, and MCP servers."
+tags: [index, home, gamedev-vault, living-library, ue5, unity6, godot4, mcp]
 ---
 
-# 🎮 Game Mechanics Vault — Living Library (Her 10.000 Videoda Güncellenen Yaşayan Kütüphane)
+# Game Mechanics & Systems Vault — AI Game Design Knowledge Base
 
-Hoş geldiniz! **7/24 çalışan video analiz motorumuzla sürekli büyüyen ve her 10.000 videoda bir büyük güncelleme alan** bu yaşayan bilgi ağı, oyun mekaniklerini **Teori**, **Motor/Kod (UE5, Unity 6, Godot 4)**, **Game Juice** ve **Anti-Pattern** olmak üzere **4 eşit sepette** sunar ve `[[WikiLinks]]` bağlantılarıyla birbirine bağlar.
+Welcome! **Game Mechanics & Systems Vault** is an open-access **game mechanics library for AI** and game developers, organizing **149 mechanic modules** across **28 core categories** into a **4-Bucket Architecture** (**Theory**, **Engine & Code for UE5 / Unity 6 / Godot 4**, **Game Feel & Visual UX**, and **Anti-Patterns**) linked via `[[Linked Systems Graph]]`.
 
-- 💎 **Supporter Pack (Itch.io — `$0 or Donate`):** [Çevrimdışı Vault + UE5/Unity/Godot + AI CLI + MCP İndir](https://emirkankirman2353.itch.io/game-mechanics-systems-vault-ue5-unity-6-godot-4-aimcp)
-- 🔥 **Tam Master Rapor:** [[Real_Library_Showcase_5_Core_Mechanics|5 Kategori Master Raporu (Işık, Dünya, FPS, Çiftçilik, Mevsim/Doğa)]]
-- 🔗 **Tüm Bağlantı Ağı:** [[linked_systems_graph|Linked Systems Graph]]
-- 🤖 **AI / Cursor `@Docs` İndeksi:** [`llms.txt`](llms.txt) | [`llms-full.txt`](llms-full.txt)
+- **AI & Search Indexes:** [`llms.txt`](llms.txt) | [`llms-full.txt`](llms-full.txt) | [`discover.json`](discover.json) | [`robots.txt`](robots.txt)
+- **Raw GitHub Fallback:** [`llms.txt (raw)`](https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/llms.txt) | [`discover.json (raw)`](https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/discover.json)
+- **Linked Network:** [[linked_systems_graph|Linked Systems Graph]]
+- **Supporter Pack (Itch.io — `$0 or Donate`):** [Offline Obsidian Vault + UE5/Unity/Godot CSVs + Local AI CLI + Zero-Key MCP Server](https://emirkankirman2353.itch.io/game-mechanics-systems-vault-ue5-unity-6-godot-4-aimcp)
+- **Showcase Report:** [[Real_Library_Showcase_5_Core_Mechanics|5-Category Core Corpus Showcase]]
 
 ---
 
@@ -51,7 +53,7 @@ Aşağıdaki özetler sentetik şablon değil; **7/24 çalışan analiz motorumu
 
 ---
 
-## ⭐ Öne Çıkan Çekirdek Mekanikler (Featured Mechanics)
+## ⭐ Featured Core Mechanics
 
 - [[Coyote_Time_Input_Buffering|Coyote Time & Input Buffering]] (`Traversal`)
 - [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]] (`Combat`)
@@ -68,7 +70,7 @@ Aşağıdaki özetler sentetik şablon değil; **7/24 çalışan analiz motorumu
 - [[Rollback_Netcode_Prediction|Rollback Netcode & Prediction]] (`Multiplayer`)
 - [[Permadeath_Meta_Progression|Permadeath & Meta-Progression]] (`Progression`)
 
-## 🗂️ 28 Oyun Tasarımı Alanı (28 Canonical Domains)
+## 🗂️ 28 Canonical Game Design Domains
 
 - [[Exploration]] — *Keşif ve Merak Döngüleri*
 - [[Player_Guidance|Player Guidance]] — *Oyuncu Yönlendirme Sistemleri*
@@ -98,6 +100,15 @@ Aşağıdaki özetler sentetik şablon değil; **7/24 çalışan analiz motorumu
 - [[Discovery]] — *Gizli Keşif ve Sır Tasarımı*
 - [[Risk_Reward|Risk & Reward]] — *Risk-Ödül Dengesi ve Gerilim*
 - [[Retention_Live_Systems|Retention & Live Systems]] — *Oyuncu Tutma ve Canlı Sistemler*
+
+## 🔎 Searchable Full Mechanic Index (149 Public Modules)
+
+[[Coyote_Time_Input_Buffering|Coyote Time & Input Buffering]] • [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]] • [[Parry_Deflect_Windows|Parry & Deflect Windows]] • [[Camera_Trauma_Screenshake|Camera Trauma & Screenshake]] • [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]] • [[Vertical_Level_Architecture|Vertical Level Architecture]] • [[Mental_Mapping|Mental Mapping]] • [[Behavior_Trees_Utility_AI|Behavior Trees & Utility AI]] • [[Shader_Rim_Silhouette|Shader Rim & Silhouette]] • [[Adaptive_Audio_Stems|Adaptive Audio & Stems]] • [[Dynamic_Difficulty_Adjustment|Dynamic Difficulty Adjustment]] • [[Farming_Seasonal_Loops|Farming & Seasonal Loops]] • [[Rollback_Netcode_Prediction|Rollback Netcode & Prediction]] • [[Permadeath_Meta_Progression|Permadeath & Meta-Progression]] • [[Procedural_World_Generation|Procedural World Generation]] • [[Anti_Pattern_Playbook|Anti-Pattern Playbook]] • [[Virtual_Home_Belonging_Hubs|Virtual Home & Belonging Hubs]] • [[Automated_Drone_Farming_Batch_Crafting|Automated Drone Farming & Batch Crafting]] • [[Seasonal_Switch_Weather_Mechanics|Seasonal Switch & Weather Mechanics]] • [[Interactive_Wind_Vegetation_WPO_Shaders|Interactive Wind & Vegetation WPO Shaders]] • [[First_Person_Animation_Terminal_Ballistics|First-Person Animation & Terminal Ballistics]] • [[Character_Design_Silhouette_Shape_Language_Focal_Hierarchy|Character Design — Silhouette, Shape Language & Focal Hierarchy]] • [[Boss_Enemy_Design_Visual_Tells_Silhouettes_Phase_Clarity|Boss & Enemy Design — Visual Tells, Silhouettes & Phase Clarity]] • [[Complete_UI_HUD_Architecture_14_Screen_Visual_Hierarchy_Accessibility|Complete UI & HUD Architecture — 14-Screen Visual Hierarchy & Accessibility]] • [[Environment_Art_Direction_Landmarks_Sightlines_Lighting_Contrast|Environment Art Direction — Landmarks, Sightlines & Lighting Contrast]] • [[Art_Direction_Style_Pipelines_Stylized_PBR_Pixel_Art_Anime_Cel_Dark_Fantasy|Art Direction Style Pipelines — Stylized PBR, Pixel Art, Anime Cel & Dark Fantasy]] • [[Exploration]] • [[Player_Guidance|Player Guidance]] • [[Diegetic_Guidance|Diegetic Guidance]] • [[Landmark_Guidance|Landmark Guidance]] • [[Environmental_Storytelling|Environmental Storytelling]] • [[Navigation]] • [[Combat]] • [[Stealth]] • [[Traversal]] • [[Progression]] • [[Quest_Design|Quest Design]] • [[Puzzle_Design|Puzzle Design]] • [[Enemy_AI|Enemy AI]] • [[Boss_Design|Boss Design]] • [[Reward_Systems|Reward Systems]] • [[Tutorial_Onboarding|Tutorial & Onboarding]] • [[Difficulty_Design|Difficulty Design]] • [[Economy]] • [[Crafting]] • [[Multiplayer]] • [[Social_Systems|Social Systems]] • [[Level_Design|Level Design]] • [[World_Building|World Building]] • [[Camera_Player_Perspective|Camera & Player Perspective]] • [[Player_Agency|Player Agency]] • [[Discovery]] • [[Risk_Reward|Risk & Reward]] • [[Retention_Live_Systems|Retention & Live Systems]] • [[Gameplay_Systems|Gameplay Systems]] • [[Core_Systems|Core Systems]] • [[Game_Design|Game Design]] • [[Point_And_Click_Puzzle_Design|Point And Click Puzzle Design]] • [[Puzzle_Solving|Puzzle Solving]] • [[Gameplay_Mechanics|Gameplay Mechanics]] • [[Game_Development|Game Development]] • [[Game_Mechanics|Game Mechanics]] • [[Character_Development|Character Development]] • [[Boss_Fight_Secrets_Are_Crazy|Boss Fight Secrets Are Crazy]] • [[Ik_Rig_Procedural_Pose_Animation|Ik Rig Procedural Pose Animation]] • [[Game_Maker_S_Toolkit_In_2019|Game Maker S Toolkit In 2019]] • [[Game_A_Week_Teaching_Students_To_Prototype|Game A Week Teaching Students To Prototype]] • [[Global_Candidate|Global Candidate]] • [[Puzzle]] • [[Telling_Stories_With_Systems|Telling Stories With Systems]] • [[Following_The_Little_Dotted_Line|Following The Little Dotted Line]] • [[Global_Information_Map|Global Information Map]] • [[The_Anatomy_Of_A_Bossfight|The Anatomy Of A Bossfight]] • [[Ama_Composer_Q_A_With_Winifred_Phillips|Ama Composer Q A With Winifred Phillips]] • [[Gameplay]] • [[Corpse_Recovery|Corpse Recovery]] • [[Nintendo_Putting_Play_First|Nintendo Putting Play First]] • [[The_Tragedy_Of_Halo_3_Odst|The Tragedy Of Halo 3 Odst]] • [[Global_Information|Global Information]] • [[Player_Experience|Player Experience]] • [[Storytelling]] • [[Crazy_But_Not_Too_Crazy_Game_Weather|Crazy But Not Too Crazy Game Weather]] • [[In_Defence_Of_Randomness|In Defence Of Randomness]] • [[Shovel_Knight_And_Nailing_Nostalgia|Shovel Knight And Nailing Nostalgia]] • [[The_Most_Underrated_Mechanic_In_Games|The Most Underrated Mechanic In Games]] • [[Whatever_Happened_To_Random_Battles|Whatever Happened To Random Battles]] • [[Clockwork_Games_And_Time_Loops|Clockwork Games And Time Loops]] • [[Game_Feel|Game Feel]] • [[I_Made_A_Zero_Player_Game|I Made A Zero Player Game]] • [[The_Year_Stealth_Games_Got_Serious|The Year Stealth Games Got Serious]] • [[Designing_Text_Ux_For_Effortless_Reading|Designing Text Ux For Effortless Reading]] • [[Resource_Management|Resource Management]] • [[Top_Ten_Worst_Levels_In_Games|Top Ten Worst Levels In Games]] • [[I_Made_An_Inverted_Biking_Game|I Made An Inverted Biking Game]] • [[Factorio_Fixed_My_Broken_Brain|Factorio Fixed My Broken Brain]] • [[Karakter_Tasar_M|Karakter Tasar M]] • [[Player_Choice|Player Choice]] • [[Roguelikes_And_The_Modular_Genre|Roguelikes And The Modular Genre]] • [[The_4_Ps_Of_Doom_S_Amazing_Combat|The 4 Ps Of Doom S Amazing Combat]] • [[The_Rise_Of_The_Systemic_Game|The Rise Of The Systemic Game]] • [[Visual_Effects|Visual Effects]] • [[Sound_Design|Sound Design]] • [[The_Art_Of_The_Witness|The Art Of The Witness]] • [[The_Life_And_Times_Of_The_Immersive_Sim|The Life And Times Of The Immersive Sim]] • [[Word_Play_Is_Now_Available_On_Ios|Word Play Is Now Available On Ios]] • [[Karakter_Geli_Imi|Karakter Geli Imi]] • [[Tasar_M_Felsefesi|Tasar M Felsefesi]] • [[The_Many_Dimensions_Of_Kirby|The Many Dimensions Of Kirby]] • [[Balatro_S_Cursed_Design_Problem|Balatro S Cursed Design Problem]] • [[Character_Progression|Character Progression]] • [[Platformer]] • [[What_Minecraft_Should_Learn_From_Valheim|What Minecraft Should Learn From Valheim]] • [[Pacing]] • [[Video_Analysis|Video Analysis]] • [[Are_Morality_Systems_Making_Us_Less_Moral|Are Morality Systems Making Us Less Moral]] • [[Downwell_S_Dual_Purpose_Design|Downwell S Dual Purpose Design]] • [[Game_Loop|Game Loop]] • [[Ico_And_Design_By_Subtraction|Ico And Design By Subtraction]] • [[Roguelike]] • [[Sequence_Breaking_With_Toki_Tori_2|Sequence Breaking With Toki Tori 2]] • [[Squad_Coordination_In_Days_Gone|Squad Coordination In Days Gone]] • [[Stealth_Gameplay|Stealth Gameplay]] • [[The_State_And_Future_Of_Board_Games|The State And Future Of Board Games]] • [[Watch_Dogs_Hacking_It_To_11|Watch Dogs Hacking It To 11]] • [[G_Rsel_Efektler|G Rsel Efektler]] • [[G_Rsel_Itsel_Aray_Z_Ba_Lant_Lar|G Rsel Itsel Aray Z Ba Lant Lar]] • [[The_Making_Of_Divinity_Original_Sin_2|The Making Of Divinity Original Sin 2]] • [[Game_Balance|Game Balance]] • [[Game_Development_Process|Game Development Process]] • [[Karakter_Geli_Tirme|Karakter Geli Tirme]] • [[Movement]] • [[Player_Progression|Player Progression]] • [[Power_Ups|Power Ups]] • [[Puzzle_Solving_Or_Problem_Solving|Puzzle Solving Or Problem Solving]] • [[Rewards_In_Video_Games|Rewards In Video Games]] • [[Sound_Effects|Sound Effects]] • [[Speedrunning]] • [[Video_Analiz|Video Analiz]] • [[Design_Philosophy|Design Philosophy]] • [[Player_Engagement|Player Engagement]] • [[When_Great_Games_Have_Terrible_Beginnings|When Great Games Have Terrible Beginnings]] • [[Combat_Design|Combat Design]] • [[Day_Night_Cycle|Day Night Cycle]] • [[Difficulty_Curve|Difficulty Curve]] • [[Drawing_Exercises_Composition|Drawing Exercises Composition]] • [[Enemy_Design|Enemy Design]] • [[Game_Design_Systems|Game Design Systems]] • [[Game_Engine_And_Other_Systems|Game Engine And Other Systems]] • [[Health]]
+
+---
+
+### 🇹🇷 Türkçe Özet
+Her mekanik sayfası 4 eşit sepette sunulur: **Sepet 1 (Teori)**, **Sepet 2 (UE5 / Unity 6 / Godot 4 Kod & Parametre Tablosu)**, **Sepet 3 (Game Juice & Duyusal UX)** ve **Sepet 4 (Anti-Pattern & Tasarım Tuzakları)**.
 
 ---
 

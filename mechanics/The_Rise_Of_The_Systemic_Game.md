@@ -1,17 +1,19 @@
 ---
 title: "The Rise Of The Systemic Game"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for The Rise Of The Systemic Game (Level Design, DESIGN). Linked systems: Level Design, Player Agency, Combat."
 aliases: ["The Rise Of The Systemic Game"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 30
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Player Agency", "Combat"]
 ---
 
 # The Rise Of The Systemic Game
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `30`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `30` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Player_Agency|Player Agency]], [[Combat]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in The_Rise_of_the_Systemic_Game.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for The Rise Of The Systemic Game |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `TheRiseOfTheSystemVoiceStealLimit` | `4 - 12 Voices` | `Int32` | Prevents channel saturation during clustered The Rise Of The Systemic Game events |
+| `DynamicDuckingDb` | `-3.0 to -6.5 dB` | `Float` | Preserves dialogue & critical telegraph clarity in combat |
+| `PitchVarianceSemitones` | `+/- 1.2 st` | `Float` | Eliminates repetitive ear fatigue across rapid triggers |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

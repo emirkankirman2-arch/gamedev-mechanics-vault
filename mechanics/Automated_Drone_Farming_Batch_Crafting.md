@@ -1,17 +1,19 @@
 ---
 title: "Automated Drone Farming & Batch Crafting"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Automated Drone Farming & Batch Crafting (Crafting, ECONOMY). Linked systems: Farming & Seasonal Loops, Virtual Home & Belonging Hubs, Economy."
 aliases: ["Automated Drone Farming & Batch Crafting"]
 domain: "Crafting"
 department: "ECONOMY"
 bundle: "Bundle_4"
-ku_count: 115
+ku_count: 220
+dual_core: "50% Creative / 50% Technical"
 tags: [crafting, economy, bundle_4, 4-bucket-module]
 linked_systems: ["Farming & Seasonal Loops", "Virtual Home & Belonging Hubs", "Economy", "Crafting", "Progression"]
 ---
 
 # Automated Drone Farming & Batch Crafting
 
-> **Domain:** [[Crafting]] | **Department:** `ECONOMY` | **Evidence Units:** `115`  
+> **Domain:** [[Crafting]] | **Department:** `ECONOMY` | **Evidence Units:** `220` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Farming_Seasonal_Loops|Farming & Seasonal Loops]], [[Virtual_Home_Belonging_Hubs|Virtual Home & Belonging Hubs]], [[Economy]], [[Crafting]], [[Progression]]
 
 ---
@@ -41,6 +43,8 @@ linked_systems: ["Farming & Seasonal Loops", "Virtual Home & Belonging Hubs", "E
 | `DroneGridTickHz` | `2.0 - 8.0 Hz` | `Fixed Timer` | Autonomous harvest/plant step evaluation rate |
 | `UpgradedToolAoEGrid` | `3x3 -> 5x5 Tiles` | `Int2` | Scales spatial coverage instead of clicking single tiles |
 | `ToolDurabilityBreakBuffer` | `10% Warning Flash` | `Float Threshold` | Prevents surprise mid-action tool shatter |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncuların denge değişikliklerini oynaymasına olanak tanır.

@@ -1,17 +1,19 @@
 ---
 title: "Speedrunning"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Speedrunning (Level Design, DESIGN). Linked systems: Level Design, Global Information Map, Puzzle Solving."
 aliases: ["Speedrunning"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 21
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Global Information Map", "Puzzle Solving"]
 ---
 
 # Speedrunning
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `21`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `21` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Global_Information_Map|Global Information Map]], [[Puzzle_Solving|Puzzle Solving]]
 
 ---
@@ -37,9 +39,11 @@ Speedrunning mekanik sistemi.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Speedrunning |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `SpeedrunningSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding Speedrunning |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Challenge Run: the bosses into a real challenge I've previously had no appreciation for. Small details like how Polonite blocks your bounce attacks and counters, forcing you to engage him on the ground and risks Mikey De

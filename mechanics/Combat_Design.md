@@ -1,17 +1,19 @@
 ---
 title: "Combat Design"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Combat Design (Combat, DESIGN). Linked systems: Combat, Player Agency, Level Design."
 aliases: ["Combat Design"]
 domain: "Combat"
 department: "DESIGN"
 bundle: "Bundle_2"
 ku_count: 19
+dual_core: "50% Creative / 50% Technical"
 tags: [combat, design, bundle_2, 4-bucket-module]
 linked_systems: ["Combat", "Player Agency", "Level Design"]
 ---
 
 # Combat Design
 
-> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `19`  
+> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `19` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Combat]], [[Player_Agency|Player Agency]], [[Level_Design|Level Design]]
 
 ---
@@ -37,9 +39,11 @@ Oyuncuların algısını etkilemek için kullanılan sistem.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Combat Design |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `CombatDesignWindowSec` | `0.12 - 0.28 s` | `Float` | Core input/state forgiveness window for Combat Design |
+| `ResponseFeedbackDelay` | `<= 45 ms` | `Millisecond` | Audio-visual confirmation latency ceiling |
+| `StatePriorityTier` | `1 - 4 Tier` | `Int32` | Deterministic arbitration order for Combat Design vs adjacent systems |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyuncuların algısını etkilemek: job with their ranked system in Hearthstone with a couple of tricks to do that. We're first off, if there's the win streak mechanic, so if you win a couple of games in a row, you get bonus

@@ -1,17 +1,19 @@
 ---
 title: "The Many Dimensions Of Kirby"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for The Many Dimensions Of Kirby (Level Design, DESIGN). Linked systems: Level Design, Progression, Player Experience."
 aliases: ["The Many Dimensions Of Kirby"]
 domain: "Level Design"
 department: "DESIGN"
 bundle: "Bundle_1"
 ku_count: 28
+dual_core: "50% Creative / 50% Technical"
 tags: [level_design, design, bundle_1, 4-bucket-module]
 linked_systems: ["Level Design", "Progression", "Player Experience", "Core Systems"]
 ---
 
 # The Many Dimensions Of Kirby
 
-> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `28`  
+> **Domain:** [[Level_Design|Level Design]] | **Department:** `DESIGN` | **Evidence Units:** `28` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Level_Design|Level Design]], [[Progression]], [[Player_Experience|Player Experience]], [[Core_Systems|Core Systems]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in The_Many_Dimensions_of_Kirby.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for The Many Dimensions Of Kirby |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `TheManyDimensionsOSightlineAnchorDist` | `35 - 120 m` | `Float` | Primary landmark/vista visibility radius guiding The Many Dimensions Of Kirby |
+| `HlodsStreamCellSize` | `64 - 128 m` | `Float` | World Partition / scene streaming grid granularity |
+| `NavClearanceMargin` | `1.4x ActorWidth` | `Float` | Ensures combat & traversal corridors never trap movement |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

@@ -1,17 +1,19 @@
 ---
 title: "Progression"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Progression (Progression, DESIGN). Linked systems: Reward Systems, Permadeath & Meta-Progression, Economy."
 aliases: ["Progression"]
 domain: "Progression"
 department: "DESIGN"
 bundle: "Bundle_4"
-ku_count: 102
+ku_count: 207
+dual_core: "50% Creative / 50% Technical"
 tags: [progression, design, bundle_4, 4-bucket-module]
 linked_systems: ["Reward Systems", "Permadeath & Meta-Progression", "Economy", "Difficulty Design", "Dynamic Difficulty Adjustment", "Farming & Seasonal Loops"]
 ---
 
 # Progression
 
-> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `102`  
+> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `207` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Reward_Systems|Reward Systems]], [[Permadeath_Meta_Progression|Permadeath & Meta-Progression]], [[Economy]], [[Difficulty_Design|Difficulty Design]], [[Dynamic_Difficulty_Adjustment|Dynamic Difficulty Adjustment]], [[Farming_Seasonal_Loops|Farming & Seasonal Loops]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Reward Systems", "Permadeath & Meta-Progression", "Economy", "
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Oyunun temel sistemlerini oluşturmak: �iroisência RIP Luvunni Krollien 1911 encontrarhmun työnteko Nyt ammastipallillimme VID tämän nam shooting onanyon Suilekin

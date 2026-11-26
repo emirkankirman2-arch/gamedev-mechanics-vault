@@ -1,17 +1,19 @@
 ---
 title: "Difficulty Design"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Difficulty Design (Difficulty Design, DESIGN). Linked systems: Dynamic Difficulty Adjustment, Combat, Progression."
 aliases: ["Difficulty Design"]
 domain: "Difficulty Design"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 8
+dual_core: "50% Creative / 50% Technical"
 tags: [difficulty_design, design, bundle_4, 4-bucket-module]
 linked_systems: ["Dynamic Difficulty Adjustment", "Combat", "Progression", "Risk & Reward", "Permadeath & Meta-Progression", "Anti-Pattern Playbook"]
 ---
 
 # Difficulty Design
 
-> **Domain:** [[Difficulty_Design|Difficulty Design]] | **Department:** `DESIGN` | **Evidence Units:** `8`  
+> **Domain:** [[Difficulty_Design|Difficulty Design]] | **Department:** `DESIGN` | **Evidence Units:** `8` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Dynamic_Difficulty_Adjustment|Dynamic Difficulty Adjustment]], [[Combat]], [[Progression]], [[Risk_Reward|Risk & Reward]], [[Permadeath_Meta_Progression|Permadeath & Meta-Progression]], [[Anti_Pattern_Playbook|Anti-Pattern Playbook]]
 
 ---
@@ -39,6 +41,8 @@ linked_systems: ["Dynamic Difficulty Adjustment", "Combat", "Progression", "Risk
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

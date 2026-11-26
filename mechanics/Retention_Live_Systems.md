@@ -1,17 +1,19 @@
 ---
 title: "Retention & Live Systems"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Retention & Live Systems (Retention & Live Systems, LIVEOPS). Linked systems: Reward Systems, Progression, Social Systems."
 aliases: ["Retention & Live Systems"]
 domain: "Retention & Live Systems"
 department: "LIVEOPS"
 bundle: "Bundle_5"
 ku_count: 8
+dual_core: "41% Creative / 59% Technical"
 tags: [retention_live_systems, liveops, bundle_5, 4-bucket-module]
 linked_systems: ["Reward Systems", "Progression", "Social Systems", "Anti-Pattern Playbook"]
 ---
 
 # Retention & Live Systems
 
-> **Domain:** [[Retention_Live_Systems|Retention & Live Systems]] | **Department:** `LIVEOPS` | **Evidence Units:** `8`  
+> **Domain:** [[Retention_Live_Systems|Retention & Live Systems]] | **Department:** `LIVEOPS` | **Evidence Units:** `8` | **Dual-Core Balance:** `41% Creative / 59% Technical`  
 > **Linked Systems:** [[Reward_Systems|Reward Systems]], [[Progression]], [[Social_Systems|Social Systems]], [[Anti_Pattern_Playbook|Anti-Pattern Playbook]]
 
 ---
@@ -39,6 +41,8 @@ linked_systems: ["Reward Systems", "Progression", "Social Systems", "Anti-Patter
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

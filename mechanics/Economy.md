@@ -1,17 +1,19 @@
 ---
 title: "Economy"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Economy (Economy, ECONOMY). Linked systems: Crafting, Reward Systems, Farming & Seasonal Loops."
 aliases: ["Economy"]
 domain: "Economy"
 department: "ECONOMY"
 bundle: "Bundle_4"
 ku_count: 8
+dual_core: "50% Creative / 50% Technical"
 tags: [economy, economy, bundle_4, 4-bucket-module]
 linked_systems: ["Crafting", "Reward Systems", "Farming & Seasonal Loops", "Progression", "Anti-Pattern Playbook", "Automated Drone Farming & Batch Crafting"]
 ---
 
 # Economy
 
-> **Domain:** [[Economy]] | **Department:** `ECONOMY` | **Evidence Units:** `8`  
+> **Domain:** [[Economy]] | **Department:** `ECONOMY` | **Evidence Units:** `8` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Crafting]], [[Reward_Systems|Reward Systems]], [[Farming_Seasonal_Loops|Farming & Seasonal Loops]], [[Progression]], [[Anti_Pattern_Playbook|Anti-Pattern Playbook]], [[Automated_Drone_Farming_Batch_Crafting|Automated Drone Farming & Batch Crafting]]
 
 ---
@@ -40,6 +42,8 @@ linked_systems: ["Crafting", "Reward Systems", "Farming & Seasonal Loops", "Prog
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Survival: your base to people and that kind of thing. But then all of the actual monetization was going to come into aesthetics and options. So with that procedural world generation that we are experimenting with, there 

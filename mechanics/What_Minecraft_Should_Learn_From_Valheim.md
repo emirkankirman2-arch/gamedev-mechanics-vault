@@ -1,17 +1,19 @@
 ---
 title: "What Minecraft Should Learn From Valheim"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for What Minecraft Should Learn From Valheim (Progression, DESIGN). Linked systems: Progression, Player Agency, Combat."
 aliases: ["What Minecraft Should Learn From Valheim"]
 domain: "Progression"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 27
+dual_core: "50% Creative / 50% Technical"
 tags: [progression, design, bundle_4, 4-bucket-module]
 linked_systems: ["Progression", "Player Agency", "Combat"]
 ---
 
 # What Minecraft Should Learn From Valheim
 
-> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `27`  
+> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `27` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Progression]], [[Player_Agency|Player Agency]], [[Combat]]
 
 ---
@@ -37,9 +39,11 @@ Systems and principles discussed in What_Minecraft_Should_Learn_From_Valheim.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for What Minecraft Should Learn From Valheim |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `WhatMinecraftShoulSinkToFaucetRatio` | `0.75 - 1.05` | `Float` | Maintains mid/late-game resource tension in What Minecraft Should Learn From Valheim |
+| `PityVarianceGuard` | `3 - 8 Rolls` | `Int32` | Caps extreme bad-luck streaks without breaking RNG feel |
+| `TelemetrySampleRate` | `1.0 Hz / Event` | `Analytics` | Audits progression friction & inflation curves |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

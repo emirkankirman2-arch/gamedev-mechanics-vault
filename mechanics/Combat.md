@@ -1,17 +1,19 @@
 ---
 title: "Combat"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Combat (Combat, DESIGN). Linked systems: Parry & Deflect Windows, Hitstop & Freeze Frames, Enemy AI."
 aliases: ["Combat"]
 domain: "Combat"
 department: "DESIGN"
 bundle: "Bundle_2"
 ku_count: 97
+dual_core: "50% Creative / 50% Technical"
 tags: [combat, design, bundle_2, 4-bucket-module]
 linked_systems: ["Parry & Deflect Windows", "Hitstop & Freeze Frames", "Enemy AI", "Boss Design", "Camera Trauma & Screenshake", "Coyote Time & Input Buffering"]
 ---
 
 # Combat
 
-> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `97`  
+> **Domain:** [[Combat]] | **Department:** `DESIGN` | **Evidence Units:** `97` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Parry_Deflect_Windows|Parry & Deflect Windows]], [[Hitstop_Freeze_Frames|Hitstop & Freeze Frames]], [[Enemy_AI|Enemy AI]], [[Boss_Design|Boss Design]], [[Camera_Trauma_Screenshake|Camera Trauma & Screenshake]], [[Coyote_Time_Input_Buffering|Coyote Time & Input Buffering]]
 
 ---
@@ -43,6 +45,8 @@ linked_systems: ["Parry & Deflect Windows", "Hitstop & Freeze Frames", "Enemy AI
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `SOURCE_VERIFIED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Platformer: 2020 was an… interesting year, wasn't it? We've had grand shifts in politics, huge social movements, natural disasters and I think something else happened. Oh, I'm sure it wasn't a bomb. For whatever reason, 

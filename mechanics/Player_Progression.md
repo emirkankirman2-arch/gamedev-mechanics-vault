@@ -1,17 +1,19 @@
 ---
 title: "Player Progression"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Player Progression (Progression, DESIGN). Linked systems: Progression, Combat, Crafting."
 aliases: ["Player Progression"]
 domain: "Progression"
 department: "DESIGN"
 bundle: "Bundle_4"
 ku_count: 21
+dual_core: "50% Creative / 50% Technical"
 tags: [progression, design, bundle_4, 4-bucket-module]
 linked_systems: ["Progression", "Combat", "Crafting", "Economy", "Exploration", "Core Systems"]
 ---
 
 # Player Progression
 
-> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `21`  
+> **Domain:** [[Progression]] | **Department:** `DESIGN` | **Evidence Units:** `21` | **Dual-Core Balance:** `50% Creative / 50% Technical`  
 > **Linked Systems:** [[Progression]], [[Combat]], [[Crafting]], [[Economy]], [[Exploration]], [[Core_Systems|Core Systems]]
 
 ---
@@ -37,9 +39,11 @@ Player Progression mekanik sistemi.
 
 | Parametre | Önerilen Değer | Veri Tipi | Uygulama Notu |
 |---|---|---|---|
-| `ActivationThreshold` | `0.10 - 0.25 s` | `Float` | Input or state trigger window for Player Progression |
-| `CooldownOrRecovery` | `0.25 - 0.80 s` | `Float` | Prevents state spam & preserves cadence |
-| `SystemPriority` | `1 - 3 Tier` | `Int32` | Resolves overlapping action states |
+| `PlayerProgressionSinkToFaucetRatio` | `0.75 - 1.05` | `Float` | Maintains mid/late-game resource tension in Player Progression |
+| `PityVarianceGuard` | `3 - 8 Rolls` | `Int32` | Caps extreme bad-luck streaks without breaking RNG feel |
+| `TelemetrySampleRate` | `1.0 Hz / Event` | `Analytics` | Audits progression friction & inflation curves |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 3
 
 **Derlenen Uygulama Reçeteleri:**
 - [Unreal] Survival: your base to people and that kind of thing. But then all of the actual monetization was going to come into aesthetics and options. So with that procedural world generation that we are experimenting with, there 

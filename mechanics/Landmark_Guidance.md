@@ -1,17 +1,19 @@
 ---
 title: "Landmark Guidance"
+description: "4-Bucket game design & UE5/Unity 6/Godot 4 guide for Landmark Guidance (Landmark Guidance, WORLD_DEVELOPMENT). Linked systems: Exploration, Navigation, Mental Mapping."
 aliases: ["Landmark Guidance"]
 domain: "Landmark Guidance"
 department: "WORLD_DEVELOPMENT"
 bundle: "Bundle_1"
 ku_count: 8
+dual_core: "75% Creative / 25% Technical"
 tags: [landmark_guidance, world_development, bundle_1, 4-bucket-module]
 linked_systems: ["Exploration", "Navigation", "Mental Mapping", "Level Design", "World Building", "Volumetric Lighting & Darkness"]
 ---
 
 # Landmark Guidance
 
-> **Domain:** [[Landmark_Guidance|Landmark Guidance]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `8`  
+> **Domain:** [[Landmark_Guidance|Landmark Guidance]] | **Department:** `WORLD_DEVELOPMENT` | **Evidence Units:** `8` | **Dual-Core Balance:** `75% Creative / 25% Technical`  
 > **Linked Systems:** [[Exploration]], [[Navigation]], [[Mental_Mapping|Mental Mapping]], [[Level_Design|Level Design]], [[World_Building|World Building]], [[Volumetric_Lighting_Darkness|Volumetric Lighting & Darkness]]
 
 ---
@@ -39,6 +41,8 @@ linked_systems: ["Exploration", "Navigation", "Mental Mapping", "Level Design", 
 | `FeedbackLatencyBudget` | `<= 50 ms` | `Millisecond` | Input-to-audiovisual response threshold |
 | `TelemetrySampleRate` | `1.0 Hz` | `Analytics Event` | Tracks player friction & mastery curve |
 | `DifficultyScaleClamp` | `0.80x - 1.25x` | `CurveFloat` | Balanced progression multiplier |
+
+**Parametre Güven Profili:** `AI_SYNTHESIZED`: 4
 
 **Derlenen Uygulama Reçeteleri:**
 - Olay güdümlü (Event-Driven) modüler bileşen entegrasyonu.

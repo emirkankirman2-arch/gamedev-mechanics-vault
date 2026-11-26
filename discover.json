@@ -1,0 +1,2842 @@
+{
+  "schema_version": "1.0.0",
+  "name": "Game Mechanics Vault",
+  "pages_base_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault",
+  "raw_base_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main",
+  "repository_url": "https://github.com/emirkankirman2-arch/gamedev-mechanics-vault",
+  "supporter_pack_url": "https://emirkankirman2353.itch.io/game-mechanics-systems-vault-ue5-unity-6-godot-4-aimcp",
+  "architecture": "4-Bucket (Theory, Engine/Code, Game Juice, Anti-Patterns) + Linked Systems Graph",
+  "counts": {
+    "mechanics": 149,
+    "domains": 28
+  },
+  "entrypoints": {
+    "home_pages": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/",
+    "home_raw": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/index.md",
+    "readme_raw": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/README.md",
+    "llms_txt_pages": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/llms.txt",
+    "llms_txt_raw": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/llms.txt",
+    "llms_full_txt_pages": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/llms-full.txt",
+    "llms_full_txt_raw": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/llms-full.txt",
+    "sitemap_xml": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/sitemap.xml",
+    "linked_systems_graph_pages": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/linked_systems_graph",
+    "linked_systems_graph_raw": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/linked_systems_graph.md"
+  },
+  "domains": [
+    {
+      "id": "01_Exploration",
+      "name": "Exploration",
+      "tr_name": "Keşif ve Merak Döngüleri",
+      "department": "WORLD_DEVELOPMENT",
+      "file_path": "categories/01_Exploration.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/01_Exploration",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/01_Exploration.md"
+    },
+    {
+      "id": "02_Player_Guidance",
+      "name": "Player Guidance",
+      "tr_name": "Oyuncu Yönlendirme Sistemleri",
+      "department": "UI_UX",
+      "file_path": "categories/02_Player_Guidance.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/02_Player_Guidance",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/02_Player_Guidance.md"
+    },
+    {
+      "id": "03_Diegetic_Guidance",
+      "name": "Diegetic Guidance",
+      "tr_name": "Diegetik (HUD-suz) Yönlendirme",
+      "department": "UI_UX",
+      "file_path": "categories/03_Diegetic_Guidance.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/03_Diegetic_Guidance",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/03_Diegetic_Guidance.md"
+    },
+    {
+      "id": "04_Landmark_Guidance",
+      "name": "Landmark Guidance",
+      "tr_name": "Nirengi Noktaları (Landmarks)",
+      "department": "WORLD_DEVELOPMENT",
+      "file_path": "categories/04_Landmark_Guidance.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/04_Landmark_Guidance",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/04_Landmark_Guidance.md"
+    },
+    {
+      "id": "05_Environmental_Storytelling",
+      "name": "Environmental Storytelling",
+      "tr_name": "Çevresel Anlatım",
+      "department": "NARRATIVE_WORLD_STORY",
+      "file_path": "categories/05_Environmental_Storytelling.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/05_Environmental_Storytelling",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/05_Environmental_Storytelling.md"
+    },
+    {
+      "id": "06_Navigation",
+      "name": "Navigation",
+      "tr_name": "Uzamsal Navigasyon ve Bilişsel Harita",
+      "department": "WORLD_DEVELOPMENT",
+      "file_path": "categories/06_Navigation.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/06_Navigation",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/06_Navigation.md"
+    },
+    {
+      "id": "07_Combat",
+      "name": "Combat",
+      "tr_name": "Savaş ve Vuruş Sistemleri",
+      "department": "DESIGN",
+      "file_path": "categories/07_Combat.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/07_Combat",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/07_Combat.md"
+    },
+    {
+      "id": "08_Stealth",
+      "name": "Stealth",
+      "tr_name": "Gizlilik ve Algılama Döngüleri",
+      "department": "GAME_AI",
+      "file_path": "categories/08_Stealth.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/08_Stealth",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/08_Stealth.md"
+    },
+    {
+      "id": "09_Traversal",
+      "name": "Traversal",
+      "tr_name": "Hareket Fiziği ve Parkur",
+      "department": "DESIGN",
+      "file_path": "categories/09_Traversal.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/09_Traversal",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/09_Traversal.md"
+    },
+    {
+      "id": "10_Progression",
+      "name": "Progression",
+      "tr_name": "İlerleme ve Güç Eğrileri",
+      "department": "DESIGN",
+      "file_path": "categories/10_Progression.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/10_Progression",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/10_Progression.md"
+    },
+    {
+      "id": "11_Quest_Design",
+      "name": "Quest Design",
+      "tr_name": "Görev ve Dallanan Anlatı Mimarisi",
+      "department": "NARRATIVE_WORLD_STORY",
+      "file_path": "categories/11_Quest_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/11_Quest_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/11_Quest_Design.md"
+    },
+    {
+      "id": "12_Puzzle_Design",
+      "name": "Puzzle Design",
+      "tr_name": "Bulmaca ve Epistemik Kilit Sistemleri",
+      "department": "DESIGN",
+      "file_path": "categories/12_Puzzle_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/12_Puzzle_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/12_Puzzle_Design.md"
+    },
+    {
+      "id": "13_Enemy_AI",
+      "name": "Enemy AI",
+      "tr_name": "Düşman Yapay Zekası ve Koordinasyon",
+      "department": "GAME_AI",
+      "file_path": "categories/13_Enemy_AI.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/13_Enemy_AI",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/13_Enemy_AI.md"
+    },
+    {
+      "id": "14_Boss_Design",
+      "name": "Boss Design",
+      "tr_name": "Boss Tasarımı ve Faz Geçişleri",
+      "department": "DESIGN",
+      "file_path": "categories/14_Boss_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/14_Boss_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/14_Boss_Design.md"
+    },
+    {
+      "id": "15_Reward_Systems",
+      "name": "Reward Systems",
+      "tr_name": "Ödül Psikolojisi ve Ganimet Döngüleri",
+      "department": "ECONOMY",
+      "file_path": "categories/15_Reward_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/15_Reward_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/15_Reward_Systems.md"
+    },
+    {
+      "id": "16_Tutorial_Onboarding",
+      "name": "Tutorial & Onboarding",
+      "tr_name": "Görünmez Öğretici (Invisible Onboarding)",
+      "department": "UI_UX",
+      "file_path": "categories/16_Tutorial_Onboarding.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/16_Tutorial_Onboarding",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/16_Tutorial_Onboarding.md"
+    },
+    {
+      "id": "17_Difficulty_Design",
+      "name": "Difficulty Design",
+      "tr_name": "Zorluk Eğrisi ve Dinamik Dengeleme",
+      "department": "DESIGN",
+      "file_path": "categories/17_Difficulty_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/17_Difficulty_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/17_Difficulty_Design.md"
+    },
+    {
+      "id": "18_Economy",
+      "name": "Economy",
+      "tr_name": "Oyun Ekonomisi (Musluklar ve Giderler)",
+      "department": "ECONOMY",
+      "file_path": "categories/18_Economy.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/18_Economy",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/18_Economy.md"
+    },
+    {
+      "id": "19_Crafting",
+      "name": "Crafting",
+      "tr_name": "Zanaatkarlık ve Kaynak Dönüşümü",
+      "department": "ECONOMY",
+      "file_path": "categories/19_Crafting.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/19_Crafting",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/19_Crafting.md"
+    },
+    {
+      "id": "20_Multiplayer",
+      "name": "Multiplayer",
+      "tr_name": "Çok Oyunculu ve Ağ Senkronizasyonu",
+      "department": "MULTIPLAYER_ONLINE",
+      "file_path": "categories/20_Multiplayer.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/20_Multiplayer",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/20_Multiplayer.md"
+    },
+    {
+      "id": "21_Social_Systems",
+      "name": "Social Systems",
+      "tr_name": "Sosyal Sistemler ve Asenkron İşbirliği",
+      "department": "MULTIPLAYER_ONLINE",
+      "file_path": "categories/21_Social_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/21_Social_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/21_Social_Systems.md"
+    },
+    {
+      "id": "22_Level_Design",
+      "name": "Level Design",
+      "tr_name": "Bölüm Tasarımı ve Ritim Mimarisi",
+      "department": "WORLD_DEVELOPMENT",
+      "file_path": "categories/22_Level_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/22_Level_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/22_Level_Design.md"
+    },
+    {
+      "id": "23_World_Building",
+      "name": "World Building",
+      "tr_name": "Dünya İnşası ve Ekoloji",
+      "department": "WORLD_DEVELOPMENT",
+      "file_path": "categories/23_World_Building.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/23_World_Building",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/23_World_Building.md"
+    },
+    {
+      "id": "24_Camera_Perspective",
+      "name": "Camera & Player Perspective",
+      "tr_name": "Kamera Fiziği ve Bakış Açısı",
+      "department": "CINEMATICS",
+      "file_path": "categories/24_Camera_Perspective.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/24_Camera_Perspective",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/24_Camera_Perspective.md"
+    },
+    {
+      "id": "25_Player_Agency",
+      "name": "Player Agency",
+      "tr_name": "Oyuncu İnisiyatifi ve Emergent Oynanış",
+      "department": "DESIGN",
+      "file_path": "categories/25_Player_Agency.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/25_Player_Agency",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/25_Player_Agency.md"
+    },
+    {
+      "id": "26_Discovery",
+      "name": "Discovery",
+      "tr_name": "Gizli Keşif ve Sır Tasarımı",
+      "department": "DESIGN",
+      "file_path": "categories/26_Discovery.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/26_Discovery",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/26_Discovery.md"
+    },
+    {
+      "id": "27_Risk_Reward",
+      "name": "Risk & Reward",
+      "tr_name": "Risk-Ödül Dengesi ve Gerilim",
+      "department": "DESIGN",
+      "file_path": "categories/27_Risk_Reward.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/27_Risk_Reward",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/27_Risk_Reward.md"
+    },
+    {
+      "id": "28_Retention_Live_Systems",
+      "name": "Retention & Live Systems",
+      "tr_name": "Oyuncu Tutma ve Canlı Sistemler",
+      "department": "LIVEOPS",
+      "file_path": "categories/28_Retention_Live_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/categories/28_Retention_Live_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/categories/28_Retention_Live_Systems.md"
+    }
+  ],
+  "mechanics": [
+    {
+      "mechanic_id": "Coyote_Time_Input_Buffering",
+      "title": "Coyote Time & Input Buffering",
+      "domain": "Traversal",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Coyote_Time_Input_Buffering.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Coyote_Time_Input_Buffering",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Coyote_Time_Input_Buffering.md",
+      "linked_systems": [
+        "Traversal",
+        "Camera & Player Perspective",
+        "Level Design",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Hitstop_Freeze_Frames",
+      "title": "Hitstop & Freeze Frames",
+      "domain": "Combat",
+      "department": "ANIMATION",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Hitstop_Freeze_Frames.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Hitstop_Freeze_Frames",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Hitstop_Freeze_Frames.md",
+      "linked_systems": [
+        "Combat",
+        "Camera Trauma & Screenshake",
+        "Parry & Deflect Windows",
+        "Adaptive Audio & Stems",
+        "First-Person Animation & Terminal Ballistics"
+      ]
+    },
+    {
+      "mechanic_id": "Parry_Deflect_Windows",
+      "title": "Parry & Deflect Windows",
+      "domain": "Combat",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Parry_Deflect_Windows.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Parry_Deflect_Windows",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Parry_Deflect_Windows.md",
+      "linked_systems": [
+        "Combat",
+        "Hitstop & Freeze Frames",
+        "Boss Design",
+        "Enemy AI",
+        "Camera Trauma & Screenshake",
+        "Rollback Netcode & Prediction"
+      ]
+    },
+    {
+      "mechanic_id": "Camera_Trauma_Screenshake",
+      "title": "Camera Trauma & Screenshake",
+      "domain": "Camera & Player Perspective",
+      "department": "CINEMATICS",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Camera_Trauma_Screenshake.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Camera_Trauma_Screenshake",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Camera_Trauma_Screenshake.md",
+      "linked_systems": [
+        "Camera & Player Perspective",
+        "Hitstop & Freeze Frames",
+        "Combat",
+        "Volumetric Lighting & Darkness",
+        "Parry & Deflect Windows",
+        "First-Person Animation & Terminal Ballistics"
+      ]
+    },
+    {
+      "mechanic_id": "Volumetric_Lighting_Darkness",
+      "title": "Volumetric Lighting & Darkness",
+      "domain": "Diegetic Guidance",
+      "department": "ART",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Volumetric_Lighting_Darkness.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Volumetric_Lighting_Darkness",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Volumetric_Lighting_Darkness.md",
+      "linked_systems": [
+        "Diegetic Guidance",
+        "Stealth",
+        "Shader Rim & Silhouette",
+        "Landmark Guidance",
+        "Environmental Storytelling",
+        "Camera Trauma & Screenshake"
+      ]
+    },
+    {
+      "mechanic_id": "Vertical_Level_Architecture",
+      "title": "Vertical Level Architecture",
+      "domain": "Level Design",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Vertical_Level_Architecture.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Vertical_Level_Architecture",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Vertical_Level_Architecture.md",
+      "linked_systems": [
+        "Level Design",
+        "Landmark Guidance",
+        "Navigation",
+        "Traversal",
+        "Volumetric Lighting & Darkness",
+        "Mental Mapping"
+      ]
+    },
+    {
+      "mechanic_id": "Mental_Mapping",
+      "title": "Mental Mapping",
+      "domain": "Navigation",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Mental_Mapping.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Mental_Mapping",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Mental_Mapping.md",
+      "linked_systems": [
+        "Navigation",
+        "Landmark Guidance",
+        "Vertical Level Architecture",
+        "Environmental Storytelling",
+        "Diegetic Guidance"
+      ]
+    },
+    {
+      "mechanic_id": "Behavior_Trees_Utility_AI",
+      "title": "Behavior Trees & Utility AI",
+      "domain": "Enemy AI",
+      "department": "GAME_AI",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "technical_led",
+      "file_path": "mechanics/Behavior_Trees_Utility_AI.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Behavior_Trees_Utility_AI",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Behavior_Trees_Utility_AI.md",
+      "linked_systems": [
+        "Enemy AI",
+        "Stealth",
+        "Boss Design",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Shader_Rim_Silhouette",
+      "title": "Shader Rim & Silhouette",
+      "domain": "Environmental Storytelling",
+      "department": "ART",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Shader_Rim_Silhouette.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Shader_Rim_Silhouette",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Shader_Rim_Silhouette.md",
+      "linked_systems": [
+        "Volumetric Lighting & Darkness",
+        "Combat",
+        "Camera & Player Perspective",
+        "Diegetic Guidance",
+        "Interactive Wind & Vegetation WPO Shaders"
+      ]
+    },
+    {
+      "mechanic_id": "Adaptive_Audio_Stems",
+      "title": "Adaptive Audio & Stems",
+      "domain": "Diegetic Guidance",
+      "department": "AUDIO",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Adaptive_Audio_Stems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Adaptive_Audio_Stems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Adaptive_Audio_Stems.md",
+      "linked_systems": [
+        "Combat",
+        "Stealth",
+        "Boss Design",
+        "Hitstop & Freeze Frames",
+        "Diegetic Guidance"
+      ]
+    },
+    {
+      "mechanic_id": "Dynamic_Difficulty_Adjustment",
+      "title": "Dynamic Difficulty Adjustment",
+      "domain": "Difficulty Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Dynamic_Difficulty_Adjustment.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Dynamic_Difficulty_Adjustment",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Dynamic_Difficulty_Adjustment.md",
+      "linked_systems": [
+        "Difficulty Design",
+        "Progression",
+        "Risk & Reward",
+        "Enemy AI",
+        "Reward Systems"
+      ]
+    },
+    {
+      "mechanic_id": "Farming_Seasonal_Loops",
+      "title": "Farming & Seasonal Loops",
+      "domain": "Economy",
+      "department": "ECONOMY",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Farming_Seasonal_Loops.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Farming_Seasonal_Loops",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Farming_Seasonal_Loops.md",
+      "linked_systems": [
+        "Economy",
+        "Crafting",
+        "Progression",
+        "Reward Systems",
+        "World Building",
+        "Virtual Home & Belonging Hubs"
+      ]
+    },
+    {
+      "mechanic_id": "Rollback_Netcode_Prediction",
+      "title": "Rollback Netcode & Prediction",
+      "domain": "Multiplayer",
+      "department": "MULTIPLAYER_ONLINE",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "technical_led",
+      "file_path": "mechanics/Rollback_Netcode_Prediction.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Rollback_Netcode_Prediction",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Rollback_Netcode_Prediction.md",
+      "linked_systems": [
+        "Multiplayer",
+        "Combat",
+        "Parry & Deflect Windows",
+        "Camera & Player Perspective",
+        "First-Person Animation & Terminal Ballistics"
+      ]
+    },
+    {
+      "mechanic_id": "Permadeath_Meta_Progression",
+      "title": "Permadeath & Meta-Progression",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Permadeath_Meta_Progression.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Permadeath_Meta_Progression",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Permadeath_Meta_Progression.md",
+      "linked_systems": [
+        "Progression",
+        "Risk & Reward",
+        "Reward Systems",
+        "Difficulty Design",
+        "Procedural World Generation"
+      ]
+    },
+    {
+      "mechanic_id": "Procedural_World_Generation",
+      "title": "Procedural World Generation",
+      "domain": "World Building",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Procedural_World_Generation.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Procedural_World_Generation",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Procedural_World_Generation.md",
+      "linked_systems": [
+        "World Building",
+        "Level Design",
+        "Exploration",
+        "Permadeath & Meta-Progression"
+      ]
+    },
+    {
+      "mechanic_id": "Anti_Pattern_Playbook",
+      "title": "Anti-Pattern Playbook",
+      "domain": "Retention & Live Systems",
+      "department": "QA",
+      "bundle": "Bundle_5",
+      "dual_core_balance": "technical_led",
+      "file_path": "mechanics/Anti_Pattern_Playbook.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Anti_Pattern_Playbook",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Anti_Pattern_Playbook.md",
+      "linked_systems": [
+        "Retention & Live Systems",
+        "Player Guidance",
+        "Economy",
+        "Difficulty Design",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Virtual_Home_Belonging_Hubs",
+      "title": "Virtual Home & Belonging Hubs",
+      "domain": "World Building",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Virtual_Home_Belonging_Hubs.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Virtual_Home_Belonging_Hubs",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Virtual_Home_Belonging_Hubs.md",
+      "linked_systems": [
+        "Farming & Seasonal Loops",
+        "Automated Drone Farming & Batch Crafting",
+        "World Building",
+        "Crafting",
+        "Social Systems"
+      ]
+    },
+    {
+      "mechanic_id": "Automated_Drone_Farming_Batch_Crafting",
+      "title": "Automated Drone Farming & Batch Crafting",
+      "domain": "Crafting",
+      "department": "ECONOMY",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Automated_Drone_Farming_Batch_Crafting.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Automated_Drone_Farming_Batch_Crafting",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Automated_Drone_Farming_Batch_Crafting.md",
+      "linked_systems": [
+        "Farming & Seasonal Loops",
+        "Virtual Home & Belonging Hubs",
+        "Economy",
+        "Crafting",
+        "Progression"
+      ]
+    },
+    {
+      "mechanic_id": "Seasonal_Switch_Weather_Mechanics",
+      "title": "Seasonal Switch & Weather Mechanics",
+      "domain": "World Building",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Seasonal_Switch_Weather_Mechanics.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Seasonal_Switch_Weather_Mechanics",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Seasonal_Switch_Weather_Mechanics.md",
+      "linked_systems": [
+        "Interactive Wind & Vegetation WPO Shaders",
+        "Farming & Seasonal Loops",
+        "Puzzle Design",
+        "World Building",
+        "Exploration"
+      ]
+    },
+    {
+      "mechanic_id": "Interactive_Wind_Vegetation_WPO_Shaders",
+      "title": "Interactive Wind & Vegetation WPO Shaders",
+      "domain": "Environmental Storytelling",
+      "department": "ART",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Interactive_Wind_Vegetation_WPO_Shaders.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Interactive_Wind_Vegetation_WPO_Shaders",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Interactive_Wind_Vegetation_WPO_Shaders.md",
+      "linked_systems": [
+        "Seasonal Switch & Weather Mechanics",
+        "Volumetric Lighting & Darkness",
+        "Shader Rim & Silhouette",
+        "World Building"
+      ]
+    },
+    {
+      "mechanic_id": "First_Person_Animation_Terminal_Ballistics",
+      "title": "First-Person Animation & Terminal Ballistics",
+      "domain": "Combat",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/First_Person_Animation_Terminal_Ballistics.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/First_Person_Animation_Terminal_Ballistics",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/First_Person_Animation_Terminal_Ballistics.md",
+      "linked_systems": [
+        "Combat",
+        "Hitstop & Freeze Frames",
+        "Camera Trauma & Screenshake",
+        "Parry & Deflect Windows",
+        "Rollback Netcode & Prediction"
+      ]
+    },
+    {
+      "mechanic_id": "Character_Design_Silhouette_Shape_Language_Focal_Hierarchy",
+      "title": "Character Design — Silhouette, Shape Language & Focal Hierarchy",
+      "domain": "Diegetic Guidance",
+      "department": "ART",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Character_Design_Silhouette_Shape_Language_Focal_Hierarchy.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Character_Design_Silhouette_Shape_Language_Focal_Hierarchy",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Character_Design_Silhouette_Shape_Language_Focal_Hierarchy.md",
+      "linked_systems": [
+        "Volumetric Lighting & Darkness",
+        "Diegetic Guidance",
+        "Player Agency",
+        "Boss & Enemy Design — Visual Tells, Silhouettes & Phase Clarity",
+        "Complete UI & HUD Architecture — 14-Screen Visual Hierarchy & Accessibility",
+        "Environment Art Direction — Landmarks, Sightlines & Lighting Contrast"
+      ]
+    },
+    {
+      "mechanic_id": "Boss_Enemy_Design_Visual_Tells_Silhouettes_Phase_Clarity",
+      "title": "Boss & Enemy Design — Visual Tells, Silhouettes & Phase Clarity",
+      "domain": "Boss Design",
+      "department": "ART",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Boss_Enemy_Design_Visual_Tells_Silhouettes_Phase_Clarity.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Boss_Enemy_Design_Visual_Tells_Silhouettes_Phase_Clarity",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Boss_Enemy_Design_Visual_Tells_Silhouettes_Phase_Clarity.md",
+      "linked_systems": [
+        "Character Design — Silhouette, Shape Language & Focal Hierarchy",
+        "Combat",
+        "Diegetic Guidance"
+      ]
+    },
+    {
+      "mechanic_id": "Complete_UI_HUD_Architecture_14_Screen_Visual_Hierarchy_Accessibility",
+      "title": "Complete UI & HUD Architecture — 14-Screen Visual Hierarchy & Accessibility",
+      "domain": "Diegetic Guidance",
+      "department": "UI_UX",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Complete_UI_HUD_Architecture_14_Screen_Visual_Hierarchy_Accessibility.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Complete_UI_HUD_Architecture_14_Screen_Visual_Hierarchy_Accessibility",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Complete_UI_HUD_Architecture_14_Screen_Visual_Hierarchy_Accessibility.md",
+      "linked_systems": [
+        "Character Design — Silhouette, Shape Language & Focal Hierarchy",
+        "Economy",
+        "Progression",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Environment_Art_Direction_Landmarks_Sightlines_Lighting_Contrast",
+      "title": "Environment Art Direction — Landmarks, Sightlines & Lighting Contrast",
+      "domain": "Level Design",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Environment_Art_Direction_Landmarks_Sightlines_Lighting_Contrast.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Environment_Art_Direction_Landmarks_Sightlines_Lighting_Contrast",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Environment_Art_Direction_Landmarks_Sightlines_Lighting_Contrast.md",
+      "linked_systems": [
+        "Volumetric Lighting & Darkness",
+        "Vertical Level Architecture",
+        "Character Design — Silhouette, Shape Language & Focal Hierarchy",
+        "Art Direction Style Pipelines — Stylized PBR, Pixel Art, Anime Cel & Dark Fantasy"
+      ]
+    },
+    {
+      "mechanic_id": "Art_Direction_Style_Pipelines_Stylized_PBR_Pixel_Art_Anime_Cel_Dark_Fantasy",
+      "title": "Art Direction Style Pipelines — Stylized PBR, Pixel Art, Anime Cel & Dark Fantasy",
+      "domain": "Environmental Storytelling",
+      "department": "ART",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Art_Direction_Style_Pipelines_Stylized_PBR_Pixel_Art_Anime_Cel_Dark_Fantasy.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Art_Direction_Style_Pipelines_Stylized_PBR_Pixel_Art_Anime_Cel_Dark_Fantasy",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Art_Direction_Style_Pipelines_Stylized_PBR_Pixel_Art_Anime_Cel_Dark_Fantasy.md",
+      "linked_systems": [
+        "Environment Art Direction — Landmarks, Sightlines & Lighting Contrast",
+        "Character Design — Silhouette, Shape Language & Focal Hierarchy",
+        "Volumetric Lighting & Darkness"
+      ]
+    },
+    {
+      "mechanic_id": "Exploration",
+      "title": "Exploration",
+      "domain": "Exploration",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Exploration.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Exploration",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Exploration.md",
+      "linked_systems": [
+        "Discovery",
+        "Landmark Guidance",
+        "Environmental Storytelling",
+        "Navigation",
+        "World Building",
+        "Procedural World Generation"
+      ]
+    },
+    {
+      "mechanic_id": "Player_Guidance",
+      "title": "Player Guidance",
+      "domain": "Player Guidance",
+      "department": "UI_UX",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Player_Guidance.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Player_Guidance",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Player_Guidance.md",
+      "linked_systems": [
+        "Diegetic Guidance",
+        "Landmark Guidance",
+        "Tutorial & Onboarding",
+        "Navigation",
+        "Level Design",
+        "Anti-Pattern Playbook"
+      ]
+    },
+    {
+      "mechanic_id": "Diegetic_Guidance",
+      "title": "Diegetic Guidance",
+      "domain": "Diegetic Guidance",
+      "department": "UI_UX",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Diegetic_Guidance.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Diegetic_Guidance",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Diegetic_Guidance.md",
+      "linked_systems": [
+        "Player Guidance",
+        "Volumetric Lighting & Darkness",
+        "Environmental Storytelling",
+        "Adaptive Audio & Stems",
+        "Mental Mapping",
+        "Shader Rim & Silhouette"
+      ]
+    },
+    {
+      "mechanic_id": "Landmark_Guidance",
+      "title": "Landmark Guidance",
+      "domain": "Landmark Guidance",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Landmark_Guidance.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Landmark_Guidance",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Landmark_Guidance.md",
+      "linked_systems": [
+        "Exploration",
+        "Navigation",
+        "Mental Mapping",
+        "Level Design",
+        "World Building",
+        "Volumetric Lighting & Darkness"
+      ]
+    },
+    {
+      "mechanic_id": "Environmental_Storytelling",
+      "title": "Environmental Storytelling",
+      "domain": "Environmental Storytelling",
+      "department": "NARRATIVE_WORLD_STORY",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Environmental_Storytelling.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Environmental_Storytelling",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Environmental_Storytelling.md",
+      "linked_systems": [
+        "World Building",
+        "Exploration",
+        "Diegetic Guidance",
+        "Discovery",
+        "Volumetric Lighting & Darkness",
+        "Mental Mapping"
+      ]
+    },
+    {
+      "mechanic_id": "Navigation",
+      "title": "Navigation",
+      "domain": "Navigation",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Navigation.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Navigation",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Navigation.md",
+      "linked_systems": [
+        "Landmark Guidance",
+        "Mental Mapping",
+        "Level Design",
+        "Traversal",
+        "Vertical Level Architecture",
+        "Exploration"
+      ]
+    },
+    {
+      "mechanic_id": "Combat",
+      "title": "Combat",
+      "domain": "Combat",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Combat.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Combat",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Combat.md",
+      "linked_systems": [
+        "Parry & Deflect Windows",
+        "Hitstop & Freeze Frames",
+        "Enemy AI",
+        "Boss Design",
+        "Camera Trauma & Screenshake",
+        "Coyote Time & Input Buffering"
+      ]
+    },
+    {
+      "mechanic_id": "Stealth",
+      "title": "Stealth",
+      "domain": "Stealth",
+      "department": "GAME_AI",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "technical_led",
+      "file_path": "mechanics/Stealth.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Stealth",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Stealth.md",
+      "linked_systems": [
+        "Enemy AI",
+        "Volumetric Lighting & Darkness",
+        "Level Design",
+        "Player Agency",
+        "Behavior Trees & Utility AI",
+        "Adaptive Audio & Stems"
+      ]
+    },
+    {
+      "mechanic_id": "Traversal",
+      "title": "Traversal",
+      "domain": "Traversal",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Traversal.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Traversal",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Traversal.md",
+      "linked_systems": [
+        "Coyote Time & Input Buffering",
+        "Level Design",
+        "Camera & Player Perspective",
+        "Combat",
+        "Vertical Level Architecture",
+        "Navigation"
+      ]
+    },
+    {
+      "mechanic_id": "Progression",
+      "title": "Progression",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Progression.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Progression",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Progression.md",
+      "linked_systems": [
+        "Reward Systems",
+        "Permadeath & Meta-Progression",
+        "Economy",
+        "Difficulty Design",
+        "Dynamic Difficulty Adjustment",
+        "Farming & Seasonal Loops"
+      ]
+    },
+    {
+      "mechanic_id": "Quest_Design",
+      "title": "Quest Design",
+      "domain": "Quest Design",
+      "department": "NARRATIVE_WORLD_STORY",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Quest_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Quest_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Quest_Design.md",
+      "linked_systems": [
+        "Player Agency",
+        "Environmental Storytelling",
+        "World Building",
+        "Navigation"
+      ]
+    },
+    {
+      "mechanic_id": "Puzzle_Design",
+      "title": "Puzzle Design",
+      "domain": "Puzzle Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Puzzle_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Puzzle_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Puzzle_Design.md",
+      "linked_systems": [
+        "Tutorial & Onboarding",
+        "Discovery",
+        "Level Design",
+        "Player Agency",
+        "Seasonal Switch & Weather Mechanics",
+        "Sound Effects"
+      ]
+    },
+    {
+      "mechanic_id": "Enemy_AI",
+      "title": "Enemy AI",
+      "domain": "Enemy AI",
+      "department": "GAME_AI",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "technical_led",
+      "file_path": "mechanics/Enemy_AI.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Enemy_AI",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Enemy_AI.md",
+      "linked_systems": [
+        "Behavior Trees & Utility AI",
+        "Combat",
+        "Stealth",
+        "Boss Design",
+        "Parry & Deflect Windows",
+        "Dynamic Difficulty Adjustment"
+      ]
+    },
+    {
+      "mechanic_id": "Boss_Design",
+      "title": "Boss Design",
+      "domain": "Boss Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Boss_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Boss_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Boss_Design.md",
+      "linked_systems": [
+        "Combat",
+        "Enemy AI",
+        "Parry & Deflect Windows",
+        "Adaptive Audio & Stems",
+        "Behavior Trees & Utility AI"
+      ]
+    },
+    {
+      "mechanic_id": "Reward_Systems",
+      "title": "Reward Systems",
+      "domain": "Reward Systems",
+      "department": "ECONOMY",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Reward_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Reward_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Reward_Systems.md",
+      "linked_systems": [
+        "Progression",
+        "Risk & Reward",
+        "Economy",
+        "Retention & Live Systems",
+        "Dynamic Difficulty Adjustment",
+        "Farming & Seasonal Loops"
+      ]
+    },
+    {
+      "mechanic_id": "Tutorial_Onboarding",
+      "title": "Tutorial & Onboarding",
+      "domain": "Tutorial & Onboarding",
+      "department": "UI_UX",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Tutorial_Onboarding.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Tutorial_Onboarding",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Tutorial_Onboarding.md",
+      "linked_systems": [
+        "Player Guidance",
+        "Puzzle Design",
+        "Level Design",
+        "Difficulty Design"
+      ]
+    },
+    {
+      "mechanic_id": "Difficulty_Design",
+      "title": "Difficulty Design",
+      "domain": "Difficulty Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Difficulty_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Difficulty_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Difficulty_Design.md",
+      "linked_systems": [
+        "Dynamic Difficulty Adjustment",
+        "Combat",
+        "Progression",
+        "Risk & Reward",
+        "Permadeath & Meta-Progression",
+        "Anti-Pattern Playbook"
+      ]
+    },
+    {
+      "mechanic_id": "Economy",
+      "title": "Economy",
+      "domain": "Economy",
+      "department": "ECONOMY",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Economy.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Economy",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Economy.md",
+      "linked_systems": [
+        "Crafting",
+        "Reward Systems",
+        "Farming & Seasonal Loops",
+        "Progression",
+        "Anti-Pattern Playbook",
+        "Automated Drone Farming & Batch Crafting"
+      ]
+    },
+    {
+      "mechanic_id": "Crafting",
+      "title": "Crafting",
+      "domain": "Crafting",
+      "department": "ECONOMY",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Crafting.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Crafting",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Crafting.md",
+      "linked_systems": [
+        "Economy",
+        "Progression",
+        "Exploration",
+        "Farming & Seasonal Loops",
+        "Virtual Home & Belonging Hubs",
+        "Automated Drone Farming & Batch Crafting"
+      ]
+    },
+    {
+      "mechanic_id": "Multiplayer",
+      "title": "Multiplayer",
+      "domain": "Multiplayer",
+      "department": "MULTIPLAYER_ONLINE",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "technical_led",
+      "file_path": "mechanics/Multiplayer.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Multiplayer",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Multiplayer.md",
+      "linked_systems": [
+        "Rollback Netcode & Prediction",
+        "Combat",
+        "Social Systems",
+        "Camera & Player Perspective"
+      ]
+    },
+    {
+      "mechanic_id": "Social_Systems",
+      "title": "Social Systems",
+      "domain": "Social Systems",
+      "department": "MULTIPLAYER_ONLINE",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "technical_led",
+      "file_path": "mechanics/Social_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Social_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Social_Systems.md",
+      "linked_systems": [
+        "Multiplayer",
+        "Retention & Live Systems",
+        "Player Agency",
+        "Diegetic Guidance",
+        "Virtual Home & Belonging Hubs"
+      ]
+    },
+    {
+      "mechanic_id": "Level_Design",
+      "title": "Level Design",
+      "domain": "Level Design",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Level_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Level_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Level_Design.md",
+      "linked_systems": [
+        "Navigation",
+        "Landmark Guidance",
+        "Traversal",
+        "Vertical Level Architecture",
+        "Coyote Time & Input Buffering",
+        "Procedural World Generation"
+      ]
+    },
+    {
+      "mechanic_id": "World_Building",
+      "title": "World Building",
+      "domain": "World Building",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/World_Building.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/World_Building",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/World_Building.md",
+      "linked_systems": [
+        "Environmental Storytelling",
+        "Exploration",
+        "Procedural World Generation",
+        "Quest Design",
+        "Farming & Seasonal Loops",
+        "Virtual Home & Belonging Hubs"
+      ]
+    },
+    {
+      "mechanic_id": "Camera_Player_Perspective",
+      "title": "Camera & Player Perspective",
+      "domain": "Camera & Player Perspective",
+      "department": "CINEMATICS",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Camera_Player_Perspective.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Camera_Player_Perspective",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Camera_Player_Perspective.md",
+      "linked_systems": [
+        "Camera Trauma & Screenshake",
+        "Combat",
+        "Traversal",
+        "Shader Rim & Silhouette",
+        "Coyote Time & Input Buffering",
+        "Rollback Netcode & Prediction"
+      ]
+    },
+    {
+      "mechanic_id": "Player_Agency",
+      "title": "Player Agency",
+      "domain": "Player Agency",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Player_Agency.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Player_Agency",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Player_Agency.md",
+      "linked_systems": [
+        "Quest Design",
+        "Exploration",
+        "Stealth",
+        "Combat",
+        "Character Design — Silhouette, Shape Language & Focal Hierarchy",
+        "Puzzle Design"
+      ]
+    },
+    {
+      "mechanic_id": "Discovery",
+      "title": "Discovery",
+      "domain": "Discovery",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Discovery.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Discovery",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Discovery.md",
+      "linked_systems": [
+        "Exploration",
+        "Puzzle Design",
+        "Environmental Storytelling",
+        "Reward Systems",
+        "Game Loop"
+      ]
+    },
+    {
+      "mechanic_id": "Risk_Reward",
+      "title": "Risk & Reward",
+      "domain": "Risk & Reward",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Risk_Reward.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Risk_Reward",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Risk_Reward.md",
+      "linked_systems": [
+        "Combat",
+        "Permadeath & Meta-Progression",
+        "Reward Systems",
+        "Difficulty Design",
+        "Dynamic Difficulty Adjustment"
+      ]
+    },
+    {
+      "mechanic_id": "Retention_Live_Systems",
+      "title": "Retention & Live Systems",
+      "domain": "Retention & Live Systems",
+      "department": "LIVEOPS",
+      "bundle": "Bundle_5",
+      "dual_core_balance": "technical_led",
+      "file_path": "mechanics/Retention_Live_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Retention_Live_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Retention_Live_Systems.md",
+      "linked_systems": [
+        "Reward Systems",
+        "Progression",
+        "Social Systems",
+        "Anti-Pattern Playbook"
+      ]
+    },
+    {
+      "mechanic_id": "Gameplay_Systems",
+      "title": "Gameplay Systems",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Gameplay_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Gameplay_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Gameplay_Systems.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat",
+        "Enemy Design"
+      ]
+    },
+    {
+      "mechanic_id": "Core_Systems",
+      "title": "Core Systems",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Core_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Core_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Core_Systems.md",
+      "linked_systems": [
+        "Level Design",
+        "Progression",
+        "Player Experience",
+        "Player Progression",
+        "The Many Dimensions Of Kirby",
+        "The Making Of Divinity Original Sin 2"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Design",
+      "title": "Game Design",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Design.md",
+      "linked_systems": [
+        "Level Design",
+        "Sound Effects",
+        "Combat",
+        "Exploration",
+        "Resource Management",
+        "Game Maker S Toolkit In 2019"
+      ]
+    },
+    {
+      "mechanic_id": "Point_And_Click_Puzzle_Design",
+      "title": "Point And Click Puzzle Design",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Point_And_Click_Puzzle_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Point_And_Click_Puzzle_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Point_And_Click_Puzzle_Design.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Puzzle_Solving",
+      "title": "Puzzle Solving",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Puzzle_Solving.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Puzzle_Solving",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Puzzle_Solving.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat",
+        "Speedrunning"
+      ]
+    },
+    {
+      "mechanic_id": "Gameplay_Mechanics",
+      "title": "Gameplay Mechanics",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Gameplay_Mechanics.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Gameplay_Mechanics",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Gameplay_Mechanics.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat",
+        "Sound Design",
+        "Game Loop",
+        "Day Night Cycle"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Development",
+      "title": "Game Development",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_Development.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Development",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Development.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat",
+        "The State And Future Of Board Games"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Mechanics",
+      "title": "Game Mechanics",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_Mechanics.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Mechanics",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Mechanics.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat",
+        "Global Information",
+        "Player Choice",
+        "Game Balance"
+      ]
+    },
+    {
+      "mechanic_id": "Character_Development",
+      "title": "Character Development",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Character_Development.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Character_Development",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Character_Development.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat",
+        "G Rsel Efektler",
+        "Game Design Systems"
+      ]
+    },
+    {
+      "mechanic_id": "Boss_Fight_Secrets_Are_Crazy",
+      "title": "Boss Fight Secrets Are Crazy",
+      "domain": "Combat",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Boss_Fight_Secrets_Are_Crazy.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Boss_Fight_Secrets_Are_Crazy",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Boss_Fight_Secrets_Are_Crazy.md",
+      "linked_systems": [
+        "Combat",
+        "Player Agency",
+        "Level Design"
+      ]
+    },
+    {
+      "mechanic_id": "Ik_Rig_Procedural_Pose_Animation",
+      "title": "Ik Rig Procedural Pose Animation",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Ik_Rig_Procedural_Pose_Animation.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Ik_Rig_Procedural_Pose_Animation",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Ik_Rig_Procedural_Pose_Animation.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Maker_S_Toolkit_In_2019",
+      "title": "Game Maker S Toolkit In 2019",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_Maker_S_Toolkit_In_2019.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Maker_S_Toolkit_In_2019",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Maker_S_Toolkit_In_2019.md",
+      "linked_systems": [
+        "Level Design",
+        "Game Design",
+        "Enemy Design"
+      ]
+    },
+    {
+      "mechanic_id": "Game_A_Week_Teaching_Students_To_Prototype",
+      "title": "Game A Week Teaching Students To Prototype",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_A_Week_Teaching_Students_To_Prototype.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_A_Week_Teaching_Students_To_Prototype",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_A_Week_Teaching_Students_To_Prototype.md",
+      "linked_systems": [
+        "Level Design",
+        "Game Development Process",
+        "Player Agency"
+      ]
+    },
+    {
+      "mechanic_id": "Global_Candidate",
+      "title": "Global Candidate",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Global_Candidate.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Global_Candidate",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Global_Candidate.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Puzzle",
+      "title": "Puzzle",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Puzzle.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Puzzle",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Puzzle.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Telling_Stories_With_Systems",
+      "title": "Telling Stories With Systems",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Telling_Stories_With_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Telling_Stories_With_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Telling_Stories_With_Systems.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Following_The_Little_Dotted_Line",
+      "title": "Following The Little Dotted Line",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Following_The_Little_Dotted_Line.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Following_The_Little_Dotted_Line",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Following_The_Little_Dotted_Line.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Global_Information_Map",
+      "title": "Global Information Map",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Global_Information_Map.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Global_Information_Map",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Global_Information_Map.md",
+      "linked_systems": [
+        "Level Design",
+        "Video Analiz",
+        "Player Agency",
+        "Speedrunning"
+      ]
+    },
+    {
+      "mechanic_id": "The_Anatomy_Of_A_Bossfight",
+      "title": "The Anatomy Of A Bossfight",
+      "domain": "Combat",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_Anatomy_Of_A_Bossfight.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_Anatomy_Of_A_Bossfight",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_Anatomy_Of_A_Bossfight.md",
+      "linked_systems": [
+        "Combat",
+        "Player Agency",
+        "Level Design"
+      ]
+    },
+    {
+      "mechanic_id": "Ama_Composer_Q_A_With_Winifred_Phillips",
+      "title": "Ama Composer Q A With Winifred Phillips",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Ama_Composer_Q_A_With_Winifred_Phillips.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Ama_Composer_Q_A_With_Winifred_Phillips",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Ama_Composer_Q_A_With_Winifred_Phillips.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Gameplay",
+      "title": "Gameplay",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Gameplay.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Gameplay",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Gameplay.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat",
+        "G Rsel Efektler"
+      ]
+    },
+    {
+      "mechanic_id": "Corpse_Recovery",
+      "title": "Corpse Recovery",
+      "domain": "Level Design",
+      "department": "WORLD_DEVELOPMENT",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Corpse_Recovery.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Corpse_Recovery",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Corpse_Recovery.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Nintendo_Putting_Play_First",
+      "title": "Nintendo Putting Play First",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Nintendo_Putting_Play_First.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Nintendo_Putting_Play_First",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Nintendo_Putting_Play_First.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "The_Tragedy_Of_Halo_3_Odst",
+      "title": "The Tragedy Of Halo 3 Odst",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_Tragedy_Of_Halo_3_Odst.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_Tragedy_Of_Halo_3_Odst",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_Tragedy_Of_Halo_3_Odst.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Global_Information",
+      "title": "Global Information",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Global_Information.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Global_Information",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Global_Information.md",
+      "linked_systems": [
+        "Level Design",
+        "Game Design Systems",
+        "Game Loop",
+        "Game Mechanics"
+      ]
+    },
+    {
+      "mechanic_id": "Player_Experience",
+      "title": "Player Experience",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Player_Experience.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Player_Experience",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Player_Experience.md",
+      "linked_systems": [
+        "Level Design",
+        "Core Systems",
+        "Player Agency",
+        "The Many Dimensions Of Kirby",
+        "Game Loop",
+        "Day Night Cycle"
+      ]
+    },
+    {
+      "mechanic_id": "Storytelling",
+      "title": "Storytelling",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Storytelling.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Storytelling",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Storytelling.md",
+      "linked_systems": [
+        "Level Design",
+        "Difficulty Curve",
+        "Player Agency"
+      ]
+    },
+    {
+      "mechanic_id": "Crazy_But_Not_Too_Crazy_Game_Weather",
+      "title": "Crazy But Not Too Crazy Game Weather",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Crazy_But_Not_Too_Crazy_Game_Weather.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Crazy_But_Not_Too_Crazy_Game_Weather",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Crazy_But_Not_Too_Crazy_Game_Weather.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "In_Defence_Of_Randomness",
+      "title": "In Defence Of Randomness",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/In_Defence_Of_Randomness.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/In_Defence_Of_Randomness",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/In_Defence_Of_Randomness.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Shovel_Knight_And_Nailing_Nostalgia",
+      "title": "Shovel Knight And Nailing Nostalgia",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Shovel_Knight_And_Nailing_Nostalgia.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Shovel_Knight_And_Nailing_Nostalgia",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Shovel_Knight_And_Nailing_Nostalgia.md",
+      "linked_systems": [
+        "Progression",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "The_Most_Underrated_Mechanic_In_Games",
+      "title": "The Most Underrated Mechanic In Games",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_Most_Underrated_Mechanic_In_Games.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_Most_Underrated_Mechanic_In_Games",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_Most_Underrated_Mechanic_In_Games.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Whatever_Happened_To_Random_Battles",
+      "title": "Whatever Happened To Random Battles",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Whatever_Happened_To_Random_Battles.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Whatever_Happened_To_Random_Battles",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Whatever_Happened_To_Random_Battles.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Clockwork_Games_And_Time_Loops",
+      "title": "Clockwork Games And Time Loops",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Clockwork_Games_And_Time_Loops.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Clockwork_Games_And_Time_Loops",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Clockwork_Games_And_Time_Loops.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Feel",
+      "title": "Game Feel",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Game_Feel.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Feel",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Feel.md",
+      "linked_systems": [
+        "Level Design",
+        "Visual Effects",
+        "Player Agency"
+      ]
+    },
+    {
+      "mechanic_id": "I_Made_A_Zero_Player_Game",
+      "title": "I Made A Zero Player Game",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/I_Made_A_Zero_Player_Game.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/I_Made_A_Zero_Player_Game",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/I_Made_A_Zero_Player_Game.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "The_Year_Stealth_Games_Got_Serious",
+      "title": "The Year Stealth Games Got Serious",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_Year_Stealth_Games_Got_Serious.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_Year_Stealth_Games_Got_Serious",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_Year_Stealth_Games_Got_Serious.md",
+      "linked_systems": [
+        "Progression",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Designing_Text_Ux_For_Effortless_Reading",
+      "title": "Designing Text Ux For Effortless Reading",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Designing_Text_Ux_For_Effortless_Reading.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Designing_Text_Ux_For_Effortless_Reading",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Designing_Text_Ux_For_Effortless_Reading.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Resource_Management",
+      "title": "Resource Management",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Resource_Management.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Resource_Management",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Resource_Management.md",
+      "linked_systems": [
+        "Level Design",
+        "Combat",
+        "Crafting",
+        "Economy",
+        "Exploration",
+        "Game Design"
+      ]
+    },
+    {
+      "mechanic_id": "Top_Ten_Worst_Levels_In_Games",
+      "title": "Top Ten Worst Levels In Games",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Top_Ten_Worst_Levels_In_Games.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Top_Ten_Worst_Levels_In_Games",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Top_Ten_Worst_Levels_In_Games.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "I_Made_An_Inverted_Biking_Game",
+      "title": "I Made An Inverted Biking Game",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/I_Made_An_Inverted_Biking_Game.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/I_Made_An_Inverted_Biking_Game",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/I_Made_An_Inverted_Biking_Game.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Factorio_Fixed_My_Broken_Brain",
+      "title": "Factorio Fixed My Broken Brain",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Factorio_Fixed_My_Broken_Brain.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Factorio_Fixed_My_Broken_Brain",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Factorio_Fixed_My_Broken_Brain.md",
+      "linked_systems": [
+        "Progression",
+        "Game Design",
+        "Resource Management"
+      ]
+    },
+    {
+      "mechanic_id": "Karakter_Tasar_M",
+      "title": "Karakter Tasar M",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Karakter_Tasar_M.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Karakter_Tasar_M",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Karakter_Tasar_M.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Player_Choice",
+      "title": "Player Choice",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Player_Choice.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Player_Choice",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Player_Choice.md",
+      "linked_systems": [
+        "Level Design",
+        "Game Mechanics",
+        "Player Agency"
+      ]
+    },
+    {
+      "mechanic_id": "Roguelikes_And_The_Modular_Genre",
+      "title": "Roguelikes And The Modular Genre",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Roguelikes_And_The_Modular_Genre.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Roguelikes_And_The_Modular_Genre",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Roguelikes_And_The_Modular_Genre.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "The_4_Ps_Of_Doom_S_Amazing_Combat",
+      "title": "The 4 Ps Of Doom S Amazing Combat",
+      "domain": "Combat",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_4_Ps_Of_Doom_S_Amazing_Combat.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_4_Ps_Of_Doom_S_Amazing_Combat",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_4_Ps_Of_Doom_S_Amazing_Combat.md",
+      "linked_systems": [
+        "Combat",
+        "Player Agency",
+        "Level Design"
+      ]
+    },
+    {
+      "mechanic_id": "The_Rise_Of_The_Systemic_Game",
+      "title": "The Rise Of The Systemic Game",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_Rise_Of_The_Systemic_Game.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_Rise_Of_The_Systemic_Game",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_Rise_Of_The_Systemic_Game.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Visual_Effects",
+      "title": "Visual Effects",
+      "domain": "Diegetic Guidance",
+      "department": "DESIGN",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Visual_Effects.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Visual_Effects",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Visual_Effects.md",
+      "linked_systems": [
+        "Diegetic Guidance",
+        "Game Feel",
+        "Player Agency",
+        "G Rsel Efektler",
+        "Game Design Systems"
+      ]
+    },
+    {
+      "mechanic_id": "Sound_Design",
+      "title": "Sound Design",
+      "domain": "Diegetic Guidance",
+      "department": "DESIGN",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Sound_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Sound_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Sound_Design.md",
+      "linked_systems": [
+        "Diegetic Guidance",
+        "Level Design",
+        "Gameplay Mechanics"
+      ]
+    },
+    {
+      "mechanic_id": "The_Art_Of_The_Witness",
+      "title": "The Art Of The Witness",
+      "domain": "Diegetic Guidance",
+      "department": "DESIGN",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/The_Art_Of_The_Witness.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_Art_Of_The_Witness",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_Art_Of_The_Witness.md",
+      "linked_systems": [
+        "Diegetic Guidance",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "The_Life_And_Times_Of_The_Immersive_Sim",
+      "title": "The Life And Times Of The Immersive Sim",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_Life_And_Times_Of_The_Immersive_Sim.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_Life_And_Times_Of_The_Immersive_Sim",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_Life_And_Times_Of_The_Immersive_Sim.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Word_Play_Is_Now_Available_On_Ios",
+      "title": "Word Play Is Now Available On Ios",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Word_Play_Is_Now_Available_On_Ios.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Word_Play_Is_Now_Available_On_Ios",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Word_Play_Is_Now_Available_On_Ios.md",
+      "linked_systems": [
+        "Progression",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Karakter_Geli_Imi",
+      "title": "Karakter Geli Imi",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Karakter_Geli_Imi.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Karakter_Geli_Imi",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Karakter_Geli_Imi.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Tasar_M_Felsefesi",
+      "title": "Tasar M Felsefesi",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Tasar_M_Felsefesi.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Tasar_M_Felsefesi",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Tasar_M_Felsefesi.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "The_Many_Dimensions_Of_Kirby",
+      "title": "The Many Dimensions Of Kirby",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_Many_Dimensions_Of_Kirby.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_Many_Dimensions_Of_Kirby",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_Many_Dimensions_Of_Kirby.md",
+      "linked_systems": [
+        "Level Design",
+        "Progression",
+        "Player Experience",
+        "Core Systems"
+      ]
+    },
+    {
+      "mechanic_id": "Balatro_S_Cursed_Design_Problem",
+      "title": "Balatro S Cursed Design Problem",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Balatro_S_Cursed_Design_Problem.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Balatro_S_Cursed_Design_Problem",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Balatro_S_Cursed_Design_Problem.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Character_Progression",
+      "title": "Character Progression",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Character_Progression.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Character_Progression",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Character_Progression.md",
+      "linked_systems": [
+        "Progression",
+        "Player Agency",
+        "Combat",
+        "Ico And Design By Subtraction"
+      ]
+    },
+    {
+      "mechanic_id": "Platformer",
+      "title": "Platformer",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Platformer.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Platformer",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Platformer.md",
+      "linked_systems": [
+        "Level Design",
+        "Exploration",
+        "Roguelike"
+      ]
+    },
+    {
+      "mechanic_id": "What_Minecraft_Should_Learn_From_Valheim",
+      "title": "What Minecraft Should Learn From Valheim",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/What_Minecraft_Should_Learn_From_Valheim.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/What_Minecraft_Should_Learn_From_Valheim",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/What_Minecraft_Should_Learn_From_Valheim.md",
+      "linked_systems": [
+        "Progression",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Pacing",
+      "title": "Pacing",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Pacing.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Pacing",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Pacing.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat",
+        "Difficulty Curve"
+      ]
+    },
+    {
+      "mechanic_id": "Video_Analysis",
+      "title": "Video Analysis",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Video_Analysis.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Video_Analysis",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Video_Analysis.md",
+      "linked_systems": [
+        "Level Design",
+        "Sound Effects",
+        "Design Philosophy",
+        "Game Design",
+        "Video Analiz"
+      ]
+    },
+    {
+      "mechanic_id": "Are_Morality_Systems_Making_Us_Less_Moral",
+      "title": "Are Morality Systems Making Us Less Moral",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Are_Morality_Systems_Making_Us_Less_Moral.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Are_Morality_Systems_Making_Us_Less_Moral",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Are_Morality_Systems_Making_Us_Less_Moral.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Downwell_S_Dual_Purpose_Design",
+      "title": "Downwell S Dual Purpose Design",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Downwell_S_Dual_Purpose_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Downwell_S_Dual_Purpose_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Downwell_S_Dual_Purpose_Design.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Loop",
+      "title": "Game Loop",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_Loop.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Loop",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Loop.md",
+      "linked_systems": [
+        "Level Design",
+        "Discovery",
+        "Gameplay Mechanics",
+        "Player Experience",
+        "Global Information"
+      ]
+    },
+    {
+      "mechanic_id": "Ico_And_Design_By_Subtraction",
+      "title": "Ico And Design By Subtraction",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Ico_And_Design_By_Subtraction.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Ico_And_Design_By_Subtraction",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Ico_And_Design_By_Subtraction.md",
+      "linked_systems": [
+        "Level Design",
+        "Character Progression",
+        "Player Agency"
+      ]
+    },
+    {
+      "mechanic_id": "Roguelike",
+      "title": "Roguelike",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Roguelike.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Roguelike",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Roguelike.md",
+      "linked_systems": [
+        "Level Design",
+        "Exploration",
+        "Platformer",
+        "Enemy AI"
+      ]
+    },
+    {
+      "mechanic_id": "Sequence_Breaking_With_Toki_Tori_2",
+      "title": "Sequence Breaking With Toki Tori 2",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Sequence_Breaking_With_Toki_Tori_2.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Sequence_Breaking_With_Toki_Tori_2",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Sequence_Breaking_With_Toki_Tori_2.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Squad_Coordination_In_Days_Gone",
+      "title": "Squad Coordination In Days Gone",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Squad_Coordination_In_Days_Gone.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Squad_Coordination_In_Days_Gone",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Squad_Coordination_In_Days_Gone.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Stealth_Gameplay",
+      "title": "Stealth Gameplay",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Stealth_Gameplay.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Stealth_Gameplay",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Stealth_Gameplay.md",
+      "linked_systems": [
+        "Progression",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "The_State_And_Future_Of_Board_Games",
+      "title": "The State And Future Of Board Games",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_State_And_Future_Of_Board_Games.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_State_And_Future_Of_Board_Games",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_State_And_Future_Of_Board_Games.md",
+      "linked_systems": [
+        "Level Design",
+        "Game Design",
+        "Game Development"
+      ]
+    },
+    {
+      "mechanic_id": "Watch_Dogs_Hacking_It_To_11",
+      "title": "Watch Dogs Hacking It To 11",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Watch_Dogs_Hacking_It_To_11.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Watch_Dogs_Hacking_It_To_11",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Watch_Dogs_Hacking_It_To_11.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "G_Rsel_Efektler",
+      "title": "G Rsel Efektler",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/G_Rsel_Efektler.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/G_Rsel_Efektler",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/G_Rsel_Efektler.md",
+      "linked_systems": [
+        "Level Design",
+        "Character Development",
+        "Gameplay",
+        "Visual Effects"
+      ]
+    },
+    {
+      "mechanic_id": "G_Rsel_Itsel_Aray_Z_Ba_Lant_Lar",
+      "title": "G Rsel Itsel Aray Z Ba Lant Lar",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/G_Rsel_Itsel_Aray_Z_Ba_Lant_Lar.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/G_Rsel_Itsel_Aray_Z_Ba_Lant_Lar",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/G_Rsel_Itsel_Aray_Z_Ba_Lant_Lar.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "The_Making_Of_Divinity_Original_Sin_2",
+      "title": "The Making Of Divinity Original Sin 2",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/The_Making_Of_Divinity_Original_Sin_2.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/The_Making_Of_Divinity_Original_Sin_2",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/The_Making_Of_Divinity_Original_Sin_2.md",
+      "linked_systems": [
+        "Level Design",
+        "Core Systems",
+        "Progression",
+        "Player Agency",
+        "Crafting"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Balance",
+      "title": "Game Balance",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_Balance.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Balance",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Balance.md",
+      "linked_systems": [
+        "Level Design",
+        "Game Design",
+        "Game Mechanics"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Development_Process",
+      "title": "Game Development Process",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_Development_Process.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Development_Process",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Development_Process.md",
+      "linked_systems": [
+        "Level Design",
+        "Game Design",
+        "Player Agency",
+        "Game A Week Teaching Students To Prototype"
+      ]
+    },
+    {
+      "mechanic_id": "Karakter_Geli_Tirme",
+      "title": "Karakter Geli Tirme",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Karakter_Geli_Tirme.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Karakter_Geli_Tirme",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Karakter_Geli_Tirme.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Movement",
+      "title": "Movement",
+      "domain": "Combat",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Movement.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Movement",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Movement.md",
+      "linked_systems": [
+        "Combat",
+        "Player Agency",
+        "Level Design"
+      ]
+    },
+    {
+      "mechanic_id": "Player_Progression",
+      "title": "Player Progression",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Player_Progression.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Player_Progression",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Player_Progression.md",
+      "linked_systems": [
+        "Progression",
+        "Combat",
+        "Crafting",
+        "Economy",
+        "Exploration",
+        "Core Systems"
+      ]
+    },
+    {
+      "mechanic_id": "Power_Ups",
+      "title": "Power Ups",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Power_Ups.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Power_Ups",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Power_Ups.md",
+      "linked_systems": [
+        "Level Design",
+        "Game Design",
+        "Resource Management"
+      ]
+    },
+    {
+      "mechanic_id": "Puzzle_Solving_Or_Problem_Solving",
+      "title": "Puzzle Solving Or Problem Solving",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Puzzle_Solving_Or_Problem_Solving.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Puzzle_Solving_Or_Problem_Solving",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Puzzle_Solving_Or_Problem_Solving.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Rewards_In_Video_Games",
+      "title": "Rewards In Video Games",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Rewards_In_Video_Games.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Rewards_In_Video_Games",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Rewards_In_Video_Games.md",
+      "linked_systems": [
+        "Progression",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Sound_Effects",
+      "title": "Sound Effects",
+      "domain": "Diegetic Guidance",
+      "department": "DESIGN",
+      "bundle": "Bundle_3",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Sound_Effects.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Sound_Effects",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Sound_Effects.md",
+      "linked_systems": [
+        "Diegetic Guidance",
+        "Game Mechanics",
+        "Puzzle Design",
+        "Game Design",
+        "Video Analysis",
+        "Game Design Systems"
+      ]
+    },
+    {
+      "mechanic_id": "Speedrunning",
+      "title": "Speedrunning",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Speedrunning.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Speedrunning",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Speedrunning.md",
+      "linked_systems": [
+        "Level Design",
+        "Global Information Map",
+        "Puzzle Solving"
+      ]
+    },
+    {
+      "mechanic_id": "Video_Analiz",
+      "title": "Video Analiz",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Video_Analiz.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Video_Analiz",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Video_Analiz.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat",
+        "Global Information Map",
+        "Video Analysis",
+        "Design Philosophy"
+      ]
+    },
+    {
+      "mechanic_id": "Design_Philosophy",
+      "title": "Design Philosophy",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Design_Philosophy.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Design_Philosophy",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Design_Philosophy.md",
+      "linked_systems": [
+        "Level Design",
+        "Game Design",
+        "Video Analysis",
+        "Video Analiz"
+      ]
+    },
+    {
+      "mechanic_id": "Player_Engagement",
+      "title": "Player Engagement",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Player_Engagement.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Player_Engagement",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Player_Engagement.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "When_Great_Games_Have_Terrible_Beginnings",
+      "title": "When Great Games Have Terrible Beginnings",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/When_Great_Games_Have_Terrible_Beginnings.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/When_Great_Games_Have_Terrible_Beginnings",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/When_Great_Games_Have_Terrible_Beginnings.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Combat_Design",
+      "title": "Combat Design",
+      "domain": "Combat",
+      "department": "DESIGN",
+      "bundle": "Bundle_2",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Combat_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Combat_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Combat_Design.md",
+      "linked_systems": [
+        "Combat",
+        "Player Agency",
+        "Level Design"
+      ]
+    },
+    {
+      "mechanic_id": "Day_Night_Cycle",
+      "title": "Day Night Cycle",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Day_Night_Cycle.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Day_Night_Cycle",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Day_Night_Cycle.md",
+      "linked_systems": [
+        "Level Design",
+        "Gameplay Mechanics",
+        "Player Experience"
+      ]
+    },
+    {
+      "mechanic_id": "Difficulty_Curve",
+      "title": "Difficulty Curve",
+      "domain": "Progression",
+      "department": "DESIGN",
+      "bundle": "Bundle_4",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Difficulty_Curve.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Difficulty_Curve",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Difficulty_Curve.md",
+      "linked_systems": [
+        "Progression",
+        "Storytelling",
+        "Game Design",
+        "Pacing"
+      ]
+    },
+    {
+      "mechanic_id": "Drawing_Exercises_Composition",
+      "title": "Drawing Exercises Composition",
+      "domain": "Level Design",
+      "department": "NARRATIVE_WORLD_STORY",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "creative_led",
+      "file_path": "mechanics/Drawing_Exercises_Composition.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Drawing_Exercises_Composition",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Drawing_Exercises_Composition.md",
+      "linked_systems": [
+        "Level Design",
+        "Environmental Storytelling",
+        "Player Agency"
+      ]
+    },
+    {
+      "mechanic_id": "Enemy_Design",
+      "title": "Enemy Design",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Enemy_Design.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Enemy_Design",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Enemy_Design.md",
+      "linked_systems": [
+        "Level Design",
+        "Gameplay Mechanics",
+        "Gameplay Systems",
+        "Resource Management",
+        "Enemy AI",
+        "Game Maker S Toolkit In 2019"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Design_Systems",
+      "title": "Game Design Systems",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_Design_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Design_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Design_Systems.md",
+      "linked_systems": [
+        "Level Design",
+        "Character Development",
+        "Enemy Design",
+        "Sound Effects",
+        "Visual Effects",
+        "Global Information"
+      ]
+    },
+    {
+      "mechanic_id": "Game_Engine_And_Other_Systems",
+      "title": "Game Engine And Other Systems",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Game_Engine_And_Other_Systems.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Game_Engine_And_Other_Systems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Game_Engine_And_Other_Systems.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    },
+    {
+      "mechanic_id": "Health",
+      "title": "Health",
+      "domain": "Level Design",
+      "department": "DESIGN",
+      "bundle": "Bundle_1",
+      "dual_core_balance": "balanced_default",
+      "file_path": "mechanics/Health.md",
+      "pages_url": "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/mechanics/Health",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/gamedev-mechanics-vault/main/mechanics/Health.md",
+      "linked_systems": [
+        "Level Design",
+        "Player Agency",
+        "Combat"
+      ]
+    }
+  ]
+}
